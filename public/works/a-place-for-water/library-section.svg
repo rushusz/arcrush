@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" font-family="Paperlogy, 'Apple SD Gothic Neo', sans-serif">
+  <rect width="1200" height="500" fill="#ffffff"/>
+
+  <text x="68" y="38" font-size="16" font-weight="400" fill="#231f20">도서관 개념 단면 B–B′</text>
+  <text x="234" y="38" font-size="11.5" font-weight="300" fill="#64615d">목재 데크 · 복층 열람실 · R1 연결 · 모델 세 수면 비교</text>
+
+  <!-- Water level bands -->
+  <path d="M 68.0,306.6 L 551.6,306.6 L 551.6,414.8 L 68.0,414.8 Z" fill="#3366CC" fill-opacity="0.07"/>
+  <path d="M 68.0,345.6 L 477.2,345.6 L 477.2,414.8 L 68.0,414.8 Z" fill="#3366CC" fill-opacity="0.11"/>
+  <path d="M 68.0,394.3 L 365.6,394.3 L 365.6,414.8 L 68.0,414.8 Z" fill="#3366CC" fill-opacity="0.17"/>
+
+  <line x1="68.0" y1="306.6" x2="551.6" y2="306.6" stroke="#3366CC" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <line x1="68.0" y1="345.6" x2="477.2" y2="345.6" stroke="#3366CC" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <line x1="68.0" y1="394.3" x2="365.6" y2="394.3" stroke="#3366CC" stroke-width="1.4"/>
+
+  <text x="73.6" y="300.6" font-size="10.5" fill="#3366CC">수면 3 · 침수 (Z 196.652)</text>
+  <text x="73.6" y="339.6" font-size="10.5" fill="#3366CC">수면 2 · 수위 상승 (Z 194.652)</text>
+  <text x="73.6" y="388.3" font-size="10.5" fill="#3366CC">수면 1 · 겨울 (Z 192.152)</text>
+
+  <!-- Ground terrain profile (slope starts at x=8.2m, clear of water level 1 text!) -->
+  <path d="M 68.0,403.1 L 216.8,399.2 L 257.7,358.2 L 328.4,358.2 L 384.2,332.9 L 542.3,301.7 L 1072.4,301.7 L 1072.4,414.8 L 68.0,414.8 Z" fill="#efede8" stroke="#231f20" stroke-width="1.4"/>
+
+  <!-- Low Spine path (EL -3.5m) with label neatly below inside terrain -->
+  <rect x="263.3" y="358.2" width="59.5" height="6" fill="#231f20"/>
+  <text x="293.1" y="375.8" font-size="10" font-weight="400" fill="#231f20" text-anchor="middle">Low Spine</text>
+
+  <!-- Foundation piles under Timber Deck -->
+  <g stroke="#231f20" stroke-width="2.2">
+    <line x1="374.9" y1="290.0" x2="374.9" y2="383.6"/>
+    <line x1="462.3" y1="290.0" x2="462.3" y2="383.6"/>
+    <line x1="551.6" y1="290.0" x2="551.6" y2="383.6"/>
+  </g>
+  <rect x="542.3" y="301.7" width="390.6" height="11.7" fill="#231f20"/>
+
+  <!-- Timber Deck 1F slab & deep eaves (16m..26m) -->
+  <rect x="365.6" y="283.2" width="186.0" height="6.8" fill="#231f20"/>
+  <!-- 1F deck outer column at 16.5m & inner column at 26.0m (clean portal framing, 2F overhang column at 21.0m) -->
+  <rect x="372.1" y="208.1" width="4.8" height="81.9" fill="#231f20"/>
+  <rect x="350.7" y="201.3" width="200.9" height="7.8" fill="#231f20"/>
+  <!-- 2F terrace railing & column -->
+  <line x1="454.9" y1="201.3" x2="454.9" y2="179.8" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="454.9" y1="179.8" x2="551.6" y2="179.8" stroke="#64615d" stroke-width="0.9"/>
+  <rect x="454.9" y="116.4" width="4.4" height="84.8" fill="#231f20"/>
+
+  <!-- Main Building 2-story structure (26m..46m) -->
+  <rect x="551.6" y="283.2" width="372.0" height="6.8" fill="#231f20"/>
+  <rect x="551.6" y="201.3" width="65.1" height="7.8" fill="#231f20"/>
+  <rect x="737.6" y="201.3" width="186.0" height="7.8" fill="#231f20"/>
+  <line x1="616.7" y1="201.3" x2="616.7" y2="179.8" stroke="#231f20" stroke-width="1.1"/>
+  <line x1="737.6" y1="201.3" x2="737.6" y2="179.8" stroke="#231f20" stroke-width="1.1"/>
+
+  <!-- Roof & Clerestory skylight -->
+  <rect x="443.7" y="116.4" width="173.0" height="8.8" fill="#231f20"/>
+  <rect x="746.9" y="116.4" width="186.0" height="8.8" fill="#231f20"/>
+  <rect x="616.7" y="79.4" width="130.2" height="8.8" fill="#231f20"/>
+  <line x1="616.7" y1="116.4" x2="616.7" y2="79.4" stroke="#231f20" stroke-width="1.3"/>
+  <line x1="746.9" y1="116.4" x2="746.9" y2="79.4" stroke="#231f20" stroke-width="1.3"/>
+  <!-- Daylight rays -->
+  <line x1="640.9" y1="91.1" x2="663.2" y2="137.9" stroke="#767470" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <line x1="691.1" y1="91.1" x2="713.4" y2="137.9" stroke="#767470" stroke-width="0.8" stroke-dasharray="3 3"/>
+
+  <!-- Glass facade & North solid core wall -->
+  <line x1="551.6" y1="283.2" x2="551.6" y2="116.4" stroke="#231f20" stroke-width="1.6"/>
+  <line x1="737.6" y1="283.2" x2="737.6" y2="116.4" stroke="#767470" stroke-width="1.0" stroke-dasharray="4 3"/>
+  <rect x="917.1" y="116.4" width="6.5" height="173.6" fill="#231f20"/>
+
+  <!-- Open stair inside double-height void -->
+  <path d="M 644.6,283.2 L 728.3,201.3" stroke="#231f20" stroke-width="1.6" fill="none"/>
+  <path d="M 644.6,264.6 L 728.3,184.7" stroke="#64615d" stroke-width="0.9" fill="none"/>
+
+  <!-- R1 Ring elevated walkway on North side -->
+  <rect x="923.6" y="201.3" width="133.9" height="8.8" fill="#3366CC" fill-opacity="0.22" stroke="#3366CC" stroke-width="1.4"/>
+  <line x1="1020.3" y1="210.1" x2="1003.6" y2="301.7" stroke="#3366CC" stroke-width="2.2"/>
+  <text x="994.3" y="186.7" font-size="11" font-weight="400" fill="#3366CC" text-anchor="middle">R1 Ring 접속</text>
+
+  <!-- Human scale silhouettes (1.7m) -->
+  <g fill="#231f20">
+    <circle cx="406.5" cy="252.9" r="2.5"/><rect x="404.7" y="256.9" width="3.6" height="25"/>
+    <circle cx="598.1" cy="252.9" r="2.5"/><rect x="596.3" y="256.9" width="3.6" height="25"/>
+    <circle cx="503.2" cy="171.1" r="2.5"/><rect x="501.4" y="174.9" width="3.6" height="25"/>
+    <circle cx="812.0" cy="171.1" r="2.5"/><rect x="810.2" y="174.9" width="3.6" height="25"/>
+  </g>
+
+  <!-- Space Labels (all placed cleanly in clear spans, zero overlaps) -->
+  <text x="480.9" y="235.4" font-size="11.5" fill="#231f20" text-anchor="middle">1층 목재 데크</text>
+  <text x="480.9" y="254.9" font-size="10" fill="#64615d" text-anchor="middle">반외부 열람 공간</text>
+  <text x="503.2" y="145.7" font-size="11" fill="#231f20" text-anchor="middle">2층 데크</text>
+  <text x="678.1" y="157.4" font-size="11.5" fill="#231f20" text-anchor="middle">복층 보이드</text>
+  <text x="678.1" y="176.9" font-size="10" fill="#64615d" text-anchor="middle">상부 자연 채광</text>
+  <text x="598.1" y="233.4" font-size="11" fill="#231f20" text-anchor="middle">1층 홀</text>
+  <text x="830.6" y="243.2" font-size="11.5" fill="#231f20" text-anchor="middle">1층 로비 · 서고</text>
+  <text x="830.6" y="149.6" font-size="11.5" fill="#231f20" text-anchor="middle">2층 정숙 열람실</text>
+
+  <!-- Elevation level markers (Right side) -->
+  <g font-size="10.5" fill="#64615d">
+    <line x1="932.9" y1="79.4" x2="1081.7" y2="79.4" stroke="#e4e2dd" stroke-width="0.9"/>
+    <text x="1087.3" y="82.4">+10.8 m (천창)</text>
+
+    <line x1="932.9" y1="116.4" x2="1081.7" y2="116.4" stroke="#e4e2dd" stroke-width="0.9"/>
+    <text x="1087.3" y="119.4">+8.9 m (지붕)</text>
+
+    <line x1="1057.5" y1="201.3" x2="1081.7" y2="201.3" stroke="#e4e2dd" stroke-width="0.9"/>
+    <text x="1087.3" y="204.3">+4.5 m (2F · R1)</text>
+
+    <line x1="932.9" y1="283.2" x2="1081.7" y2="283.2" stroke="#e4e2dd" stroke-width="0.9"/>
+    <text x="1087.3" y="286.2">±0.0 m (1F FL)</text>
+  </g>
+
+  <!-- Horizontal dimension bar -->
+  <g stroke="#64615d" stroke-width="0.9">
+    <line x1="365.6" y1="432" x2="923.6" y2="432"/>
+    <line x1="365.6" y1="427" x2="365.6" y2="437"/>
+    <line x1="551.6" y1="427" x2="551.6" y2="437"/>
+    <line x1="737.6" y1="427" x2="737.6" y2="437"/>
+    <line x1="923.6" y1="427" x2="923.6" y2="437"/>
+  </g>
+  <text x="458.6" y="447" font-size="10.5" fill="#64615d" text-anchor="middle">목재 데크 10 m</text>
+  <text x="644.6" y="447" font-size="10.5" fill="#64615d" text-anchor="middle">열람 홀 · 보이드 10 m</text>
+  <text x="830.6" y="447" font-size="10.5" fill="#64615d" text-anchor="middle">코어 · 서고 10 m</text>
+  <text x="71.7" y="447" font-size="11" font-weight="400" fill="#3366CC">B (남측 · 금강)</text>
+  <text x="1068.7" y="447" font-size="11" font-weight="400" fill="#3366CC" text-anchor="end">B′ (북측 · 섬 안쪽)</text>
+
+  <!-- Scale bar -->
+  <g transform="translate(68, 466)">
+    <rect x="0" y="0" width="93.0" height="5" fill="#231f20"/>
+    <rect x="93.0" y="0" width="93.0" height="5" fill="#ffffff" stroke="#231f20" stroke-width="0.9"/>
+    <text x="0" y="19" font-size="10.5" fill="#64615d">0</text>
+    <text x="93.0" y="19" font-size="10.5" fill="#64615d" text-anchor="middle">5</text>
+    <text x="186.0" y="19" font-size="10.5" fill="#64615d" text-anchor="middle">10 m</text>
+    <text x="224" y="16" font-size="10.5" fill="#64615d">개념 단면 · 모델 세 수면은 1층 바닥(EL ±0.0 m) 대비 상대 높이로 표시</text>
+  </g>
+</svg>
