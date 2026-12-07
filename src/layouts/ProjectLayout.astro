@@ -4,6 +4,7 @@
 import Base from "./Base.astro";
 import Wordmark from "../components/common/Wordmark.astro";
 import SiteNav from "../components/common/SiteNav.astro";
+import Lightbox from "../components/common/Lightbox.astro";
 import { questionHtml, workBySlug } from "../data/works";
 import { sentencePerLine } from "../lib/sentences";
 
@@ -72,6 +73,7 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
 
       <footer class="foot"><span>Minseok Ryu</span><a href="mailto:lunununu99@gmail.com">lunununu99@gmail.com</a></footer>
     </main>
+    <Lightbox />
   </div>
 </Base>
 
