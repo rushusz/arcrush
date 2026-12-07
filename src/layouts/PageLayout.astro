@@ -3,11 +3,12 @@
 import Base from "./Base.astro";
 import Wordmark from "../components/common/Wordmark.astro";
 import SiteNav from "../components/common/SiteNav.astro";
+import { works } from "../data/works";
 interface Props { title: string; description?: string; current: "about" | "news"; heading: string; noindex?: boolean }
 const { title, description, current, heading, noindex } = Astro.props;
 ---
 <Base title={title} description={description} noindex={noindex}>
-  <div class="p" style="--accent:#3366CC">
+  <div class="p" style={`--accent:${works[0].accent}`}>
     <header><a class="wm" href="/"><Wordmark mode="arc" /></a><SiteNav current={current} /></header>
     <main>
       <h1>{heading}</h1>

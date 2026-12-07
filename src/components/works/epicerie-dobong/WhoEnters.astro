@@ -110,7 +110,7 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
             <div class="dw" style={`aspect-ratio:${PW}/${PH}`}>
               <img src={`${base}/${pl.img}`} alt={pl.alt} width={PW} height={PH} loading="lazy" />
               <svg viewBox={`0 0 ${PW} ${PH}`} aria-hidden="true">
-                <rect x="1400" y="90" width="600" height="280" fill="#fff" />
+                <rect x="1400" y="90" width="600" height="280" fill="var(--paper)" />
                 {pl.zones.map((z) => z.r ? <rect class="z" x={z.r[0]} y={z.r[1]} width={z.r[2]} height={z.r[3]} /> : <circle class="z" cx={z.c![0]} cy={z.c![1]} r={z.c![2]} />)}
                 {pl.paths.map((d) => <path class="ln" d={d} />)}
               </svg>
@@ -189,7 +189,7 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
   .z { fill: var(--accent); fill-opacity: 0.2; }
   .ln { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
   .da { stroke-dasharray: 2 7; }
-  .dot { position: absolute; transform: translate(-50%, -50%); box-shadow: 0 0 0 2px #fff; }
+  .dot { position: absolute; transform: translate(-50%, -50%); border: 2px solid var(--paper); box-sizing: content-box; }
   .lb { margin-top: 8px; font-size: var(--t-caption); line-height: 1.5; color: var(--soft); }
 
   @media (max-width: 1100px) {

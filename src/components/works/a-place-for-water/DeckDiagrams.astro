@@ -38,7 +38,7 @@ const c = 7.2;
         <rect x={X(s.left)} y={Y(s.top)} width={DECK * S} height={FLOAT * S} fill="var(--track)" stroke="var(--ink)" stroke-width="1.2" />
         <line x1={X(s.left)} x2={X(s.left + DECK)} y1={Y(s.top)} y2={Y(s.top)} stroke="var(--ink)" stroke-width="2.6" />
         <line x1={X(s.left) + 4} x2={X(s.left + DECK) - 4} y1={Y(BED + 0.5)} y2={Y(BED + 0.5)} stroke="var(--ink)" stroke-width="1" stroke-dasharray="3 2" />
-        <circle cx={X(hx)} cy={Y(HINGE)} r="2.6" fill="#fff" stroke="var(--ink)" />
+        <circle cx={X(hx)} cy={Y(HINGE)} r="2.6" fill="var(--paper)" stroke="var(--ink)" />
         {s.open
           ? <line x1={X(hx)} y1={Y(HINGE)} x2={X(s.left)} y2={Y(s.top)} stroke="var(--ink)" stroke-width="1.6" />
           : <line x1={X(hx)} y1={Y(HINGE)} x2={X(hx + 10)} y2={Y(HINGE + 3.2)} stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="5 3" />}
@@ -63,13 +63,13 @@ const c = 7.2;
 <div class="plan">
   <svg viewBox="0 0 230 210" role="img" aria-label="데크 묶음 평면. 네 모서리 기둥 중 하나는 위치를 고정하고 하나는 회전을 잡으며 둘은 여유를 둔다.">
     {[[0, 0], [c / 2, 0], [0, c / 2], [c / 2, c / 2]].map(([x, y]) => (
-      <rect x={40 + x * 22} y={20 + y * 22} width={(c / 2) * 22} height={(c / 2) * 22} fill="#fff" stroke="var(--ink)" stroke-width="1" />
+      <rect x={40 + x * 22} y={20 + y * 22} width={(c / 2) * 22} height={(c / 2) * 22} fill="var(--paper)" stroke="var(--ink)" stroke-width="1" />
     ))}
     <circle cx="40" cy="20" r="8" fill="var(--accent)" />
-    <rect x={40 + c * 22 - 13} y="14" width="26" height="12" rx="6" fill="#fff" stroke="var(--accent)" stroke-width="2" />
-    <circle cx="40" cy={20 + c * 22} r="11" fill="#fff" stroke="var(--ink)" stroke-dasharray="3 2" />
-    <circle cx={40 + c * 22} cy={20 + c * 22} r="11" fill="#fff" stroke="var(--ink)" stroke-dasharray="3 2" />
-    <circle cx="40" cy="20" r="2.4" fill="#fff" />
+    <rect x={40 + c * 22 - 13} y="14" width="26" height="12" rx="6" fill="var(--paper)" stroke="var(--accent)" stroke-width="2" />
+    <circle cx="40" cy={20 + c * 22} r="11" fill="var(--paper)" stroke="var(--ink)" stroke-dasharray="3 2" />
+    <circle cx={40 + c * 22} cy={20 + c * 22} r="11" fill="var(--paper)" stroke="var(--ink)" stroke-dasharray="3 2" />
+    <circle cx="40" cy="20" r="2.4" fill="var(--paper)" />
     <circle cx={40 + c * 22} cy="20" r="2.4" fill="var(--ink)" />
     <circle cx="40" cy={20 + c * 22} r="2.4" fill="var(--ink)" />
     <circle cx={40 + c * 22} cy={20 + c * 22} r="2.4" fill="var(--ink)" />

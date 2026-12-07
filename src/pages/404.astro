@@ -1,9 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
 import Wordmark from "../components/common/Wordmark.astro";
+import { works } from "../data/works";
 ---
 <Base title="404 — arcrush" noindex>
-  <div class="p" style="--accent:#FF7A1A">
+  <div class="p" style={`--accent:${works[5].accent}`}>
     <header><a href="/"><Wordmark mode="ar" /></a></header>
     <main>
       <p class="n"><span>4</span><em>0</em><span>4</span></p>

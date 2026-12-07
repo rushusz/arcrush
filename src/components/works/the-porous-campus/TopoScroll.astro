@@ -83,11 +83,11 @@ const paths = [
 <style>
   .ts { position: relative; }
   .pin { display: none; }
-  .stage { position: relative; background: #f1f1f1; }
+  .stage { position: relative; background: var(--track); }
   .stage img, .still > img { display: block; width: 100%; height: auto; }
   .route { position: absolute; inset: 0; width: 100%; height: 100%; --p: 0; }
   .route path { fill: none; stroke: var(--accent); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: calc(1 - var(--p)); }
-  .route .lb { opacity: var(--p); font-size: 22px; font-weight: 600; fill: var(--accent); paint-order: stroke; stroke: #fff; stroke-width: 5px; }
+  .route .lb { opacity: var(--p); font-size: 22px; font-weight: var(--w-regular); fill: var(--accent); paint-order: stroke; stroke: var(--paper); stroke-width: 5px; }
   .route.done { --p: 1; }
   .still { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .still-lg { grid-column: 1 / -1; margin-top: 4px; font-size: var(--t-caption); line-height: 1.5; color: var(--soft); }
