@@ -117,7 +117,7 @@ const stages = [
     add(over, "text", { x: Math.min(X(bm[0]) + 8, W - 44), y: Math.max(Y(bm[1]) + 14, 14), class: "t" }, "금강교");
     const LEGEND: [string, string][] = [["ring", "Ring"], ["dry", "Low Spine"], ["wet", "잠긴 Low Spine"], ["solid", "잠긴 땅"], ["tint", "겨울 수면"]];
     LEGEND.forEach(([kind, label], i) => {
-      const y = 30 + i * 30, lx = W - 190;
+      const y = 30 + i * 30, lx = W - 215;
       if (kind === "solid" || kind === "tint") add(over, "rect", { x: lx, y: y - 11, width: 28, height: 14, class: kind === "solid" ? "lgS" : "lgT" });
       else if (kind === "wet") { add(over, "path", { d: `M${lx} ${y - 4}h28`, class: "wetA" }); add(over, "path", { d: `M${lx} ${y - 4}h28`, class: "wetB" }); }
       else add(over, "path", { d: `M${lx} ${y - 4}h28`, class: kind });
@@ -233,7 +233,7 @@ const stages = [
   .ws svg .end { text-anchor: end; }
   .ws .over .lgS { fill: var(--accent); }
   .ws .over .lgT { fill: var(--accent); fill-opacity: 0.2; }
-  @media (max-width: 760px) { .ws .over .t { font-size: 22px; } }
+  @media (max-width: 760px) { .ws .over .t { font-size: 19px; } }
   .ws .sec .t { font-size: 8px; }
   .ws .sec .right { text-anchor: end; }
   .ws .sec .scale { stroke-width: 1; }
