@@ -28,13 +28,15 @@
     <line x1="430" y1="142" x2="720" y2="142" stroke="#767470" stroke-width="1"/>
     <line x1="430" y1="182" x2="720" y2="182" stroke="#767470" stroke-width="1"/>
     <line x1="430" y1="222" x2="720" y2="222" stroke="#767470" stroke-width="1"/>
-    <line x1="455" y1="102" x2="455" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
-    <line x1="488" y1="102" x2="488" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
-    <line x1="528" y1="102" x2="528" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
-    <line x1="575" y1="102" x2="575" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
-    <line x1="622" y1="102" x2="622" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
-    <line x1="662" y1="102" x2="662" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
-    <line x1="695" y1="102" x2="695" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
+    <g stroke="#767470" stroke-opacity="0.5" stroke-width="0.9">
+      <line x1="455" y1="102" x2="455" y2="262"/>
+      <line x1="488" y1="102" x2="488" y2="262"/>
+      <line x1="528" y1="102" x2="528" y2="262"/>
+      <line x1="575" y1="102" x2="575" y2="262"/>
+      <line x1="622" y1="102" x2="622" y2="262"/>
+      <line x1="662" y1="102" x2="662" y2="262"/>
+      <line x1="695" y1="102" x2="695" y2="262"/>
+    </g>
   </g>
   <rect x="488" y="150" width="174" height="38" fill="#ffffff" fill-opacity="0.82"/>
   <text x="575" y="166" font-size="11" fill="#64615d" text-anchor="middle">곡선 주거동 입면 (원형 중정 배면)</text>
@@ -44,9 +46,15 @@
   <rect x="72" y="442" width="1004" height="22" fill="#efede8"/>
   <line x1="72" y1="442" x2="1076" y2="442" stroke="#231f20" stroke-width="2.2"/>
 
-  <!-- === WEST WING: 1F Workshop + 2F SOHO Duplex + 3-4F Piloti Deck + 5-8F Residence === -->
-  <!-- Structural columns at outer West (135), corridor line (190), and courtyard edge (424) -> wide clear span 196..424! -->
-  <rect x="135" y="102" width="6" height="340" fill="#231f20"/>
+  <!-- === WEST WING: 1F Workshop + 2F SOHO Duplex + 3-4F Open Piloti Deck + 5-8F Residence === -->
+  <!-- Solid exterior wall at 5F-8F and 1F-2F; open piloti columns + railings at 3F-4F -->
+  <rect x="135" y="102" width="6" height="160" fill="#231f20"/>
+  <rect x="135" y="346" width="6" height="96" fill="#231f20"/>
+  <!-- 3F-4F open piloti slender column & horizontal railings -->
+  <rect x="136.5" y="262" width="3" height="84" fill="#767470"/>
+  <line x1="138" y1="292" x2="190" y2="292" stroke="#64615d" stroke-width="0.9"/>
+  <line x1="138" y1="334" x2="190" y2="334" stroke="#64615d" stroke-width="0.9"/>
+  <!-- Structural interior columns -->
   <rect x="190" y="262" width="5" height="180" fill="#231f20"/>
   <rect x="424" y="262" width="6" height="180" fill="#231f20"/>
 
@@ -65,23 +73,23 @@
   <line x1="430" y1="102" x2="430" y2="262" stroke="#231f20" stroke-width="2"/>
   <line x1="192" y1="102" x2="192" y2="262" stroke="#64615d" stroke-width="1.1"/>
 
-  <!-- Internal duplex stair connecting 1F Workshop <-> 2F SOHO (placed cleanly on left bay 150..182) -->
+  <!-- Internal duplex stair connecting 1F Workshop <-> 2F SOHO (label placed right beside stair!) -->
   <line x1="150" y1="438" x2="182" y2="394" stroke="#231f20" stroke-width="1.5"/>
-  <text x="165" y="371.0" font-size="9" fill="#64615d" text-anchor="middle">내부</text>
-  <text x="165" y="382.0" font-size="9" fill="#64615d" text-anchor="middle">계단</text>
+  <text x="157" y="407" font-size="9" fill="#64615d" text-anchor="middle">내부</text>
+  <text x="157" y="418" font-size="9" fill="#64615d" text-anchor="middle">계단</text>
 
-  <!-- 5F-8F Unit labels (centered cleanly in x=196..424, midpoints m5..m8) -->
+  <!-- 5F-8F Unit labels -->
   <text x="310" y="126" font-size="11" fill="#231f20" text-anchor="middle">8F 주거 유닛 (1인 · 2인)</text>
   <text x="310" y="166" font-size="11" fill="#231f20" text-anchor="middle">7F 주거 유닛 (1인 · 2인)</text>
   <text x="310" y="206" font-size="11" fill="#231f20" text-anchor="middle">6F 주거 유닛 (1인 · 2인)</text>
   <text x="310" y="246" font-size="11" fill="#231f20" text-anchor="middle">5F 주거 유닛 (1인 · 2인)</text>
   <text x="165" y="166" font-size="9.5" fill="#64615d" text-anchor="middle">편복도</text>
 
-  <!-- 3F-4F Buffer piloti labels (centered cleanly in x=196..424, midpoints m3, m4) -->
+  <!-- 3F-4F Buffer piloti labels -->
   <text x="310" y="287" font-size="11" font-weight="400" fill="#5E7F5B" text-anchor="middle">4F 열린 연결 데크 · 필로티</text>
   <text x="310" y="329" font-size="11" font-weight="400" fill="#5E7F5B" text-anchor="middle">3F 공유 테라스 · 완충 보이드</text>
 
-  <!-- 1F Workshop & 2F SOHO labels (centered cleanly in x=196..424, midpoints m1, m2) -->
+  <!-- 1F Workshop & 2F SOHO labels -->
   <text x="310" y="373" font-size="11" fill="#231f20" text-anchor="middle">2F 소호 주거 (공방 위의 집)</text>
   <text x="310" y="421" font-size="11" fill="#231f20" text-anchor="middle">1F 공방 (가로 통로 면함)</text>
 
@@ -93,14 +101,18 @@
   </g>
   <text x="495" y="282" font-size="10" fill="#64615d" text-anchor="middle">나선 계단</text>
 
-  <!-- Courtyard curved slab edge connecting West deck to East roof -->
-  <line x1="475" y1="346" x2="720" y2="346" stroke="#64615d" stroke-width="1.6"/>
-  <line x1="475" y1="304" x2="720" y2="304" stroke="#64615d" stroke-width="1.4"/>
-  <!-- Courtyard slim pillars on perimeter (placed at 542 and 696 so center text is completely clear) -->
-  <line x1="542" y1="346" x2="542" y2="442" stroke="#b8b5ae" stroke-width="1.6"/>
-  <line x1="696" y1="346" x2="696" y2="442" stroke="#b8b5ae" stroke-width="1.6"/>
+  <!-- Courtyard curved gallery slabs (3F & 4F) structurally supported by full-height columns up to 4F & East pier -->
+  <line x1="475" y1="346" x2="720" y2="346" stroke="#64615d" stroke-width="1.8"/>
+  <line x1="475" y1="334" x2="720" y2="334" stroke="#64615d" stroke-width="0.9"/>
+  <line x1="475" y1="304" x2="725" y2="304" stroke="#64615d" stroke-width="1.8"/>
+  <line x1="475" y1="292" x2="725" y2="292" stroke="#64615d" stroke-width="0.9"/>
+  <!-- Courtyard perimeter columns extending continuously from ground (442) to 4F gallery slab (304) -->
+  <line x1="542" y1="304" x2="542" y2="442" stroke="#767470" stroke-opacity="0.65" stroke-width="1.8"/>
+  <line x1="696" y1="304" x2="696" y2="442" stroke="#767470" stroke-opacity="0.65" stroke-width="1.8"/>
+  <!-- East pier support continuing from East shop wall up to 4F gallery edge -->
+  <rect x="720" y="304" width="5" height="42" fill="#231f20"/>
 
-  <!-- Courtyard label (centered cleanly between pillars 542..696) -->
+  <!-- Courtyard label -->
   <text x="619" y="373" font-size="12" font-weight="400" fill="#5E7F5B" text-anchor="middle">원형 중정</text>
   <text x="619" y="389" font-size="10" fill="#64615d" text-anchor="middle">(보행자 · 주민 공유 마당)</text>
 
@@ -123,7 +135,7 @@
   <path d="M 815,344 Q 842,332 870,344 Q 898,332 925,344" fill="none" stroke="#5E7F5B" stroke-width="1.8"/>
   <line x1="815" y1="332" x2="925" y2="332" stroke="#64615d" stroke-width="1" stroke-dasharray="4 3"/>
 
-  <!-- Shop & Arcade labels (at exact floor midpoints m1, m2) -->
+  <!-- Shop & Arcade labels -->
   <text x="767" y="373" font-size="10.5" fill="#231f20" text-anchor="middle">2F 상점</text>
   <text x="767" y="421" font-size="10.5" fill="#231f20" text-anchor="middle">1F 상점</text>
   <text x="972" y="373" font-size="10.5" fill="#231f20" text-anchor="middle">2F 상점</text>
@@ -140,9 +152,9 @@
     <circle cx="402" cy="326" r="2.2"/><rect x="400.5" y="329" width="3" height="17"/>
   </g>
 
-  <!-- Floor labels on Right side (aligned to exact midpoints m1..m8!) -->
+  <!-- Floor labels on Right side (RF aligned neatly to roof top y=98) -->
   <g font-size="10.5" fill="#64615d">
-    <text x="1088" y="106">RF (옥상)</text>
+    <text x="1088" y="98">RF (옥상)</text>
     <text x="1088" y="126">8F</text>
     <text x="1088" y="166">7F</text>
     <text x="1088" y="206">6F</text>
