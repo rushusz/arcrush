@@ -102,7 +102,7 @@ const floors: Floor[] = [
   .key { display: none; }
 
   /* 스크립트가 켜지면 화면에 고정하고 스크롤로 층을 올라간다 */
-  .cl.live { height: calc(var(--n, 9) * 55vh + 100vh); }
+  .cl.live { height: calc(var(--n, 7) * 55vh + 100vh); }
   .cl.live .pin { position: sticky; top: 0; height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr) clamp(170px, 20%, 260px); gap: 24px clamp(20px, 3vw, 48px); align-items: center; }
   .cl.live .fl { gap: 0; width: min(100%, calc((100vh - 230px) * 2000 / 1073)); }
   .cl.live .fl li { grid-area: 1 / 1; opacity: 0; visibility: hidden; transform: translateY(-7%); transition: opacity 0.5s, transform 0.6s, visibility 0s 0.6s; }

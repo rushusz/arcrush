@@ -254,7 +254,6 @@ const credits = [
   .text p + p { margin-top: 1em; }
   .fig { margin-top: 40px; }
   .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
-  .four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
   .first { margin-top: 0; }
   .lead { min-width: 0; }
   .lead th, .lead td { text-align: left; }
@@ -275,7 +274,7 @@ const credits = [
   .vid-print { display: none; }
   @media (max-width: 760px) {
     .pair { grid-template-columns: minmax(0, 1fr); }
-    .four, .cr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media print {
     .vid { display: none !important; }

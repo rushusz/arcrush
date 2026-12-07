@@ -61,7 +61,7 @@ const legend2 = "1 Media Lounge · 2 Information · 3 Cooking Library · 4 Study
         <img src={`${base}/former-mass.jpg`} alt="기존 학교를 덩어리별로 색을 나눠, 떼어 놓은 모습과 붙인 모습으로 그린 매스 그림 두 장" width="1400" height="1400" loading="lazy" />
       </Figure>
     </div>
-    <div class="fig wide-cap">
+    <div class="fig">
       <Figure fig="4" title="동네의 네 사람" kind="Diagram" note="노인, 주부, 대학생, 직장인이 하루에 머무는 시간과 다니는 곳. 뒤의 그림에서는 이 네 사람을 주민으로 묶는다.">
         <img src={`${base}/users.jpg`} alt="노인, 주부, 대학생, 직장인 네 사람의 나이, 활동 범위, 하루 시간대와 동네 안의 이동 범위를 그린 그림" width="2400" height="1233" loading="lazy" />
       </Figure>
@@ -212,7 +212,7 @@ const legend2 = "1 Media Lounge · 2 Information · 3 Cooking Library · 4 Study
   .gap { margin-top: 72px; }
   .gap-s { margin-top: 28px; }
 
-  .keep { position: relative; container-type: inline-size; }
+  .keep { position: relative; }
   .keep i, .key i { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--accent); background: #fff; }
   .keep i { position: absolute; transform: translate(-50%, -50%); }
   .keep i.new, .key i.new { background: var(--accent); }
