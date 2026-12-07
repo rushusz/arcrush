@@ -11,9 +11,10 @@ const years = [...new Set(sorted.map((n) => n.date.slice(0, 4)))];
       <section>
         <h2>{y}</h2>
         <ul>
-          {sorted.filter((n) => n.date.startsWith(y)).map((n) => (
-            <li><time>{n.date}</time>{n.href ? <a href={n.href}>{n.text}</a> : <span>{n.text}</span>}</li>
-          ))}
+          {sorted.filter((n) => n.date.startsWith(y)).map((n) => {
+            const ext = n.href?.startsWith("http");
+            return <li><time>{n.date}</time>{n.href ? <a href={n.href} target={ext ? "_blank" : undefined} rel={ext ? "noopener noreferrer" : undefined}>{n.text}</a> : <span>{n.text}</span>}</li>;
+          })}
         </ul>
       </section>
     ))}

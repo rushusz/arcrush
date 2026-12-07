@@ -24,11 +24,14 @@ const total = String(works.length).padStart(2, "0");
       <h1>도시의 단절을 길과 머무는 장소로 연결하는 건축</h1>
     </div>
     <ol class="toc">
-      {works.map((w) => (
-        <li style={`--accent:${w.accent}`}>
-          <a href={w.href}><b>{w.no}</b><span class="k">{w.keyword}</span><span class="tt">{w.title}</span></a>
-        </li>
-      ))}
+      {works.map((w) => {
+        const ext = w.href?.startsWith("http");
+        return (
+          <li style={`--accent:${w.accent}`}>
+            <a href={w.href} target={ext ? "_blank" : undefined} rel={ext ? "noopener noreferrer" : undefined}><b>{w.no}</b><span class="k">{w.keyword}</span><span class="tt">{w.title}</span></a>
+          </li>
+        );
+      })}
     </ol>
   </section>
 
@@ -36,8 +39,9 @@ const total = String(works.length).padStart(2, "0");
     {works.map((_, i) => <i class="snap" style={`top:calc(${i} * 100svh)`} aria-hidden="true"></i>)}
     {works.map((w, i) => {
       const img = images[w.slug];
+      const ext = w.href?.startsWith("http");
       return (
-        <a class="sheet" href={w.href} style={`--accent:${w.accent}`} aria-label={`${w.no} ${w.title}`}>
+        <a class="sheet" href={w.href} target={ext ? "_blank" : undefined} rel={ext ? "noopener noreferrer" : undefined} style={`--accent:${w.accent}`} aria-label={`${w.no} ${w.title}`}>
           <div class="bar"><span><strong>{w.no}</strong> / {total}</span><span class="soft">{w.term} · {w.site}</span></div>
           <div class="body">
             <div class="txt">

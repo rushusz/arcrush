@@ -42,9 +42,9 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
         {index.map((b, i) => <li data-target={`b-${b.name}`} class={i === 0 ? "on" : ""}><a href={`#b-${b.name}`}>{b.label}</a></li>)}
       </ul>
       <nav class="pn" aria-label="작품 이동">
-        <a href={prev.href} aria-label={`이전 작품 ${prev.title}`}>← {prev.no}</a>
+        <a href={prev.href} target={prev.href?.startsWith("http") ? "_blank" : undefined} rel={prev.href?.startsWith("http") ? "noopener noreferrer" : undefined} aria-label={`이전 작품 ${prev.title}${prev.href?.startsWith("http") ? " (새 창에서 열림)" : ""}`}>← {prev.no}</a>
         <a href="/#works">Projects</a>
-        <a href={next.href} aria-label={`다음 작품 ${next.title}`}>{next.no} →</a>
+        <a href={next.href} target={next.href?.startsWith("http") ? "_blank" : undefined} rel={next.href?.startsWith("http") ? "noopener noreferrer" : undefined} aria-label={`다음 작품 ${next.title}${next.href?.startsWith("http") ? " (새 창에서 열림)" : ""}`}>{next.no} →</a>
       </nav>
     </aside>
 
