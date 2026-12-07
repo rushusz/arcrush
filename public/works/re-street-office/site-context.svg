@@ -1,211 +1,200 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Paperlogy, 'Apple SD Gothic Neo', sans-serif">
-  <rect width="1200" height="560" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 780" width="1600" height="780" font-family="Paperlogy, 'Apple SD Gothic Neo', sans-serif">
+  <rect width="1600" height="780" fill="#ffffff"/>
 
-  <!-- Header -->
-  <text x="64" y="38" font-size="16" font-weight="400" fill="#231f20">대지 맥락 및 보행 흐름 배치도</text>
-  <text x="278" y="38" font-size="11.5" font-weight="300" fill="#64615d">성수동 1가(뚝섬) · 3면 도로(25 m · 17 m · 4 m) · 북측 2호선 고가 선로 · 동측 외부 계단 시작</text>
+  <!-- Main Map Viewport Frame (64, 42 .. 1536, 584) -->
+  <g transform="translate(64, 42)">
+    <defs>
+      <clipPath id="mapClip05"><rect x="1" y="1" width="1470" height="540"/></clipPath>
+      <clipPath id="siteClip05"><polygon points="668.6,224.0 944.0,224.0 944.0,395.5 711.6,395.5"/></clipPath>
+    </defs>
 
-  <!-- Map frame (scale: 10 m = 44 px, 40 m = 176 px) -->
-  <g transform="translate(64, 58)">
-    <rect x="0" y="0" width="1072" height="432" fill="#ffffff" stroke="#e4e2dd" stroke-width="1"/>
-    <clipPath id="map-clip"><rect x="1" y="1" width="1070" height="430"/></clipPath>
+    <rect x="0" y="0" width="1472" height="542" fill="#ffffff" stroke="#231f20" stroke-width="1.1"/>
 
-    <g clip-path="url(#map-clip)">
-      <!-- Surrounding urban blocks (only palette colors: #efede8 fill, #e4e2dd stroke) -->
-      <g fill="#efede8" stroke="#e4e2dd" stroke-width="0.9">
-        <!-- North blocks (across 25 m road & Line 2, y=10..66) -->
-        <rect x="18" y="12" width="64" height="52"/>
-        <rect x="94" y="14" width="72" height="50"/>
-        <rect x="178" y="12" width="58" height="52"/>
-        <rect x="248" y="16" width="84" height="48"/>
-        <rect x="348" y="12" width="82" height="52"/>
-        <rect x="444" y="14" width="76" height="50"/>
-        <rect x="534" y="12" width="96" height="52"/>
-        <rect x="644" y="14" width="84" height="50"/>
-        <rect x="742" y="12" width="92" height="52"/>
-        <rect x="848" y="16" width="86" height="48"/>
-        <rect x="948" y="12" width="108" height="52"/>
+    <g clip-path="url(#mapClip05)">
+      <!-- Surrounding Urban Blocks -->
+      <rect x="18" y="16" width="82" height="58" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="24" y="22" width="70" height="46" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="114" y="20" width="96" height="54" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="120" y="26" width="84" height="42" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="224" y="16" width="78" height="58" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="230" y="22" width="66" height="46" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="316" y="22" width="112" height="52" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="322" y="28" width="100" height="40" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="442" y="16" width="106" height="58" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="448" y="22" width="94" height="46" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="562" y="20" width="94" height="54" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="568" y="26" width="82" height="42" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="670" y="16" width="124" height="58" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="676" y="22" width="112" height="46" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="808" y="20" width="108" height="54" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="814" y="26" width="96" height="42" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="930" y="16" width="118" height="58" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="936" y="22" width="106" height="46" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1062" y="22" width="106" height="52" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1068" y="28" width="94" height="40" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1182" y="16" width="122" height="58" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1188" y="22" width="110" height="46" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1318" y="20" width="114" height="54" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1324" y="26" width="102" height="42" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1446" y="16" width="132" height="58" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1452" y="22" width="120" height="46" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><polygon points="18,230 556.0,230 582.0,334 18,334" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><line x1="160" y1="230" x2="160" y2="334" stroke="#d5d2cc" stroke-width="0.8"/><line x1="340" y1="230" x2="340" y2="334" stroke="#d5d2cc" stroke-width="0.8"/><rect x="20" y="348" width="92" height="72" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="26" y="354" width="80" height="60" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="128" y="348" width="92" height="72" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="134" y="354" width="80" height="60" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="236" y="348" width="92" height="72" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="242" y="354" width="80" height="60" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="344" y="348" width="92" height="72" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="350" y="354" width="80" height="60" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="452" y="348" width="92" height="72" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="458" y="354" width="80" height="60" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="20" y="436" width="92" height="86" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="26" y="442" width="80" height="74" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="128" y="436" width="92" height="86" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="134" y="442" width="80" height="74" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="236" y="436" width="92" height="86" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="242" y="442" width="80" height="74" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="344" y="436" width="92" height="86" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="350" y="442" width="80" height="74" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="452" y="436" width="92" height="86" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="458" y="442" width="80" height="74" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="964" y="224" width="212" height="168" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="970" y="230" width="200" height="156" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1194" y="224" width="114" height="78" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1200" y="230" width="102" height="66" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1324" y="224" width="124" height="84" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1330" y="230" width="112" height="72" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1194" y="316" width="118" height="76" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1200" y="322" width="106" height="64" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1328" y="322" width="120" height="70" fill="#efede8" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1334" y="328" width="108" height="58" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="736" y="430" width="58" height="42" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="806" y="430" width="52" height="42" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="870" y="430" width="64" height="42" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="946" y="430" width="54" height="42" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1012" y="430" width="68" height="42" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1092" y="430" width="58" height="42" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1162" y="430" width="66" height="42" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1240" y="430" width="78" height="42" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1330" y="430" width="86" height="42" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="736" y="484" width="58" height="44" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="742" y="490" width="46" height="32" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="806" y="484" width="52" height="44" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="870" y="484" width="64" height="44" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="876" y="490" width="52" height="32" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="946" y="484" width="54" height="44" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1012" y="484" width="68" height="44" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1018" y="490" width="56" height="32" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1092" y="484" width="58" height="44" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1098" y="490" width="46" height="32" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1162" y="484" width="66" height="44" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1168" y="490" width="54" height="32" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1240" y="484" width="78" height="44" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1246" y="490" width="66" height="32" fill="none" stroke="#e4e2dd" stroke-width="0.6"/><rect x="1330" y="484" width="86" height="44" fill="#f4f2ee" stroke="#c8c4bc" stroke-width="0.9"/><rect x="1336" y="490" width="74" height="32" fill="none" stroke="#e4e2dd" stroke-width="0.6"/>
 
-        <!-- West blocks (across 17 m angled road) -->
-        <polygon points="18,188 320,188 344,274 18,274"/>
-        <rect x="24" y="290" width="82" height="54"/>
-        <rect x="118" y="290" width="92" height="54"/>
-        <rect x="222" y="290" width="112" height="54"/>
-        <rect x="24" y="358" width="96" height="58"/>
-        <rect x="134" y="358" width="88" height="58"/>
-        <rect x="236" y="358" width="118" height="58"/>
+      <!-- Road Curb Lines & Centerlines (25m North, 17m West, 4m South) -->
+      <g stroke="#767470" stroke-width="1.0">
+        <!-- North 25 m Arterial Road -->
+        <line x1="0" y1="84.0" x2="1472" y2="84.0"/>
+        <line x1="0" y1="91.0" x2="1472" y2="91.0" stroke="#c8c4bc" stroke-width="0.7"/>
+        <line x1="0" y1="219.0" x2="1472" y2="219.0"/>
+        <line x1="0" y1="211.0" x2="1472" y2="211.0" stroke="#c8c4bc" stroke-width="0.7"/>
+        <!-- Road centerline -->
+        <line x1="0" y1="169.5" x2="1472" y2="169.5" stroke="#b8b4ac" stroke-width="0.8" stroke-dasharray="14 6 2 6"/>
 
-        <!-- East adjacent blocks (right of site x=680..) -->
-        <rect x="684" y="188" width="194" height="136"/>
-        <rect x="894" y="188" width="76" height="62"/>
-        <rect x="984" y="188" width="72" height="68"/>
-        <rect x="894" y="264" width="82" height="60"/>
-        <rect x="990" y="270" width="66" height="54"/>
+        <!-- West 17 m Angled Road -->
+        <line x1="568.0" y1="219.0" x2="648.7" y2="542"/>
+        <line x1="662.6" y1="219.0" x2="743.3" y2="542"/>
+        <line x1="615.3" y1="219.0" x2="696.0" y2="542" stroke="#b8b4ac" stroke-width="0.8" stroke-dasharray="14 6 2 6"/>
 
-        <!-- South blocks (low-rise dense residential neighborhood across 4 m rear alley, y=354..426) -->
-        <rect x="478" y="354" width="46" height="32"/>
-        <rect x="534" y="354" width="42" height="32"/>
-        <rect x="586" y="354" width="50" height="32"/>
-        <rect x="646" y="354" width="44" height="32"/>
-        <rect x="700" y="354" width="54" height="32"/>
-        <rect x="764" y="354" width="48" height="32"/>
-        <rect x="822" y="354" width="56" height="32"/>
-        <rect x="894" y="354" width="72" height="32"/>
-        <rect x="980" y="354" width="76" height="32"/>
-        <rect x="488" y="394" width="52" height="32"/>
-        <rect x="550" y="394" width="46" height="32"/>
-        <rect x="606" y="394" width="54" height="32"/>
-        <rect x="670" y="394" width="48" height="32"/>
-        <rect x="728" y="394" width="58" height="32"/>
-        <rect x="796" y="394" width="52" height="32"/>
-        <rect x="858" y="394" width="64" height="32"/>
-        <rect x="936" y="394" width="120" height="32"/>
+        <!-- South 4 m Rear Alley -->
+        <line x1="705.6" y1="400.0" x2="1472" y2="400.0"/>
+        <line x1="711.6" y1="421.6" x2="1472" y2="421.6"/>
       </g>
 
-      <!-- Road network geometry (proportional: 25 m = 110 px, 17 m = 75 px, 4 m = 18 px) -->
-      <g stroke="#767470" stroke-opacity="0.45" stroke-width="1">
-        <!-- North 25 m arterial road (y=72..182) -->
-        <line x1="0" y1="72" x2="1072" y2="72"/>
-        <line x1="0" y1="182" x2="1072" y2="182"/>
-        <!-- West 17 m road (angled, width=75 px) -->
-        <line x1="332" y1="182" x2="398" y2="432"/>
-        <line x1="407" y1="182" x2="473" y2="432"/>
-        <!-- South 4 m rear alley (y=330..348) -->
-        <line x1="446" y1="330" x2="886" y2="330"/>
-        <line x1="451" y1="348" x2="886" y2="348"/>
+      <!-- Pedestrian Crosswalks -->
+      <g stroke="#767470" stroke-width="2.2" stroke-dasharray="3 3">
+        <line x1="654" y1="158" x2="654" y2="212"/>
+        <line x1="664" y1="158" x2="664" y2="212"/>
+        <line x1="578" y1="268" x2="666" y2="246"/>
+        <line x1="581" y1="278" x2="669" y2="256"/>
       </g>
 
-      <!-- Metro Line 2 elevated railway (running east-west along North 25 m road) -->
-      <g stroke="#231f20">
-        <line x1="0" y1="110" x2="1072" y2="110" stroke-width="1.6"/>
-        <line x1="0" y1="118" x2="1072" y2="118" stroke-width="1.6"/>
-        <line x1="0" y1="114" x2="1072" y2="114" stroke-width="1.2" stroke-dasharray="4 6"/>
-      </g>
-      <!-- Elevated piers -->
-      <g fill="#231f20">
-        <rect x="90" y="107" width="6" height="14"/>
-        <rect x="230" y="107" width="6" height="14"/>
-        <rect x="370" y="107" width="6" height="14"/>
-        <rect x="510" y="107" width="6" height="14"/>
-        <rect x="650" y="107" width="6" height="14"/>
-        <rect x="790" y="107" width="6" height="14"/>
-        <rect x="930" y="107" width="6" height="14"/>
+      <!-- Metro Line 2 Elevated Railway (Double Tracks + Ties + Piers) -->
+      <line x1="8" y1="131" x2="8" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="20" y1="131" x2="20" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="32" y1="131" x2="32" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="44" y1="131" x2="44" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="56" y1="131" x2="56" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="68" y1="131" x2="68" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="80" y1="131" x2="80" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="92" y1="131" x2="92" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="104" y1="131" x2="104" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="116" y1="131" x2="116" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="128" y1="131" x2="128" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="140" y1="131" x2="140" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="152" y1="131" x2="152" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="164" y1="131" x2="164" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="176" y1="131" x2="176" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="188" y1="131" x2="188" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="200" y1="131" x2="200" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="212" y1="131" x2="212" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="224" y1="131" x2="224" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="236" y1="131" x2="236" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="248" y1="131" x2="248" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="260" y1="131" x2="260" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="272" y1="131" x2="272" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="284" y1="131" x2="284" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="296" y1="131" x2="296" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="308" y1="131" x2="308" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="320" y1="131" x2="320" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="332" y1="131" x2="332" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="344" y1="131" x2="344" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="356" y1="131" x2="356" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="368" y1="131" x2="368" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="380" y1="131" x2="380" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="392" y1="131" x2="392" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="404" y1="131" x2="404" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="416" y1="131" x2="416" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="428" y1="131" x2="428" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="440" y1="131" x2="440" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="452" y1="131" x2="452" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="464" y1="131" x2="464" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="476" y1="131" x2="476" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="488" y1="131" x2="488" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="500" y1="131" x2="500" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="512" y1="131" x2="512" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="524" y1="131" x2="524" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="536" y1="131" x2="536" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="548" y1="131" x2="548" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="560" y1="131" x2="560" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="572" y1="131" x2="572" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="584" y1="131" x2="584" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="596" y1="131" x2="596" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="608" y1="131" x2="608" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="620" y1="131" x2="620" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="632" y1="131" x2="632" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="644" y1="131" x2="644" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="656" y1="131" x2="656" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="668" y1="131" x2="668" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="680" y1="131" x2="680" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="692" y1="131" x2="692" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="704" y1="131" x2="704" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="716" y1="131" x2="716" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="728" y1="131" x2="728" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="740" y1="131" x2="740" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="752" y1="131" x2="752" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="764" y1="131" x2="764" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="776" y1="131" x2="776" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="788" y1="131" x2="788" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="800" y1="131" x2="800" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="812" y1="131" x2="812" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="824" y1="131" x2="824" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="836" y1="131" x2="836" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="848" y1="131" x2="848" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="860" y1="131" x2="860" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="872" y1="131" x2="872" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="884" y1="131" x2="884" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="896" y1="131" x2="896" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="908" y1="131" x2="908" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="920" y1="131" x2="920" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="932" y1="131" x2="932" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="944" y1="131" x2="944" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="956" y1="131" x2="956" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="968" y1="131" x2="968" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="980" y1="131" x2="980" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="992" y1="131" x2="992" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1004" y1="131" x2="1004" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1016" y1="131" x2="1016" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1028" y1="131" x2="1028" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1040" y1="131" x2="1040" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1052" y1="131" x2="1052" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1064" y1="131" x2="1064" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1076" y1="131" x2="1076" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1088" y1="131" x2="1088" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1100" y1="131" x2="1100" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1112" y1="131" x2="1112" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1124" y1="131" x2="1124" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1136" y1="131" x2="1136" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1148" y1="131" x2="1148" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1160" y1="131" x2="1160" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1172" y1="131" x2="1172" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1184" y1="131" x2="1184" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1196" y1="131" x2="1196" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1208" y1="131" x2="1208" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1220" y1="131" x2="1220" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1232" y1="131" x2="1232" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1244" y1="131" x2="1244" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1256" y1="131" x2="1256" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1268" y1="131" x2="1268" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1280" y1="131" x2="1280" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1292" y1="131" x2="1292" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1304" y1="131" x2="1304" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1316" y1="131" x2="1316" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1328" y1="131" x2="1328" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1340" y1="131" x2="1340" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1352" y1="131" x2="1352" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1364" y1="131" x2="1364" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1376" y1="131" x2="1376" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1388" y1="131" x2="1388" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1400" y1="131" x2="1400" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1412" y1="131" x2="1412" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1424" y1="131" x2="1424" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1436" y1="131" x2="1436" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1448" y1="131" x2="1448" y2="141" stroke="#64615d" stroke-width="0.8"/><line x1="1460" y1="131" x2="1460" y2="141" stroke="#64615d" stroke-width="0.8"/>
+      <line x1="0" y1="131" x2="1472" y2="131" stroke="#231f20" stroke-width="1.8"/>
+      <line x1="0" y1="141" x2="1472" y2="141" stroke="#231f20" stroke-width="1.8"/>
+      <rect x="72" y="127" width="8" height="18" fill="#231f20"/><rect x="212" y="127" width="8" height="18" fill="#231f20"/><rect x="352" y="127" width="8" height="18" fill="#231f20"/><rect x="492" y="127" width="8" height="18" fill="#231f20"/><rect x="632" y="127" width="8" height="18" fill="#231f20"/><rect x="772" y="127" width="8" height="18" fill="#231f20"/><rect x="912" y="127" width="8" height="18" fill="#231f20"/><rect x="1052" y="127" width="8" height="18" fill="#231f20"/><rect x="1192" y="127" width="8" height="18" fill="#231f20"/><rect x="1332" y="127" width="8" height="18" fill="#231f20"/>
+
+      <!-- === TARGET SITE: RE:STREET Office (2,462 m², 51,000 × 31,750 mm) === -->
+      <polygon points="668.6,224.0 944.0,224.0 944.0,395.5 711.6,395.5" fill="#D4322C" fill-opacity="0.12" stroke="#D4322C" stroke-width="2.4"/>
+      <!-- Structural Grid inside Site (X1–X6, Y1–Y4) -->
+      <g clip-path="url(#siteClip05)">
+        <line x1="701.0" y1="224.0" x2="701.0" y2="395.5" stroke="#D4322C" stroke-opacity="0.38" stroke-width="0.85" stroke-dasharray="4 3"/><line x1="741.5" y1="224.0" x2="741.5" y2="395.5" stroke="#D4322C" stroke-opacity="0.38" stroke-width="0.85" stroke-dasharray="4 3"/><line x1="811.7" y1="224.0" x2="811.7" y2="395.5" stroke="#D4322C" stroke-opacity="0.38" stroke-width="0.85" stroke-dasharray="4 3"/><line x1="876.5" y1="224.0" x2="876.5" y2="395.5" stroke="#D4322C" stroke-opacity="0.38" stroke-width="0.85" stroke-dasharray="4 3"/><line x1="668.6" y1="260.7" x2="944.0" y2="260.7" stroke="#D4322C" stroke-opacity="0.38" stroke-width="0.85" stroke-dasharray="4 3"/><line x1="668.6" y1="304.5" x2="944.0" y2="304.5" stroke="#D4322C" stroke-opacity="0.38" stroke-width="0.85" stroke-dasharray="4 3"/>
       </g>
 
-      <!-- Pedestrian crosswalks at intersection -->
-      <g stroke="#767470" stroke-width="2" stroke-dasharray="2.5 2.5">
-        <line x1="414" y1="130" x2="414" y2="178"/>
-        <line x1="422" y1="130" x2="422" y2="178"/>
-        <line x1="342" y1="226" x2="410" y2="208"/>
-        <line x1="344" y1="234" x2="412" y2="216"/>
-      </g>
+      <!-- Formal Road Width & Site Dimensions (mm) — ZERO overlap! -->
+      <!-- 25,000 North road width (with clean white label halo below railway) -->
+      <line x1="1396" y1="84.0" x2="1396" y2="219.0" stroke="#64615d" stroke-width="0.85"/>
+      <line x1="1392" y1="88.0" x2="1400" y2="80.0" stroke="#231f20" stroke-width="1.2"/>
+      <line x1="1392" y1="223.0" x2="1400" y2="215.0" stroke="#231f20" stroke-width="1.2"/>
+      <rect x="1378" y="160" width="16" height="44" fill="#ffffff"/>
+      <text x="1390" y="182" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d" transform="rotate(-90 1390 182)">25,000</text>
+      <!-- 17,000 West road width -->
+      <line x1="612" y1="454" x2="704" y2="431" stroke="#64615d" stroke-width="0.9"/>
+      <line x1="609" y1="459" x2="615" y2="449" stroke="#231f20" stroke-width="1.2"/>
+      <line x1="701" y1="436" x2="707" y2="426" stroke="#231f20" stroke-width="1.2"/>
+      <rect x="634" y="424" width="48" height="14" fill="#ffffff"/>
+      <text x="658" y="435" text-anchor="middle" font-size="10" fill="#64615d">17,000</text>
+      <!-- 4,000 South alley width (clean horizontal callout to right so zero clash with 21.6px alley!) -->
+      <line x1="1152" y1="400.0" x2="1152" y2="421.6" stroke="#64615d" stroke-width="0.9"/>
+      <line x1="1149" y1="403.0" x2="1155" y2="397.0" stroke="#231f20" stroke-width="1.1"/>
+      <line x1="1149" y1="424.6" x2="1155" y2="418.6" stroke="#231f20" stroke-width="1.1"/>
+      <rect x="1158" y="403.0" width="38" height="14" fill="#ffffff"/>
+      <text x="1162" y="414.0" font-size="10" fill="#64615d">4,000</text>
+      <!-- Site 51,000 (cleanly above road centerline at y=166) & 31,750 (cleanly spaced at X_SITE_R+10 with white halo) -->
+      <line x1="668.6" y1="168.0" x2="944.0" y2="168.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="664.8" y1="171.8" x2="672.4" y2="164.2" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="940.2" y1="171.8" x2="947.8" y2="164.2" stroke="#231f20" stroke-width="1.2"/>
+  <text x="806.3" y="163.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">51,000 (X1–X6)</text>
+      <line x1="956.0" y1="224.0" x2="956.0" y2="395.5" stroke="#64615d" stroke-width="0.85"/>
+      <line x1="952.0" y1="228.0" x2="960.0" y2="220.0" stroke="#231f20" stroke-width="1.1"/>
+      <line x1="952.0" y1="399.5" x2="960.0" y2="391.5" stroke="#231f20" stroke-width="1.1"/>
+      <rect x="948.0" y="287.7" width="15" height="44" fill="#ffffff"/>
+      <text x="959.0" y="309.7" text-anchor="middle" font-size="10" fill="#64615d" transform="rotate(-90 959.0 309.7)">31,750</text>
 
-      <!-- === TARGET SITE: RE:STREET Office (2,462 m², grid 51 m × 31.75 m = 224.4 × 139.7 px) === -->
-      <polygon points="414,186 668,186 668,326 450,326" fill="#D4322C" fill-opacity="0.14" stroke="#D4322C" stroke-width="2.4"/>
+      <!-- === PEDESTRIAN & VEHICLE CIRCULATION FLOWS === -->
+      <!-- Primary Flow: Ttukseom Station (West) along 25m sidewalk -> NE Exterior Stair -> climbs East to West (1F–5F Main Street) -->
+      <path d="M 118,205 L 916,205 Q 930,205 930,222 L 930,304 Q 930,318 916,318 L 732,318" fill="none" stroke="#D4322C" stroke-width="2.8"/>
+      <polygon points="722,318 735,312 735,324" fill="#D4322C"/>
+      <!-- Secondary Flow 1: From East along 25m sidewalk into NE Exterior Stair -->
+      <path d="M 1220,205 L 948,205 Q 930,205 930,222" fill="none" stroke="#D4322C" stroke-width="1.8" stroke-dasharray="7 4"/>
+      <!-- Secondary Flow 2: Central 1F Main Ent. from North 25m sidewalk -->
+      <line x1="808" y1="205" x2="808" y2="238" stroke="#D4322C" stroke-width="2.0" stroke-dasharray="5 3"/>
+      <polygon points="808,244 803,234 813,234" fill="#D4322C"/>
+      <!-- Secondary Flow 3: From SW 17m crosswalk into West Pop-up / Core -->
+      <path d="M 556,318 Q 618,298 672,298" fill="none" stroke="#D4322C" stroke-width="1.8" stroke-dasharray="5 3"/>
+      <polygon points="679,298 669,293 669,303" fill="#D4322C"/>
+      <!-- Vehicle Entry from SE 4m rear alley -->
+      <line x1="892" y1="416" x2="892" y2="401" stroke="#231f20" stroke-width="1.8"/>
+      <polygon points="892,395 887,404 897,404" fill="#231f20"/>
 
-      <!-- Building structural grid hint inside site (exact bay ratio: X1-X6 = 6/7.5/13/12/12.5 m, Y = 6.8/8.1/16.85 m) -->
-      <g stroke="#D4322C" stroke-opacity="0.32" stroke-width="0.8" stroke-dasharray="3 3">
-        <line x1="446" y1="186" x2="446" y2="326"/>
-        <line x1="479" y1="186" x2="479" y2="326"/>
-        <line x1="536" y1="186" x2="536" y2="326"/>
-        <line x1="589" y1="186" x2="589" y2="326"/>
-        <line x1="644" y1="186" x2="644" y2="326"/>
-        <line x1="422" y1="216" x2="668" y2="216"/>
-        <line x1="431" y1="252" x2="668" y2="252"/>
-      </g>
+      <!-- Crisp Context & Flow Labels with White Halo Backing -->
+      <rect x="28" y="102" width="188" height="19" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="34" y="116" font-size="11.5" font-weight="400" fill="#231f20">← 뚝섬역 방면 (지하철 2호선)</text>
 
-      <!-- === PEDESTRIAN FLOWS (matching plan-1f.webp & Climb.astro!) === -->
-      <!-- Primary Flow: Ttukseom Station (West) along 25 m sidewalk -> NE Exterior Stair (X5-X6 East end) -> climbs East to West (1F->5F Main Street) -->
-      <path d="M 106,166 L 642,166 Q 656,166 656,184 L 656,246 Q 656,258 644,258 L 490,258" fill="none" stroke="#D4322C" stroke-width="2.4"/>
-      <polygon points="484,258 494,253 494,263" fill="#D4322C"/>
+      <rect x="1082" y="102" width="176" height="19" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="1088" y="116" font-size="11.5" font-weight="400" fill="#231f20">지하철 2호선 고가 선로 →</text>
 
-      <!-- Secondary Flow 1: From East along 25 m sidewalk into NE Exterior Stair -->
-      <path d="M 876,166 L 672,166 Q 656,166 656,184" fill="none" stroke="#D4322C" stroke-width="1.8" stroke-dasharray="6 3"/>
+      <rect x="278" y="156" width="122" height="17" fill="#ffffff" fill-opacity="0.9"/>
+      <text x="339" y="169" text-anchor="middle" font-size="11" fill="#64615d">전면 도로 (25 m)</text>
 
-      <!-- Secondary Flow 2: Central 1F Flea Market Main Ent. from North 25 m sidewalk -->
-      <line x1="536" y1="166" x2="536" y2="196" stroke="#D4322C" stroke-width="1.8" stroke-dasharray="5 3"/>
-      <polygon points="536,201 532,193 540,193" fill="#D4322C"/>
+      <rect x="1080" y="156" width="122" height="17" fill="#ffffff" fill-opacity="0.9"/>
+      <text x="1141" y="169" text-anchor="middle" font-size="11" fill="#64615d">전면 도로 (25 m)</text>
 
-      <!-- Secondary Flow 3: From SW 17 m crosswalk into West Pop-up / Core -->
-      <path d="M 328,266 Q 374,248 424,248" fill="none" stroke="#D4322C" stroke-width="1.8" stroke-dasharray="5 3"/>
-      <polygon points="430,248 421,244 421,252" fill="#D4322C"/>
+      <rect x="762" y="182" width="92" height="15" fill="#ffffff" fill-opacity="0.95"/>
+      <text x="808" y="193" text-anchor="middle" font-size="10" font-weight="400" fill="#D4322C">1F Main Ent.</text>
 
-      <!-- Vehicle entry from South-East 4 m rear alley (X5-X6, matching plan-1f.webp) -->
-      <line x1="616" y1="344" x2="616" y2="331" stroke="#231f20" stroke-width="1.6"/>
-      <polygon points="616,326 612,334 620,334" fill="#231f20"/>
+      <rect x="946" y="182" width="110" height="15" fill="#ffffff" fill-opacity="0.95"/>
+      <text x="1001" y="193" text-anchor="middle" font-size="10" font-weight="400" fill="#D4322C">외부 계단 시작 (UP)</text>
 
-      <!-- Labels with clean white backing -->
-      <!-- Metro Line 2 & Ttukseom Station -->
-      <rect x="22" y="84" width="166" height="18" fill="#ffffff"/>
-      <text x="26" y="97" font-size="11" font-weight="400" fill="#231f20">← 뚝섬역 방면 (지하철 2호선)</text>
+      <rect x="612" y="486" width="114" height="17" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="669" y="499" text-anchor="middle" font-size="11" fill="#64615d">측면 도로 (17 m)</text>
 
-      <rect x="760" y="84" width="154" height="18" fill="#ffffff"/>
-      <text x="764" y="97" font-size="11" font-weight="400" fill="#231f20">지하철 2호선 고가 선로 →</text>
+      <rect x="914" y="402" width="176" height="17" fill="#ffffff" fill-opacity="0.94"/>
+      <text x="1002" y="414" text-anchor="middle" font-size="10.5" fill="#64615d">후면 도로 (4 m) · 차량 진출입</text>
 
-      <!-- 25 m road labels -->
-      <rect x="196" y="130" width="110" height="16" fill="#ffffff"/>
-      <text x="251" y="142" font-size="10.5" fill="#64615d" text-anchor="middle">전면 도로 (25 m)</text>
+      <rect x="868" y="454" width="172" height="20" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="954" y="468" text-anchor="middle" font-size="11" fill="#64615d">남측 저층 주거지 · 골목</text>
 
-      <rect x="732" y="130" width="110" height="16" fill="#ffffff"/>
-      <text x="787" y="142" font-size="10.5" fill="#64615d" text-anchor="middle">전면 도로 (25 m)</text>
+      <rect x="706" y="34" width="168" height="20" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="790" y="48" text-anchor="middle" font-size="11" fill="#64615d">북측 업무 · 근린생활 블록</text>
 
-      <!-- Central 1F entrance badge & NE stair start badge -->
-      <rect x="492" y="145" width="88" height="15" fill="#ffffff"/>
-      <text x="536" y="156" font-size="9.5" fill="#D4322C" text-anchor="middle">1F Main Ent.</text>
+      <!-- Site Primary Badges (clear of red flow arrow at y=318!) -->
+      <rect x="702" y="256" width="212" height="24" fill="#ffffff" fill-opacity="0.94"/>
+      <text x="808" y="272" text-anchor="middle" font-size="12" font-weight="400" fill="#D4322C">대상지 · 2,462 m² (51 × 31.75 m)</text>
 
-      <rect x="668" y="145" width="96" height="15" fill="#ffffff"/>
-      <text x="716" y="156" font-size="9.5" font-weight="400" fill="#D4322C" text-anchor="middle">외부 계단 시작 (UP)</text>
-
-      <!-- West 17 m road -->
-      <rect x="334" y="352" width="102" height="16" fill="#ffffff"/>
-      <text x="385" y="364" font-size="10.5" fill="#64615d" text-anchor="middle">측면 도로 (17 m)</text>
-
-      <!-- South 4 m alley & SE vehicle access -->
-      <rect x="634" y="331" width="148" height="16" fill="#ffffff"/>
-      <text x="708" y="343" font-size="10.5" fill="#64615d" text-anchor="middle">후면 도로 (4 m) · 차량 진출입</text>
-
-      <rect x="556" y="376" width="150" height="18" fill="#ffffff" fill-opacity="0.92"/>
-      <text x="631" y="389" font-size="10.5" fill="#64615d" text-anchor="middle">남측 저층 주거지 · 골목</text>
-
-      <!-- Site title & Main Street flow badges (completely clear of red arrow at y=258!) -->
-      <rect x="452" y="212" width="190" height="22" fill="#ffffff" fill-opacity="0.92"/>
-      <text x="547" y="227" font-size="11.5" font-weight="400" fill="#D4322C" text-anchor="middle">대상지 · 2,462 m² (51×31.75 m)</text>
-
-      <rect x="458" y="280" width="188" height="20" fill="#ffffff" fill-opacity="0.92"/>
-      <text x="552" y="294" font-size="10.5" font-weight="400" fill="#D4322C" text-anchor="middle">← 1~5F Main Street (동→서 상승)</text>
-
-      <!-- Surrounding context label -->
-      <rect x="506" y="28" width="150" height="18" fill="#ffffff" fill-opacity="0.9"/>
-      <text x="581" y="41" font-size="10.5" fill="#64615d" text-anchor="middle">북측 업무 · 근린생활 블록</text>
+      <rect x="712" y="344" width="204" height="22" fill="#ffffff" fill-opacity="0.94"/>
+      <text x="814" y="359" text-anchor="middle" font-size="11" font-weight="400" fill="#D4322C">← 1–5F Main Street (동→서 상승)</text>
     </g>
   </g>
 
-  <!-- Footer: Scale bar (10 m = 44 px, 40 m = 176 px — exact match to site geometry!), Legend, North Arrow -->
-  <g transform="translate(64, 512)">
-    <rect x="0" y="0" width="44" height="5" fill="#231f20"/>
-    <rect x="44" y="0" width="44" height="5" fill="#ffffff" stroke="#231f20" stroke-width="0.9"/>
-    <rect x="88" y="0" width="88" height="5" fill="#231f20"/>
-    <text x="0" y="20" font-size="10.5" fill="#64615d">0</text>
-    <text x="44" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">10</text>
-    <text x="88" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">20</text>
-    <text x="176" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">40 m</text>
-
-    <!-- Legend -->
-    <g transform="translate(248, 4)">
-      <rect x="0" y="-6" width="14" height="12" fill="#D4322C" fill-opacity="0.14" stroke="#D4322C" stroke-width="1.5"/>
-      <text x="20" y="4" font-size="11" fill="#64615d">대상지 (3면 도로 접함)</text>
-      <line x1="168" y1="0" x2="196" y2="0" stroke="#D4322C" stroke-width="2.2"/>
-      <text x="204" y="4" font-size="11" fill="#64615d">보행 유입 · Main Street 상승</text>
-      <line x1="382" y1="-2" x2="410" y2="-2" stroke="#231f20" stroke-width="1.5"/>
-      <line x1="382" y1="3" x2="410" y2="3" stroke="#231f20" stroke-width="1.5"/>
-      <text x="418" y="4" font-size="11" fill="#64615d">지하철 2호선 고가 선로</text>
-    </g>
-
-    <!-- North arrow -->
-    <g transform="translate(1048, 8)">
-      <line x1="0" y1="14" x2="0" y2="-14" stroke="#231f20" stroke-width="1.3"/>
-      <polygon points="0,-16 -4,-7 4,-7" fill="#231f20"/>
-      <text x="10" y="-6" font-size="11" font-weight="400" fill="#231f20">N</text>
-    </g>
+  <!-- Drawing Title Badge, Graphic Scale 1:1000 (10 m = 54 px -> 40 m = 216 px) & North Arrow -->
+  
+  <g transform="translate(56, 650)">
+    <circle cx="18" cy="0" r="18" fill="#ffffff" stroke="#231f20" stroke-width="1.2"/>
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#231f20" stroke-width="0.9"/>
+    <text x="18" y="-4" text-anchor="middle" font-size="11" font-weight="400" fill="#231f20">1</text>
+    <text x="18" y="12" text-anchor="middle" font-size="10" font-weight="300" fill="#64615d">A</text>
+    <line x1="36" y1="0" x2="430" y2="0" stroke="#231f20" stroke-width="1.1"/>
+    <text x="46" y="-6" font-size="15" font-weight="400" fill="#231f20">대지 맥락 및 보행 흐름 배치도</text>
+    <text x="46" y="14" font-size="10.5" font-weight="300" fill="#64615d">SCALE = 1 : 1,000 · 성수동 1가(뚝섬) · 3면 도로 (25 m · 17 m · 4 m) · 2호선 고가</text>
   </g>
+
+  <g transform="translate(1224, 636)">
+    <text x="216" y="-4" text-anchor="end" font-size="9.5" font-weight="300" fill="#767470">GRAPHIC SCALE 1:1000</text>
+    <rect x="0" y="2" width="54" height="6" fill="#231f20" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="54" y="2" width="54" height="6" fill="#ffffff" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="108" y="2" width="108" height="6" fill="#231f20" stroke="#231f20" stroke-width="0.9"/>
+    <text x="0" y="21" text-anchor="middle" font-size="10" fill="#64615d">0</text>
+    <text x="54" y="21" text-anchor="middle" font-size="10" fill="#64615d">10</text>
+    <text x="108" y="21" text-anchor="middle" font-size="10" fill="#64615d">20</text>
+    <text x="216" y="21" text-anchor="middle" font-size="10" fill="#64615d">40 m</text>
+  </g>
+
+  <!-- Formal Architectural North Symbol -->
+  <g transform="translate(1514, 648)">
+    <circle cx="0" cy="0" r="18" fill="#ffffff" stroke="#231f20" stroke-width="1.0"/>
+    <polygon points="0,-17 -6,4 0,0 6,4" fill="#231f20"/>
+    <text x="0" y="13" text-anchor="middle" font-size="9.5" font-weight="400" fill="#231f20">N</text>
+  </g>
+
+  
+  <!-- Outer double architectural sheet frame -->
+  <rect x="14" y="14" width="1572" height="752" fill="none" stroke="#231f20" stroke-width="1.6"/>
+  <rect x="22" y="22" width="1556" height="736" fill="none" stroke="#231f20" stroke-width="0.9"/>
+
+  <!-- Bottom Title Block -->
+  <line x1="22" y1="704" x2="1578" y2="704" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1060" y1="704" x2="1060" y2="758" stroke="#231f20" stroke-width="0.9"/>
+  <line x1="1290" y1="704" x2="1290" y2="758" stroke="#231f20" stroke-width="0.9"/>
+  <line x1="1470" y1="704" x2="1470" y2="758" stroke="#231f20" stroke-width="0.9"/>
+
+  <text x="38" y="724" font-size="10.5" font-weight="400" fill="#231f20">* NOTES</text>
+  <text x="98" y="724" font-size="10.5" font-weight="300" fill="#64615d">1. 치수 단위: mm (배치 축척 1:1,000 비례 작도)  2. 1F 평면도 구조 그리드(X1–X6: 51,000 / Y1–Y4: 31,750) 기준 정합</text>
+  <g transform="translate(98, 741)">
+    <rect x="0" y="0" width="12" height="10" fill="#D4322C" fill-opacity="0.14" stroke="#D4322C" stroke-width="1.2"/><text x="18" y="9" font-size="10" fill="#64615d">대상지 (2,462 m² · 3면 도로)</text><line x1="158" y1="5" x2="186" y2="5" stroke="#D4322C" stroke-width="2.2"/><text x="192" y="9" font-size="10" fill="#64615d">보행 유입 · 1–5F Main Street 상승</text><line x1="366" y1="3" x2="394" y2="3" stroke="#231f20" stroke-width="1.4"/><line x1="366" y1="7" x2="394" y2="7" stroke="#231f20" stroke-width="1.4"/><text x="400" y="9" font-size="10" fill="#64615d">지하철 2호선 고가 선로</text>
+  </g>
+
+  <text x="1074" y="723" font-size="9.5" font-weight="300" fill="#767470">PROJECT</text>
+  <text x="1074" y="745" font-size="13.5" font-weight="400" fill="#231f20">05 RE:STREET OFFICE</text>
+
+  <text x="1304" y="723" font-size="9.5" font-weight="300" fill="#767470">DRAWING TITLE</text>
+  <text x="1304" y="745" font-size="13.5" font-weight="400" fill="#231f20">대지 배치도 (SITE PLAN)</text>
+
+  <text x="1484" y="723" font-size="9.5" font-weight="300" fill="#767470">DWG NO.</text>
+  <text x="1484" y="745" font-size="14.5" font-weight="400" fill="#231f20">A-001</text>
+
 </svg>
