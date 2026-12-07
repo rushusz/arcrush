@@ -7,7 +7,7 @@ import Stats from "../../components/common/Stats.astro";
 import WhoEnters from "../../components/works/epicerie-dobong/WhoEnters.astro";
 
 const base = "/works/epicerie-dobong";
-const specs = { advisor: "김일석, 임근영" };
+const specs = { advisor: "김일석, 임근영", area: "대지 13,008 m² (B1–5F · 기존 3동 보존)" };
 const credits = [
   ["Design", "류민석"],
   ["Studio", "2023-2 건축설계(6)"],
@@ -103,7 +103,7 @@ const legend2 = "1 Media Lounge · 2 Information · 3 Cooking Library · 4 Study
 
   <Fragment slot="technique">
     <div class="text">
-      <p>대지는 북쪽이 남쪽보다 2.7m 높다(Fig. 7). 이 높이 차를 써서 입구를 셋으로 나눴다. 등산객을 비롯한 방문객은 북쪽에서 2층으로 들어와 경사로를 따라 아트리움으로 내려온다. 아트리움은 네 동 사이의 가운데 마당이다. 주민은 서쪽 1층 입구에서 아트리움과 식료품점으로 곧장 들어온다. 직원과 식자재 차량은 남쪽에서 지하로 들어가 계단과 승강기가 있는 코어로 올라간다. 세 동선은 아트리움에서 만나고, 주민과 방문객은 같은 식탁에 앉는다(Fig. 8). 아트리움은 나무처럼 갈라지는 금속 구조물이 덮는다(Fig. 9). 일사는 Grasshopper로 기존 상태, 동쪽을 연 안, 수평 루버를 단 안을 비교했다(Fig. 10, 11).</p>
+      <p>대지는 북쪽이 남쪽보다 2.7 m 높다(Fig. 7). 이 높이 차를 써서 입구를 셋으로 나눴다. 등산객을 비롯한 방문객은 북쪽에서 2층으로 들어와 경사로를 따라 아트리움으로 내려온다. 아트리움은 네 동 사이의 가운데 마당이다. 주민은 서쪽 1층 입구에서 아트리움과 식료품점으로 곧장 들어온다. 직원과 식자재 차량은 남쪽에서 지하로 들어가 계단과 승강기가 있는 코어로 올라간다. 세 동선은 아트리움에서 만나고, 주민과 방문객은 같은 식탁에 앉는다(Fig. 8). 아트리움은 나무처럼 갈라지는 금속 구조물이 덮는다(Fig. 9). 일사는 Grasshopper로 기존 상태(sDA 49.15%, ASE 16.82%), 동쪽을 연 안(sDA 65.18%, ASE 20.89%), 수평 루버를 단 안(sDA 67.94%, ASE 13.4%)을 비교했다(Fig. 10, 11). 동측 개방으로 채광은 크게 늘었지만 눈부심(ASE)도 함께 높아졌고, 수평 루버를 결합한 안을 채택해 직사광선 부담을 낮추면서 실내 깊숙이 자연광을 확보했다.</p>
     </div>
     <div class="fig">
       <Stats items={[
@@ -128,7 +128,7 @@ const legend2 = "1 Media Lounge · 2 Information · 3 Cooking Library · 4 Study
       </Figure>
     </div>
     <div class="fig">
-      <Figure fig="10" title="일사 분석: 기존, 동측 개방, 수평 루버" kind="Diagram">
+      <Figure fig="10" title="일사 분석: 기존, 동측 개방, 수평 루버" kind="Diagram" note="수평 루버 안이 채광 자율성(sDA 67.94%)을 높이면서 눈부심(ASE 13.4%)을 가장 낮춰 최종 채택했다.">
         <img src={`${base}/solar.webp`} alt="기존, 동측 개방, 수평 루버 세 안의 실내 빛 분포를 세 가지 지표로 비교한 아홉 장의 그림" width="2400" height="1095" loading="lazy" />
       </Figure>
     </div>
