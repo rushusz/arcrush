@@ -10,27 +10,27 @@ const gap = 46;
 let cx = 80;
 const placed = items.map((it) => { const x = cx + (it.W * S) / 2; cx += it.W * S + gap; return { ...it, x }; });
 const width = cx - gap + 20;
-const top = 34;
+const top = 40;
 const hull = (x: number, W: number, D: number) => {
   const h = W * S / 2, d = D * S;
   return `M${x - h} ${top}L${x + h} ${top}L${x + h * 0.82} ${top + d * 0.45}L${x + h * 0.32} ${top + d}L${x - h * 0.32} ${top + d}L${x - h * 0.82} ${top + d * 0.45}Z`;
 };
 ---
-<svg viewBox={`0 0 ${width} 150`} role="img" aria-label="폭 3, 6, 10미터 Ring 단면. 폭이 넓어질수록 단면이 깊어진다.">
+<svg viewBox={`0 0 ${width} 168`} role="img" aria-label="폭 3, 6, 10미터 Ring 단면. 폭이 넓어질수록 단면이 깊어진다.">
   {placed.map((p) => (
     <g>
       <path d={hull(p.x, p.W, p.D)} fill="var(--track)" stroke="var(--ink)" stroke-width="1.2" />
       <line x1={p.x - p.W * S / 2} x2={p.x + p.W * S / 2} y1={top} y2={top} stroke="var(--accent)" stroke-width="3" />
-      <line x1={p.x} y1={top + p.D * S} x2={p.x + 18} y2="146" stroke="var(--ink)" stroke-width="2.4" />
-      <text x={p.x} y="20" text-anchor="middle">{p.label}</text>
-      <text x={p.x - 8} y={Math.min(top + p.D * S + 16, 146)} text-anchor="end">D {p.D.toFixed(2)} m</text>
+      <line x1={p.x} y1={top + p.D * S} x2={p.x + 18} y2="162" stroke="var(--ink)" stroke-width="2.4" />
+      <text x={p.x} y="24" text-anchor="middle">{p.label}</text>
+      <text x={p.x - 10} y={Math.min(top + p.D * S + 24, 160)} text-anchor="end">D {p.D.toFixed(2)} m</text>
     </g>
   ))}
-  <path d={`M${width - 20 - 2 * S} 142h${2 * S}`} stroke="var(--ink)" stroke-width="1.2" />
-  <text x={width - 20} y="134" text-anchor="end">2 m</text>
+  <path d={`M${width - 20 - 2 * S} 158h${2 * S}`} stroke="var(--ink)" stroke-width="1.2" />
+  <text x={width - 20} y="150" text-anchor="end">2 m</text>
 </svg>
 <style>
   svg { max-width: 860px; }
   text { font-size: 11px; fill: var(--ink); }
-  @media (max-width: 760px) { text { font-size: 22px; } }
+  @media (max-width: 760px) { text { font-size: 16px; } }
 </style>
