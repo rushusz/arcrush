@@ -1,351 +1,531 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" font-family="Paperlogy, 'Apple SD Gothic Neo', sans-serif">
-  <rect width="1200" height="540" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 780" width="1600" height="780" font-family="Paperlogy, 'Apple SD Gothic Neo', sans-serif">
+  <rect width="1600" height="780" fill="#ffffff"/>
+
+  <!-- Subtle vertical panel divider between 1F and 2F -->
+  <line x1="786" y1="42" x2="786" y2="686" stroke="#e4e2dd" stroke-width="1.0"/>
+
+  <!-- 1F Plan (left) -->
   <g id="plan-1f">
-  <text x="68.0" y="46.0" font-size="16" font-weight="400" fill="#231f20">1층 평면</text>
-  <text x="152.0" y="46.0" font-size="11.5" font-weight="300" fill="#64615d">EL ±0.0 m · 로비 · 카페 · 열린 열람실 · 목재 데크</text>
-  <line x1="68.0" y1="104.0" x2="68.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="68.0" y="96.0" font-size="10" fill="#767470" text-anchor="middle">X1</text>
-  <line x1="112.0" y1="104.0" x2="112.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="156.0" y1="104.0" x2="156.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="156.0" y="96.0" font-size="10" fill="#767470" text-anchor="middle">X3</text>
-  <line x1="200.0" y1="104.0" x2="200.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="244.0" y1="104.0" x2="244.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="288.0" y1="104.0" x2="288.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="288.0" y="96.0" font-size="10" fill="#767470" text-anchor="middle">X6</text>
-  <line x1="332.0" y1="104.0" x2="332.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="376.0" y1="104.0" x2="376.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="420.0" y1="104.0" x2="420.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="420.0" y="96.0" font-size="10" fill="#767470" text-anchor="middle">X9</text>
-  <line x1="464.0" y1="104.0" x2="464.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="508.0" y1="104.0" x2="508.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="508.0" y="96.0" font-size="10" fill="#767470" text-anchor="middle">X11</text>
-  <line x1="58.0" y1="126.0" x2="516.0" y2="126.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="53.0" y="129.0" font-size="10" fill="#767470" text-anchor="end">Y7</text>
-  <line x1="58.0" y1="170.0" x2="516.0" y2="170.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="58.0" y1="214.0" x2="516.0" y2="214.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="53.0" y="217.0" font-size="10" fill="#767470" text-anchor="end">Y5</text>
-  <line x1="58.0" y1="258.0" x2="516.0" y2="258.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="58.0" y1="302.0" x2="516.0" y2="302.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="53.0" y="305.0" font-size="10" fill="#767470" text-anchor="end">Y3</text>
-  <line x1="58.0" y1="346.0" x2="516.0" y2="346.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="58.0" y1="390.0" x2="516.0" y2="390.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="53.0" y="393.0" font-size="10" fill="#767470" text-anchor="end">Y1</text>
-  <rect x="64.0" y="406.0" width="448.0" height="28" fill="#3366CC" fill-opacity="0.10"/>
-  <line x1="64.0" y1="406.0" x2="512.0" y2="406.0" stroke="#3366CC" stroke-width="1" stroke-dasharray="4 3"/>
-  <rect x="190.0" y="411.0" width="196.0" height="17" fill="#ffffff" fill-opacity="0.72"/>
-  <text x="288.0" y="424.0" font-size="10.5" fill="#3366CC" text-anchor="middle">금강 수변 · Low Spine 방면 (남측)</text>
-  <rect x="68.0" y="302.0" width="440.0" height="88.0" fill="#efede8"/>
-  <line x1="68.0" y1="310.8" x2="508.0" y2="310.8" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="68.0" y1="319.6" x2="508.0" y2="319.6" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="68.0" y1="328.4" x2="508.0" y2="328.4" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="68.0" y1="337.2" x2="508.0" y2="337.2" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="68.0" y1="346.0" x2="508.0" y2="346.0" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="68.0" y1="354.8" x2="508.0" y2="354.8" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="68.0" y1="363.6" x2="508.0" y2="363.6" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="68.0" y1="372.4" x2="508.0" y2="372.4" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="68.0" y1="381.2" x2="508.0" y2="381.2" stroke="#e4e2dd" stroke-width="0.6"/>
-  <rect x="68.0" y="126.0" width="440.0" height="176.0" fill="#ffffff"/>
-  <rect x="68.0" y="126.0" width="132.0" height="88.0" fill="#efede8" fill-opacity="0.55"/>
-  <g stroke="#767470" stroke-opacity="0.45" stroke-width="1">
-    <line x1="349.6" y1="138.3" x2="349.6" y2="201.7"/>
-    <line x1="367.2" y1="138.3" x2="367.2" y2="201.7"/>
-    <line x1="384.8" y1="138.3" x2="384.8" y2="201.7"/>
-    <line x1="402.4" y1="138.3" x2="402.4" y2="201.7"/>
-    <line x1="420.0" y1="138.3" x2="420.0" y2="201.7"/>
-    <line x1="437.6" y1="138.3" x2="437.6" y2="201.7"/>
-    <line x1="455.2" y1="138.3" x2="455.2" y2="201.7"/>
-    <line x1="472.8" y1="138.3" x2="472.8" y2="201.7"/>
-    <line x1="490.4" y1="138.3" x2="490.4" y2="201.7"/>
+    <line x1="118.0" y1="144.0" x2="118.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="118.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="118.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X1</text>
+  <line x1="118.0" y1="103.5" x2="118.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="174.0" y1="144.0" x2="174.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="230.0" y1="144.0" x2="230.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="230.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="230.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X3</text>
+  <line x1="230.0" y1="103.5" x2="230.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="286.0" y1="144.0" x2="286.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="342.0" y1="144.0" x2="342.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="342.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="342.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X5</text>
+  <line x1="342.0" y1="103.5" x2="342.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="398.0" y1="144.0" x2="398.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="454.0" y1="144.0" x2="454.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="454.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="454.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X7</text>
+  <line x1="454.0" y1="103.5" x2="454.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="510.0" y1="144.0" x2="510.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="566.0" y1="144.0" x2="566.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="566.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="566.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X9</text>
+  <line x1="566.0" y1="103.5" x2="566.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="622.0" y1="144.0" x2="622.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="678.0" y1="144.0" x2="678.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="678.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="678.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X11</text>
+  <line x1="678.0" y1="103.5" x2="678.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="96.0" y1="178.0" x2="700.0" y2="178.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="70.0" cy="178.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="70.0" y="181.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">Y7</text>
+  <line x1="81.5" y1="178.0" x2="96.0" y2="178.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="96.0" y1="234.0" x2="700.0" y2="234.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="96.0" y1="290.0" x2="700.0" y2="290.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="70.0" cy="290.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="70.0" y="293.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">Y5</text>
+  <line x1="81.5" y1="290.0" x2="96.0" y2="290.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="96.0" y1="346.0" x2="700.0" y2="346.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="96.0" y1="402.0" x2="700.0" y2="402.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="70.0" cy="402.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="70.0" y="405.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">Y3</text>
+  <line x1="81.5" y1="402.0" x2="96.0" y2="402.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="96.0" y1="458.0" x2="700.0" y2="458.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="96.0" y1="514.0" x2="700.0" y2="514.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="70.0" cy="514.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="70.0" y="517.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">Y1</text>
+  <line x1="81.5" y1="514.0" x2="96.0" y2="514.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="118.0" y1="116.0" x2="678.0" y2="116.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="114.0" y1="120.0" x2="122.0" y2="112.0" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="674.0" y1="120.0" x2="682.0" y2="112.0" stroke="#231f20" stroke-width="1.2"/>
+  <text x="398.0" y="111.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">50,000 (5,000 × 10)</text>
+  <line x1="118.0" y1="136.0" x2="230.0" y2="136.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="114.5" y1="139.5" x2="121.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="226.5" y1="139.5" x2="233.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="174.0" y="131.5" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">10,000</text>
+  <line x1="230.0" y1="136.0" x2="398.0" y2="136.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="226.5" y1="139.5" x2="233.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="394.5" y1="139.5" x2="401.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="314.0" y="131.5" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">15,000</text>
+  <line x1="398.0" y1="136.0" x2="566.0" y2="136.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="394.5" y1="139.5" x2="401.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="562.5" y1="139.5" x2="569.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="482.0" y="131.5" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">15,000</text>
+  <line x1="566.0" y1="136.0" x2="678.0" y2="136.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="562.5" y1="139.5" x2="569.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="674.5" y1="139.5" x2="681.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="622.0" y="131.5" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">10,000</text>
+  <line x1="734.0" y1="178.0" x2="734.0" y2="514.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="730.0" y1="182.0" x2="738.0" y2="174.0" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="730.0" y1="518.0" x2="738.0" y2="510.0" stroke="#231f20" stroke-width="1.2"/>
+  <text x="728.0" y="346.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d" transform="rotate(-90 728.0 346.0)">30,000</text>
+  <line x1="712.0" y1="178.0" x2="712.0" y2="290.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="708.5" y1="181.5" x2="715.5" y2="174.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="708.5" y1="293.5" x2="715.5" y2="286.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="707.0" y="234.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d" transform="rotate(-90 707.0 234.0)">10,000</text>
+  <line x1="712.0" y1="290.0" x2="712.0" y2="402.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="708.5" y1="293.5" x2="715.5" y2="286.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="708.5" y1="405.5" x2="715.5" y2="398.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="707.0" y="346.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d" transform="rotate(-90 707.0 346.0)">10,000</text>
+  <line x1="712.0" y1="402.0" x2="712.0" y2="514.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="708.5" y1="405.5" x2="715.5" y2="398.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="708.5" y1="517.5" x2="715.5" y2="510.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="707.0" y="458.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d" transform="rotate(-90 707.0 458.0)">10,000</text>
+  <rect x="114.0" y="532.0" width="568.0" height="32" fill="#3366CC" fill-opacity="0.09"/>
+  <line x1="114.0" y1="532.0" x2="682.0" y2="532.0" stroke="#3366CC" stroke-width="1.0" stroke-dasharray="6 3"/>
+  <rect x="282.0" y="539.0" width="232" height="18" fill="#ffffff" fill-opacity="0.82"/>
+  <text x="398.0" y="552.0" text-anchor="middle" font-size="11" font-weight="400" fill="#3366CC">금강 수변 · Low Spine 방면 (남측)</text>
+  <rect x="118.0" y="402.0" width="560.0" height="112.0" fill="#efede8"/>
+  <line x1="118.0" y1="410.0" x2="678.0" y2="410.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="418.0" x2="678.0" y2="418.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="426.0" x2="678.0" y2="426.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="434.0" x2="678.0" y2="434.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="442.0" x2="678.0" y2="442.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="450.0" x2="678.0" y2="450.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="458.0" x2="678.0" y2="458.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="466.0" x2="678.0" y2="466.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="474.0" x2="678.0" y2="474.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="482.0" x2="678.0" y2="482.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="490.0" x2="678.0" y2="490.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="498.0" x2="678.0" y2="498.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="118.0" y1="506.0" x2="678.0" y2="506.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <rect x="118.0" y="178.0" width="560.0" height="224.0" fill="#ffffff"/>
+  <rect x="118.0" y="178.0" width="168.0" height="112.0" fill="#efede8" fill-opacity="0.52"/>
+  <rect x="207.6" y="189.0" width="68" height="44" fill="#ffffff" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="207.6" y1="211.0" x2="259.6" y2="211.0" stroke="#231f20" stroke-width="1.0"/>
+  <line x1="213.4" y1="189.0" x2="213.4" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="219.2" y1="189.0" x2="219.2" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="225.0" y1="189.0" x2="225.0" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="230.8" y1="189.0" x2="230.8" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="236.5" y1="189.0" x2="236.5" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="242.3" y1="189.0" x2="242.3" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="248.1" y1="189.0" x2="248.1" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="253.9" y1="189.0" x2="253.9" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="215.6" y1="222.0" x2="253.6" y2="222.0" stroke="#231f20" stroke-width="0.9"/>
+  <polygon points="257.6,222.0 251.6,219.0 251.6,225.0" fill="#231f20"/>
+  <rect x="207.6" y="242.0" width="28" height="28" fill="#ffffff" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="207.6" y1="242.0" x2="235.6" y2="270.0" stroke="#767470" stroke-width="0.75"/>
+  <line x1="235.6" y1="242.0" x2="207.6" y2="270.0" stroke="#767470" stroke-width="0.75"/>
+  <rect x="128.0" y="186.0" width="18" height="22" fill="#ffffff" stroke="#767470" stroke-width="0.7"/>
+  <rect x="148.0" y="186.0" width="18" height="22" fill="#ffffff" stroke="#767470" stroke-width="0.7"/>
+  <rect x="168.0" y="186.0" width="18" height="22" fill="#ffffff" stroke="#767470" stroke-width="0.7"/>
+  <rect x="474.0" y="192.0" width="6" height="84" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="498.5" y="192.0" width="6" height="84" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="523.0" y="192.0" width="6" height="84" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="547.5" y="192.0" width="6" height="84" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="572.0" y="192.0" width="6" height="84" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="596.5" y="192.0" width="6" height="84" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="621.0" y="192.0" width="6" height="84" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="645.5" y="192.0" width="6" height="84" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="512.0" y="220.0" width="108" height="26" fill="#ffffff" fill-opacity="0.94"/>
+  <line x1="286.0" y1="178.0" x2="454.0" y2="178.0" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="286.0" y1="181.5" x2="454.0" y2="181.5" stroke="#64615d" stroke-width="0.8"/>
+  <line x1="333.0" y1="181.0" x2="333.0" y2="199.0" stroke="#231f20" stroke-width="1.1"/><path d="M 333.0,199.0 A 18.0,18.0 0 0,1 351.0,181.0" fill="none" stroke="#767470" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <line x1="369.0" y1="181.0" x2="369.0" y2="199.0" stroke="#231f20" stroke-width="1.1"/><path d="M 369.0,199.0 A 18.0,18.0 0 0,0 351.0,181.0" fill="none" stroke="#767470" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <line x1="351.0" y1="154.0" x2="351.0" y2="190.0" stroke="#3366CC" stroke-width="2.0"/>
+  <polygon points="351.0,195.0 346.5,186.0 355.5,186.0" fill="#3366CC"/>
+  <rect x="299.0" y="199.0" width="104" height="16" fill="#ffffff"/>
+  <text x="351.0" y="211.0" text-anchor="middle" font-size="10.5" font-weight="400" fill="#3366CC">주 출입 (금강교)</text>
+  <rect x="314.0" y="256.4" width="72" height="14" fill="#ffffff" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="318.0" y1="260.4" x2="382.0" y2="260.4" stroke="#767470" stroke-width="0.7"/>
+  <rect x="387.0" y="308.0" width="40" height="74" fill="#ffffff" stroke="#231f20" stroke-width="1.3"/>
+  <line x1="387.0" y1="313.7" x2="427.0" y2="313.7" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="319.4" x2="427.0" y2="319.4" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="325.1" x2="427.0" y2="325.1" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="330.8" x2="427.0" y2="330.8" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="336.5" x2="427.0" y2="336.5" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="342.2" x2="427.0" y2="342.2" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="347.8" x2="427.0" y2="347.8" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="353.5" x2="427.0" y2="353.5" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="359.2" x2="427.0" y2="359.2" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="364.9" x2="427.0" y2="364.9" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="370.6" x2="427.0" y2="370.6" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="387.0" y1="376.3" x2="427.0" y2="376.3" stroke="#64615d" stroke-width="0.7"/>
+  <line x1="407.0" y1="374.0" x2="407.0" y2="320.0" stroke="#231f20" stroke-width="1.1"/>
+  <polygon points="407.0,315.0 403.5,322.0 410.5,322.0" fill="#231f20"/>
+  <text x="434.0" y="349.0" font-size="10" font-weight="300" fill="#64615d">오픈 계단 UP</text>
+  <rect x="146.0" y="332.0" width="26" height="14" fill="none" stroke="#767470" stroke-width="0.8"/>
+  <rect x="192.0" y="332.0" width="26" height="14" fill="none" stroke="#767470" stroke-width="0.8"/>
+  <rect x="238.0" y="332.0" width="26" height="14" fill="none" stroke="#767470" stroke-width="0.8"/>
+  <rect x="146.0" y="370.0" width="26" height="14" fill="none" stroke="#767470" stroke-width="0.8"/>
+  <rect x="192.0" y="370.0" width="26" height="14" fill="none" stroke="#767470" stroke-width="0.8"/>
+  <rect x="238.0" y="370.0" width="26" height="14" fill="none" stroke="#767470" stroke-width="0.8"/>
+  <rect x="501.0" y="332.0" width="136" height="16" fill="none" stroke="#64615d" stroke-width="0.9"/>
+  <line x1="515.0" y1="328.0" x2="523.0" y2="328.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="515.0" y1="352.0" x2="523.0" y2="352.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="541.0" y1="328.0" x2="549.0" y2="328.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="541.0" y1="352.0" x2="549.0" y2="352.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="567.0" y1="328.0" x2="575.0" y2="328.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="567.0" y1="352.0" x2="575.0" y2="352.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="593.0" y1="328.0" x2="601.0" y2="328.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="593.0" y1="352.0" x2="601.0" y2="352.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="619.0" y1="328.0" x2="627.0" y2="328.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="619.0" y1="352.0" x2="627.0" y2="352.0" stroke="#767470" stroke-width="0.8"/>
+  <rect x="501.0" y="370.0" width="136" height="16" fill="none" stroke="#64615d" stroke-width="0.9"/>
+  <line x1="515.0" y1="366.0" x2="523.0" y2="366.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="515.0" y1="390.0" x2="523.0" y2="390.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="541.0" y1="366.0" x2="549.0" y2="366.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="541.0" y1="390.0" x2="549.0" y2="390.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="567.0" y1="366.0" x2="575.0" y2="366.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="567.0" y1="390.0" x2="575.0" y2="390.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="593.0" y1="366.0" x2="601.0" y2="366.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="593.0" y1="390.0" x2="601.0" y2="390.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="619.0" y1="366.0" x2="627.0" y2="366.0" stroke="#767470" stroke-width="0.8"/>
+  <line x1="619.0" y1="390.0" x2="627.0" y2="390.0" stroke="#767470" stroke-width="0.8"/>
+  <rect x="162.0" y="436.0" width="54" height="11" fill="#ffffff" stroke="#64615d" stroke-width="0.85"/>
+  <rect x="264.0" y="436.0" width="54" height="11" fill="#ffffff" stroke="#64615d" stroke-width="0.85"/>
+  <rect x="486.0" y="436.0" width="54" height="11" fill="#ffffff" stroke="#64615d" stroke-width="0.85"/>
+  <rect x="574.0" y="436.0" width="54" height="11" fill="#ffffff" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="351.0" y1="504.0" x2="351.0" y2="526.0" stroke="#3366CC" stroke-width="1.6"/>
+  <polygon points="351.0,531.0 347.0,523.0 355.0,523.0" fill="#3366CC"/>
+  <line x1="198.6" y1="178.0" x2="198.6" y2="290.0" stroke="#231f20" stroke-width="2.0"/>
+  <line x1="286.0" y1="178.0" x2="286.0" y2="266.0" stroke="#231f20" stroke-width="2.2"/>
+  <line x1="286.0" y1="266.0" x2="306.0" y2="266.0" stroke="#231f20" stroke-width="1.1"/><path d="M 306.0,266.0 A 20.0,20.0 0 0,0 286.0,286.0" fill="none" stroke="#767470" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <line x1="118.0" y1="290.0" x2="286.0" y2="290.0" stroke="#231f20" stroke-width="2.2"/>
+  <line x1="454.0" y1="178.0" x2="454.0" y2="266.0" stroke="#231f20" stroke-width="2.2"/>
+  <line x1="454.0" y1="266.0" x2="434.0" y2="266.0" stroke="#231f20" stroke-width="1.1"/><path d="M 434.0,266.0 A 20.0,20.0 0 0,1 454.0,286.0" fill="none" stroke="#767470" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <line x1="454.0" y1="290.0" x2="678.0" y2="290.0" stroke="#231f20" stroke-width="1.5" stroke-dasharray="10 4"/>
+  <line x1="335.0" y1="402.0" x2="335.0" y2="418.0" stroke="#231f20" stroke-width="1.1"/><path d="M 335.0,418.0 A 16.0,16.0 0 0,1 351.0,402.0" fill="none" stroke="#767470" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <line x1="367.0" y1="402.0" x2="367.0" y2="418.0" stroke="#231f20" stroke-width="1.1"/><path d="M 367.0,418.0 A 16.0,16.0 0 0,0 351.0,402.0" fill="none" stroke="#767470" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <line x1="118.0" y1="178.0" x2="118.0" y2="402.0" stroke="#231f20" stroke-width="4.2"/>
+  <line x1="118.0" y1="178.0" x2="286.0" y2="178.0" stroke="#231f20" stroke-width="4.2"/>
+  <line x1="454.0" y1="178.0" x2="678.0" y2="178.0" stroke="#231f20" stroke-width="4.2"/>
+  <line x1="118.0" y1="402.0" x2="678.0" y2="402.0" stroke="#231f20" stroke-width="1.8"/>
+  <line x1="118.0" y1="398.5" x2="678.0" y2="398.5" stroke="#64615d" stroke-width="0.8"/>
+  <line x1="678.0" y1="178.0" x2="678.0" y2="402.0" stroke="#231f20" stroke-width="1.8"/>
+  <line x1="674.5" y1="178.0" x2="674.5" y2="402.0" stroke="#64615d" stroke-width="0.8"/>
+  <rect x="118.0" y="402.0" width="560.0" height="112.0" fill="none" stroke="#231f20" stroke-width="1.2"/>
+  <text x="158.3" y="246.0" text-anchor="middle" font-size="10.5" fill="#64615d">화장실 · 설비</text>
+  <text x="254.6" y="262.0" text-anchor="middle" font-size="11" font-weight="400" fill="#231f20">코어</text>
+  <text x="351.0" y="240.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#231f20">로비 · 안내</text>
+  <text x="566.0" y="237.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#231f20">보존 서고</text>
+  <text x="214.0" y="316.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#231f20">카페 · 라운지</text>
+  <text x="316.0" y="352.0" text-anchor="middle" font-size="11.5" fill="#64615d">복층 홀</text>
+  <text x="582.8" y="316.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#231f20">열린 열람실</text>
+  <rect x="268.0" y="470.0" width="260" height="22" fill="#efede8" fill-opacity="0.92"/>
+  <text x="398.0" y="485.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#231f20">목재 데크 · 반외부 열람 공간 (깊은 처마)</text>
+  <rect x="114.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="114.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="114.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="114.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="226.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="226.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="226.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="226.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="338.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="338.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="338.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="338.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="450.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="450.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="450.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="450.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="562.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="562.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="562.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="562.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="674.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="674.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="674.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="674.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <line x1="407.0" y1="150.0" x2="407.0" y2="578.0" stroke="#3366CC" stroke-width="1.25" stroke-dasharray="14 5 2.5 5" opacity="0.72"/>
+  <line x1="407.0" y1="128.0" x2="407.0" y2="146.0" stroke="#3366CC" stroke-width="2.4"/>
+  <polygon points="407.0,128.0 395.0,134.0 407.0,140.0" fill="#3366CC"/>
+  <text x="391.0" y="138.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#3366CC">B&#x2032;</text>
+  <line x1="407.0" y1="564.0" x2="407.0" y2="582.0" stroke="#3366CC" stroke-width="2.4"/>
+  <polygon points="407.0,582.0 395.0,576.0 407.0,570.0" fill="#3366CC"/>
+  <text x="391.0" y="581.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#3366CC">B</text>
+  <rect x="282.0" y="539.0" width="232" height="18" fill="#ffffff" fill-opacity="0.95"/>
+  <text x="398.0" y="552.0" text-anchor="middle" font-size="11" font-weight="400" fill="#3366CC">금강 수변 · Low Spine 방면 (남측)</text>
+  <rect x="268.0" y="470.0" width="260" height="22" fill="#efede8"/>
+  <text x="398.0" y="485.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#231f20">목재 데크 · 반외부 열람 공간 (깊은 처마)</text>
+    
+  <g transform="translate(64, 650)">
+    <circle cx="18" cy="0" r="18" fill="#ffffff" stroke="#231f20" stroke-width="1.2"/>
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#231f20" stroke-width="0.9"/>
+    <text x="18" y="-4" text-anchor="middle" font-size="11" font-weight="400" fill="#231f20">1</text>
+    <text x="18" y="12" text-anchor="middle" font-size="10" font-weight="300" fill="#64615d">A</text>
+    <line x1="36" y1="0" x2="360" y2="0" stroke="#231f20" stroke-width="1.1"/>
+    <text x="46" y="-6" font-size="15" font-weight="400" fill="#231f20">도서관 1층 평면도</text>
+    <text x="46" y="14" font-size="10.5" font-weight="300" fill="#64615d">SCALE = 1 : 400 · EL ±0.00 · 로비 · 카페 · 열린 열람실 · 목재 데크</text>
   </g>
-  <!-- North main entrance (clear of dashed line and section line) -->
-  <line x1="200.0" y1="126.0" x2="332.0" y2="126.0" stroke="#231f20" stroke-width="1.2" stroke-dasharray="6 3"/>
-  <line x1="246.0" y1="104.0" x2="246.0" y2="132.0" stroke="#3366CC" stroke-width="1.8"/>
-  <polygon points="246.0,136.0 242.0,128.0 250.0,128.0" fill="#3366CC"/>
-  <rect x="206.0" y="139.0" width="80.0" height="15" fill="#ffffff"/>
-  <text x="246.0" y="150.0" font-size="10" fill="#3366CC" text-anchor="middle">주 출입 (금강교)</text>
-  <!-- Core stair & elevator -->
-  <rect x="136.6" y="136.6" width="51.0" height="35.2" fill="#ffffff" stroke="#231f20" stroke-width="1.1"/>
-  <line x1="142.3" y1="136.6" x2="142.3" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="148.0" y1="136.6" x2="148.0" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="153.7" y1="136.6" x2="153.7" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="159.3" y1="136.6" x2="159.3" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="165.0" y1="136.6" x2="165.0" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="170.7" y1="136.6" x2="170.7" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="176.3" y1="136.6" x2="176.3" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="182.0" y1="136.6" x2="182.0" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <rect x="136.6" y="178.8" width="22.9" height="22.9" fill="#ffffff" stroke="#231f20" stroke-width="1.1"/>
-  <line x1="136.6" y1="178.8" x2="159.5" y2="201.7" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="159.5" y1="178.8" x2="136.6" y2="201.7" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="129.6" y1="126.0" x2="129.6" y2="214.0" stroke="#231f20" stroke-width="1.5"/>
-  <line x1="200.0" y1="126.0" x2="200.0" y2="214.0" stroke="#231f20" stroke-width="1.8"/>
-  <line x1="68.0" y1="214.0" x2="200.0" y2="214.0" stroke="#231f20" stroke-width="1.6"/>
-  <line x1="332.0" y1="126.0" x2="332.0" y2="214.0" stroke="#231f20" stroke-width="1.8"/>
-  <line x1="332.0" y1="214.0" x2="508.0" y2="214.0" stroke="#231f20" stroke-width="1.3" stroke-dasharray="10 4"/>
-  <!-- Info desk -->
-  <rect x="218.0" y="189.0" width="60.0" height="11.0" fill="#ffffff" stroke="#231f20" stroke-width="1.1"/>
-  <!-- Open stair aligned S->N (matching B-B' section, cut directly by x=296.0) -->
-  <rect x="280.0" y="228.0" width="32.0" height="58.0" fill="#ffffff" stroke="#231f20" stroke-width="1.1"/>
-  <g stroke="#64615d" stroke-width="0.7">
-    <line x1="280.0" y1="233.8" x2="312.0" y2="233.8"/>
-    <line x1="280.0" y1="239.6" x2="312.0" y2="239.6"/>
-    <line x1="280.0" y1="245.4" x2="312.0" y2="245.4"/>
-    <line x1="280.0" y1="251.2" x2="312.0" y2="251.2"/>
-    <line x1="280.0" y1="257.0" x2="312.0" y2="257.0"/>
-    <line x1="280.0" y1="262.8" x2="312.0" y2="262.8"/>
-    <line x1="280.0" y1="268.6" x2="312.0" y2="268.6"/>
-    <line x1="280.0" y1="274.4" x2="312.0" y2="274.4"/>
-    <line x1="280.0" y1="280.2" x2="312.0" y2="280.2"/>
   </g>
-  <line x1="296.0" y1="281.0" x2="296.0" y2="235.0" stroke="#231f20" stroke-width="1.1"/>
-  <polygon points="296.0,231.0 293.0,238.0 299.0,238.0" fill="#231f20"/>
-  <text x="318.0" y="261.0" font-size="9.5" fill="#64615d">오픈 계단 ↑</text>
-  <!-- Reading tables -->
-  <rect x="94.4" y="245.7" width="21.1" height="11.4" fill="none" stroke="#767470" stroke-width="0.8"/>
-  <rect x="138.4" y="245.7" width="21.1" height="11.4" fill="none" stroke="#767470" stroke-width="0.8"/>
-  <rect x="182.4" y="245.7" width="21.1" height="11.4" fill="none" stroke="#767470" stroke-width="0.8"/>
-  <rect x="94.4" y="279.1" width="21.1" height="11.4" fill="none" stroke="#767470" stroke-width="0.8"/>
-  <rect x="138.4" y="279.1" width="21.1" height="11.4" fill="none" stroke="#767470" stroke-width="0.8"/>
-  <rect x="376.0" y="243.9" width="101.2" height="13.2" fill="none" stroke="#767470" stroke-width="0.9"/>
-  <rect x="376.0" y="275.6" width="101.2" height="13.2" fill="none" stroke="#767470" stroke-width="0.9"/>
-  <rect x="103.2" y="331.9" width="45.8" height="9.7" fill="#ffffff" stroke="#64615d" stroke-width="0.8"/>
-  <rect x="191.2" y="331.9" width="45.8" height="9.7" fill="#ffffff" stroke="#64615d" stroke-width="0.8"/>
-  <rect x="367.2" y="331.9" width="45.8" height="9.7" fill="#ffffff" stroke="#64615d" stroke-width="0.8"/>
-  <rect x="437.6" y="331.9" width="45.8" height="9.7" fill="#ffffff" stroke="#64615d" stroke-width="0.8"/>
-  <line x1="246.0" y1="385.0" x2="246.0" y2="401.0" stroke="#3366CC" stroke-width="1.5"/>
-  <polygon points="246.0,405.0 242.5,398.0 249.5,398.0" fill="#3366CC"/>
-  <line x1="68.0" y1="126.0" x2="68.0" y2="302.0" stroke="#231f20" stroke-width="3.2"/>
-  <line x1="68.0" y1="126.0" x2="200.0" y2="126.0" stroke="#231f20" stroke-width="3.2"/>
-  <line x1="332.0" y1="126.0" x2="508.0" y2="126.0" stroke="#231f20" stroke-width="3.2"/>
-  <line x1="508.0" y1="126.0" x2="508.0" y2="302.0" stroke="#231f20" stroke-width="1.4"/>
-  <line x1="68.0" y1="302.0" x2="508.0" y2="302.0" stroke="#231f20" stroke-width="1.6"/>
-  <rect x="68.0" y="302.0" width="440.0" height="88.0" fill="none" stroke="#231f20" stroke-width="1.1"/>
-  <!-- Section line B-B' at x=296.0 (25.9 m, cuts void & open stair & lobby) -->
-  <line x1="296.0" y1="88.0" x2="296.0" y2="444.0" stroke="#3366CC" stroke-width="1.3" stroke-dasharray="8 4 2 4"/>
-  <text x="302.0" y="96.0" font-size="11.5" font-weight="400" fill="#3366CC">B′</text>
-  <text x="302.0" y="446.0" font-size="11.5" font-weight="400" fill="#3366CC">B</text>
-  <rect x="383.0" y="157.7" width="73.9" height="22.9" fill="#ffffff"/>
-  <text x="98.8" y="173.5" font-size="10" fill="#64615d" text-anchor="middle">화장실·설비</text>
-  <text x="178.9" y="192.9" font-size="10.5" fill="#231f20" text-anchor="middle">코어</text>
-  <text x="248.0" y="176.0" font-size="11.5" fill="#231f20" text-anchor="middle">로비 · 안내</text>
-  <text x="420.0" y="173.5" font-size="11.5" fill="#231f20" text-anchor="middle">보존 서고</text>
-  <text x="142.8" y="231.6" font-size="11.5" fill="#231f20" text-anchor="middle">카페 · 라운지</text>
-  <text x="244.0" y="261.0" font-size="11" fill="#64615d" text-anchor="middle">복층 홀</text>
-  <text x="424.4" y="231.6" font-size="11.5" fill="#231f20" text-anchor="middle">열린 열람실</text>
-  <rect x="176.0" y="355.0" width="224.0" height="19.0" fill="#efede8"/>
-  <text x="288.0" y="368.9" font-size="11" fill="#231f20" text-anchor="middle">목재 데크 · 반외부 열람 공간 (깊은 처마)</text>
-  <rect x="65.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="65.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="65.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="65.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <rect x="153.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="153.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="153.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="153.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <rect x="241.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="241.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="241.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="241.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <rect x="329.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="329.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="329.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="329.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <rect x="417.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="417.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="417.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="417.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <rect x="505.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="505.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="505.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="505.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <line x1="68.0" y1="72.0" x2="508.0" y2="72.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="68.0" y1="68.0" x2="68.0" y2="76.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="508.0" y1="68.0" x2="508.0" y2="76.0" stroke="#64615d" stroke-width="0.9"/>
-  <rect x="240.0" y="63.0" width="96" height="16" fill="#ffffff"/>
-  <text x="288.0" y="75.0" font-size="11" fill="#64615d" text-anchor="middle">약 50 m (5 m×10)</text>
-  <line x1="526.0" y1="126.0" x2="526.0" y2="390.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="522.5" y1="126.0" x2="529.5" y2="126.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="522.5" y1="214.0" x2="529.5" y2="214.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="522.5" y1="302.0" x2="529.5" y2="302.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="522.5" y1="390.0" x2="529.5" y2="390.0" stroke="#64615d" stroke-width="0.9"/>
-  <text x="534.0" y="173.5" font-size="10" fill="#64615d">10 m</text>
-  <text x="534.0" y="261.5" font-size="10" fill="#64615d">10 m</text>
-  <text x="534.0" y="349.5" font-size="10" fill="#64615d">10 m</text>
-  </g>
+
+  <!-- 2F Plan (right) -->
   <g id="plan-2f">
-  <text x="664.0" y="46.0" font-size="16" font-weight="400" fill="#231f20">2층 평면</text>
-  <text x="748.0" y="46.0" font-size="11.5" font-weight="300" fill="#64615d">EL +4.5 m · 정숙 열람실 · 복층 보이드 · 북측 R1 연결</text>
-  <line x1="664.0" y1="104.0" x2="664.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="664.0" y="96.0" font-size="10" fill="#767470" text-anchor="middle">X1</text>
-  <line x1="708.0" y1="104.0" x2="708.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="752.0" y1="104.0" x2="752.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="752.0" y="96.0" font-size="10" fill="#767470" text-anchor="middle">X3</text>
-  <line x1="796.0" y1="104.0" x2="796.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="840.0" y1="104.0" x2="840.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="884.0" y1="104.0" x2="884.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="928.0" y1="104.0" x2="928.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="972.0" y1="104.0" x2="972.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="1016.0" y1="104.0" x2="1016.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="1016.0" y="96.0" font-size="10" fill="#767470" text-anchor="middle">X9</text>
-  <line x1="1060.0" y1="104.0" x2="1060.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="1104.0" y1="104.0" x2="1104.0" y2="398.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="1104.0" y="96.0" font-size="10" fill="#767470" text-anchor="middle">X11</text>
-  <line x1="654.0" y1="126.0" x2="1112.0" y2="126.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="649.0" y="129.0" font-size="10" fill="#767470" text-anchor="end">Y7</text>
-  <line x1="654.0" y1="170.0" x2="1112.0" y2="170.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="654.0" y1="214.0" x2="1112.0" y2="214.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="649.0" y="217.0" font-size="10" fill="#767470" text-anchor="end">Y5</text>
-  <line x1="654.0" y1="258.0" x2="1112.0" y2="258.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="654.0" y1="302.0" x2="1112.0" y2="302.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="649.0" y="305.0" font-size="10" fill="#767470" text-anchor="end">Y3</text>
-  <line x1="654.0" y1="346.0" x2="1112.0" y2="346.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <line x1="654.0" y1="390.0" x2="1112.0" y2="390.0" stroke="#e4e2dd" stroke-width="0.7" stroke-dasharray="3 3"/>
-  <text x="649.0" y="393.0" font-size="10" fill="#767470" text-anchor="end">Y1</text>
-  <rect x="660.0" y="406.0" width="448.0" height="28" fill="#3366CC" fill-opacity="0.10"/>
-  <line x1="660.0" y1="406.0" x2="1108.0" y2="406.0" stroke="#3366CC" stroke-width="1" stroke-dasharray="4 3"/>
-  <rect x="786.0" y="411.0" width="196.0" height="17" fill="#ffffff" fill-opacity="0.72"/>
-  <text x="884.0" y="424.0" font-size="10.5" fill="#3366CC" text-anchor="middle">금강 수변 · Low Spine 방면 (남측)</text>
-  <rect x="664.0" y="302.0" width="440.0" height="88.0" fill="#efede8"/>
-  <line x1="664.0" y1="310.8" x2="1104.0" y2="310.8" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="664.0" y1="319.6" x2="1104.0" y2="319.6" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="664.0" y1="328.4" x2="1104.0" y2="328.4" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="664.0" y1="337.2" x2="1104.0" y2="337.2" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="664.0" y1="346.0" x2="1104.0" y2="346.0" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="664.0" y1="354.8" x2="1104.0" y2="354.8" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="664.0" y1="363.6" x2="1104.0" y2="363.6" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="664.0" y1="372.4" x2="1104.0" y2="372.4" stroke="#e4e2dd" stroke-width="0.6"/>
-  <line x1="664.0" y1="381.2" x2="1104.0" y2="381.2" stroke="#e4e2dd" stroke-width="0.6"/>
-  <rect x="664.0" y="126.0" width="440.0" height="176.0" fill="#ffffff"/>
-  <rect x="664.0" y="126.0" width="132.0" height="88.0" fill="#efede8" fill-opacity="0.55"/>
-  <!-- North R1 Ring bridge connection (aligned with B-B' section at x=892.0!) -->
-  <path d="M 868.0,96.0 L 868.0,126.0 L 916.0,126.0 L 916.0,96.0" fill="#3366CC" fill-opacity="0.16" stroke="#3366CC" stroke-width="1.5"/>
-  <text x="924.0" y="116.0" font-size="10" font-weight="400" fill="#3366CC">R1 Ring 연결</text>
-  <!-- Core stair & elevator -->
-  <rect x="732.6" y="136.6" width="51.0" height="35.2" fill="#ffffff" stroke="#231f20" stroke-width="1.1"/>
-  <line x1="738.3" y1="136.6" x2="738.3" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="744.0" y1="136.6" x2="744.0" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="749.7" y1="136.6" x2="749.7" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="755.3" y1="136.6" x2="755.3" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="761.0" y1="136.6" x2="761.0" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="766.7" y1="136.6" x2="766.7" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="772.3" y1="136.6" x2="772.3" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="778.0" y1="136.6" x2="778.0" y2="171.8" stroke="#64615d" stroke-width="0.7"/>
-  <rect x="732.6" y="178.8" width="22.9" height="22.9" fill="#ffffff" stroke="#231f20" stroke-width="1.1"/>
-  <line x1="732.6" y1="178.8" x2="755.5" y2="201.7" stroke="#64615d" stroke-width="0.7"/>
-  <line x1="755.5" y1="178.8" x2="732.6" y2="201.7" stroke="#64615d" stroke-width="0.7"/>
-  <!-- Double-height void (matching 1F open stair & void) -->
-  <rect x="818.0" y="224.6" width="118.8" height="66.9" fill="#ffffff" stroke="#231f20" stroke-width="1.2"/>
-  <line x1="818.0" y1="224.6" x2="936.8" y2="291.4" stroke="#767470" stroke-opacity="0.45" stroke-width="0.8" stroke-dasharray="4 3"/>
-  <line x1="936.8" y1="224.6" x2="818.0" y2="291.4" stroke="#767470" stroke-opacity="0.45" stroke-width="0.8" stroke-dasharray="4 3"/>
-  <!-- Reading tables & open stacks -->
-  <rect x="688.6" y="240.4" width="101.2" height="12.3" fill="none" stroke="#767470" stroke-width="0.9"/>
-  <rect x="967.6" y="240.4" width="105.6" height="12.3" fill="none" stroke="#767470" stroke-width="0.9"/>
-  <rect x="688.6" y="272.1" width="101.2" height="12.3" fill="none" stroke="#767470" stroke-width="0.9"/>
-  <rect x="967.6" y="272.1" width="105.6" height="12.3" fill="none" stroke="#767470" stroke-width="0.9"/>
-  <g stroke="#767470" stroke-opacity="0.45" stroke-width="1">
-    <line x1="954.4" y1="140.1" x2="954.4" y2="199.9"/>
-    <line x1="980.8" y1="140.1" x2="980.8" y2="199.9"/>
-    <line x1="1007.2" y1="140.1" x2="1007.2" y2="199.9"/>
-    <line x1="1033.6" y1="140.1" x2="1033.6" y2="199.9"/>
-    <line x1="1060.0" y1="140.1" x2="1060.0" y2="199.9"/>
-    <line x1="1086.4" y1="140.1" x2="1086.4" y2="199.9"/>
+    <line x1="902.0" y1="144.0" x2="902.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="902.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="902.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X1</text>
+  <line x1="902.0" y1="103.5" x2="902.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="958.0" y1="144.0" x2="958.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="1014.0" y1="144.0" x2="1014.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="1014.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="1014.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X3</text>
+  <line x1="1014.0" y1="103.5" x2="1014.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="1070.0" y1="144.0" x2="1070.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="1126.0" y1="144.0" x2="1126.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="1126.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="1126.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X5</text>
+  <line x1="1126.0" y1="103.5" x2="1126.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="1182.0" y1="144.0" x2="1182.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="1238.0" y1="144.0" x2="1238.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="1238.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="1238.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X7</text>
+  <line x1="1238.0" y1="103.5" x2="1238.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="1294.0" y1="144.0" x2="1294.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="1350.0" y1="144.0" x2="1350.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="1350.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="1350.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X9</text>
+  <line x1="1350.0" y1="103.5" x2="1350.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="1406.0" y1="144.0" x2="1406.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="1462.0" y1="144.0" x2="1462.0" y2="532.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="1462.0" cy="92.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="1462.0" y="95.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">X11</text>
+  <line x1="1462.0" y1="103.5" x2="1462.0" y2="144.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="880.0" y1="178.0" x2="1484.0" y2="178.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="854.0" cy="178.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="854.0" y="181.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">Y7</text>
+  <line x1="865.5" y1="178.0" x2="880.0" y2="178.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="880.0" y1="234.0" x2="1484.0" y2="234.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="880.0" y1="290.0" x2="1484.0" y2="290.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="854.0" cy="290.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="854.0" y="293.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">Y5</text>
+  <line x1="865.5" y1="290.0" x2="880.0" y2="290.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="880.0" y1="346.0" x2="1484.0" y2="346.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="880.0" y1="402.0" x2="1484.0" y2="402.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="854.0" cy="402.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="854.0" y="405.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">Y3</text>
+  <line x1="865.5" y1="402.0" x2="880.0" y2="402.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="880.0" y1="458.0" x2="1484.0" y2="458.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <line x1="880.0" y1="514.0" x2="1484.0" y2="514.0" stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="6 3 1.5 3"/>
+  <circle cx="854.0" cy="514.0" r="11.5" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="854.0" y="517.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">Y1</text>
+  <line x1="865.5" y1="514.0" x2="880.0" y2="514.0" stroke="#d5d2cc" stroke-width="0.7"/>
+  <line x1="902.0" y1="116.0" x2="1462.0" y2="116.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="898.0" y1="120.0" x2="906.0" y2="112.0" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1458.0" y1="120.0" x2="1466.0" y2="112.0" stroke="#231f20" stroke-width="1.2"/>
+  <text x="1182.0" y="111.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">50,000 (5,000 × 10)</text>
+  <line x1="902.0" y1="136.0" x2="1014.0" y2="136.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="898.5" y1="139.5" x2="905.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1010.5" y1="139.5" x2="1017.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="958.0" y="131.5" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">10,000</text>
+  <line x1="1014.0" y1="136.0" x2="1182.0" y2="136.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="1010.5" y1="139.5" x2="1017.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1178.5" y1="139.5" x2="1185.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="1098.0" y="131.5" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">15,000</text>
+  <line x1="1182.0" y1="136.0" x2="1350.0" y2="136.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="1178.5" y1="139.5" x2="1185.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1346.5" y1="139.5" x2="1353.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="1266.0" y="131.5" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">15,000</text>
+  <line x1="1350.0" y1="136.0" x2="1462.0" y2="136.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="1346.5" y1="139.5" x2="1353.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1458.5" y1="139.5" x2="1465.5" y2="132.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="1406.0" y="131.5" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">10,000</text>
+  <line x1="1518.0" y1="178.0" x2="1518.0" y2="514.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="1514.0" y1="182.0" x2="1522.0" y2="174.0" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1514.0" y1="518.0" x2="1522.0" y2="510.0" stroke="#231f20" stroke-width="1.2"/>
+  <text x="1512.0" y="346.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d" transform="rotate(-90 1512.0 346.0)">30,000</text>
+  <line x1="1496.0" y1="178.0" x2="1496.0" y2="290.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="1492.5" y1="181.5" x2="1499.5" y2="174.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1492.5" y1="293.5" x2="1499.5" y2="286.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="1491.0" y="234.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d" transform="rotate(-90 1491.0 234.0)">10,000</text>
+  <line x1="1496.0" y1="290.0" x2="1496.0" y2="402.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="1492.5" y1="293.5" x2="1499.5" y2="286.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1492.5" y1="405.5" x2="1499.5" y2="398.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="1491.0" y="346.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d" transform="rotate(-90 1491.0 346.0)">10,000</text>
+  <line x1="1496.0" y1="402.0" x2="1496.0" y2="514.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="1492.5" y1="405.5" x2="1499.5" y2="398.5" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1492.5" y1="517.5" x2="1499.5" y2="510.5" stroke="#231f20" stroke-width="1.2"/>
+  <text x="1491.0" y="458.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d" transform="rotate(-90 1491.0 458.0)">10,000</text>
+  <rect x="898.0" y="532.0" width="568.0" height="32" fill="#3366CC" fill-opacity="0.09"/>
+  <line x1="898.0" y1="532.0" x2="1466.0" y2="532.0" stroke="#3366CC" stroke-width="1.0" stroke-dasharray="6 3"/>
+  <rect x="1066.0" y="539.0" width="232" height="18" fill="#ffffff" fill-opacity="0.82"/>
+  <text x="1182.0" y="552.0" text-anchor="middle" font-size="11" font-weight="400" fill="#3366CC">금강 수변 · Low Spine 방면 (남측)</text>
+  <rect x="902.0" y="402.0" width="560.0" height="112.0" fill="#efede8"/>
+  <line x1="902.0" y1="410.0" x2="1462.0" y2="410.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="418.0" x2="1462.0" y2="418.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="426.0" x2="1462.0" y2="426.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="434.0" x2="1462.0" y2="434.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="442.0" x2="1462.0" y2="442.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="450.0" x2="1462.0" y2="450.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="458.0" x2="1462.0" y2="458.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="466.0" x2="1462.0" y2="466.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="474.0" x2="1462.0" y2="474.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="482.0" x2="1462.0" y2="482.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="490.0" x2="1462.0" y2="490.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="498.0" x2="1462.0" y2="498.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <line x1="902.0" y1="506.0" x2="1462.0" y2="506.0" stroke="#dfddd7" stroke-width="0.65"/>
+  <rect x="902.0" y="178.0" width="560.0" height="224.0" fill="#ffffff"/>
+  <rect x="902.0" y="178.0" width="168.0" height="112.0" fill="#efede8" fill-opacity="0.52"/>
+  <rect x="991.6" y="189.0" width="68" height="44" fill="#ffffff" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="991.6" y1="211.0" x2="1043.6" y2="211.0" stroke="#231f20" stroke-width="1.0"/>
+  <line x1="997.4" y1="189.0" x2="997.4" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="1003.2" y1="189.0" x2="1003.2" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="1009.0" y1="189.0" x2="1009.0" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="1014.8" y1="189.0" x2="1014.8" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="1020.5" y1="189.0" x2="1020.5" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="1026.3" y1="189.0" x2="1026.3" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="1032.1" y1="189.0" x2="1032.1" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="1037.9" y1="189.0" x2="1037.9" y2="233.0" stroke="#767470" stroke-width="0.65"/>
+  <line x1="999.6" y1="222.0" x2="1037.6" y2="222.0" stroke="#231f20" stroke-width="0.9"/>
+  <polygon points="1041.6,222.0 1035.6,219.0 1035.6,225.0" fill="#231f20"/>
+  <rect x="991.6" y="242.0" width="28" height="28" fill="#ffffff" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="991.6" y1="242.0" x2="1019.6" y2="270.0" stroke="#767470" stroke-width="0.75"/>
+  <line x1="1019.6" y1="242.0" x2="991.6" y2="270.0" stroke="#767470" stroke-width="0.75"/>
+  <rect x="912.0" y="186.0" width="18" height="22" fill="#ffffff" stroke="#767470" stroke-width="0.7"/>
+  <rect x="932.0" y="186.0" width="18" height="22" fill="#ffffff" stroke="#767470" stroke-width="0.7"/>
+  <rect x="952.0" y="186.0" width="18" height="22" fill="#ffffff" stroke="#767470" stroke-width="0.7"/>
+  <rect x="1163.0" y="144.0" width="56.0" height="34" fill="#3366CC" fill-opacity="0.16" stroke="#3366CC" stroke-width="1.6"/>
+  <line x1="1168.0" y1="144.0" x2="1168.0" y2="178.0" stroke="#3366CC" stroke-width="0.8"/>
+  <line x1="1214.0" y1="144.0" x2="1214.0" y2="178.0" stroke="#3366CC" stroke-width="0.8"/>
+  <text x="1229.0" y="165.0" font-size="11" font-weight="400" fill="#3366CC">R1 Ring 연결</text>
+  <line x1="1175.0" y1="180.0" x2="1175.0" y2="196.0" stroke="#231f20" stroke-width="1.1"/><path d="M 1175.0,196.0 A 16.0,16.0 0 0,1 1191.0,180.0" fill="none" stroke="#767470" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <line x1="1207.0" y1="180.0" x2="1207.0" y2="196.0" stroke="#231f20" stroke-width="1.1"/><path d="M 1207.0,196.0 A 16.0,16.0 0 0,0 1191.0,180.0" fill="none" stroke="#767470" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <rect x="1262.0" y="194.0" width="6" height="80" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="1290.0" y="194.0" width="6" height="80" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="1318.0" y="194.0" width="6" height="80" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="1346.0" y="194.0" width="6" height="80" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="1374.0" y="194.0" width="6" height="80" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="1402.0" y="194.0" width="6" height="80" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="1430.0" y="194.0" width="6" height="80" fill="#efede8" stroke="#64615d" stroke-width="0.75"/>
+  <rect x="1300.0" y="220.0" width="104" height="26" fill="#ffffff" fill-opacity="0.94"/>
+  <rect x="1084.0" y="202.0" width="44" height="22" fill="none" stroke="#767470" stroke-width="0.8"/>
+  <rect x="1098.0" y="304.0" width="150" height="84" fill="#ffffff" stroke="#231f20" stroke-width="1.5"/>
+  <rect x="1101.0" y="307.0" width="144" height="78" fill="none" stroke="#64615d" stroke-width="0.75"/>
+  <line x1="1098.0" y1="304.0" x2="1248.0" y2="388.0" stroke="#767470" stroke-width="0.85" stroke-dasharray="5 3"/>
+  <line x1="1248.0" y1="304.0" x2="1098.0" y2="388.0" stroke="#767470" stroke-width="0.85" stroke-dasharray="5 3"/>
+  <rect x="932.0" y="332.0" width="132" height="16" fill="none" stroke="#64615d" stroke-width="0.9"/>
+  <rect x="932.0" y="370.0" width="132" height="16" fill="none" stroke="#64615d" stroke-width="0.9"/>
+  <rect x="1285.0" y="332.0" width="132" height="16" fill="none" stroke="#64615d" stroke-width="0.9"/>
+  <rect x="1285.0" y="370.0" width="132" height="16" fill="none" stroke="#64615d" stroke-width="0.9"/>
+  <rect x="902.0" y="458.0" width="560.0" height="56.0" fill="#ffffff" fill-opacity="0.62"/>
+  <line x1="902.0" y1="458.0" x2="1462.0" y2="458.0" stroke="#231f20" stroke-width="1.8"/>
+  <rect x="902.0" y="402.0" width="560.0" height="112.0" fill="none" stroke="#64615d" stroke-width="1.0" stroke-dasharray="6 4"/>
+  <line x1="982.6" y1="178.0" x2="982.6" y2="290.0" stroke="#231f20" stroke-width="2.0"/>
+  <line x1="1070.0" y1="178.0" x2="1070.0" y2="268.0" stroke="#231f20" stroke-width="2.0"/>
+  <line x1="1070.0" y1="268.0" x2="1088.0" y2="268.0" stroke="#231f20" stroke-width="1.1"/><path d="M 1088.0,268.0 A 18.0,18.0 0 0,0 1070.0,286.0" fill="none" stroke="#767470" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <line x1="902.0" y1="290.0" x2="1070.0" y2="290.0" stroke="#231f20" stroke-width="2.0"/>
+  <line x1="1146.2" y1="178.0" x2="1146.2" y2="272.0" stroke="#231f20" stroke-width="1.6"/>
+  <line x1="1070.0" y1="272.0" x2="1126.2" y2="272.0" stroke="#231f20" stroke-width="1.6"/>
+  <line x1="1126.2" y1="272.0" x2="1126.2" y2="254.0" stroke="#231f20" stroke-width="1.1"/><path d="M 1126.2,254.0 A 18.0,18.0 0 0,0 1144.2,272.0" fill="none" stroke="#767470" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <line x1="1238.0" y1="178.0" x2="1238.0" y2="272.0" stroke="#231f20" stroke-width="1.8"/>
+  <line x1="902.0" y1="178.0" x2="902.0" y2="402.0" stroke="#231f20" stroke-width="4.2"/>
+  <line x1="902.0" y1="178.0" x2="1163.0" y2="178.0" stroke="#231f20" stroke-width="4.2"/>
+  <line x1="1219.0" y1="178.0" x2="1462.0" y2="178.0" stroke="#231f20" stroke-width="4.2"/>
+  <line x1="1163.0" y1="178.0" x2="1219.0" y2="178.0" stroke="#3366CC" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <line x1="902.0" y1="402.0" x2="1462.0" y2="402.0" stroke="#231f20" stroke-width="1.8"/>
+  <line x1="902.0" y1="398.5" x2="1462.0" y2="398.5" stroke="#64615d" stroke-width="0.8"/>
+  <line x1="1462.0" y1="178.0" x2="1462.0" y2="402.0" stroke="#231f20" stroke-width="1.8"/>
+  <line x1="1458.5" y1="178.0" x2="1458.5" y2="402.0" stroke="#64615d" stroke-width="0.8"/>
+  <text x="942.3" y="246.0" text-anchor="middle" font-size="10.5" fill="#64615d">화장실 · 창고</text>
+  <text x="1038.6" y="262.0" text-anchor="middle" font-size="11" font-weight="400" fill="#231f20">코어</text>
+  <text x="1108.1" y="250.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#231f20">세미나실</text>
+  <rect x="1153.0" y="220.0" width="76" height="22" fill="#ffffff" fill-opacity="0.94"/>
+  <text x="1191.0" y="235.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#3366CC">R1 진입 홀</text>
+  <text x="1352.0" y="237.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#231f20">개방 서가</text>
+  <text x="998.0" y="316.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#231f20">정숙 열람실</text>
+  <rect x="1116.0" y="334.0" width="114" height="24" fill="#ffffff" fill-opacity="0.94"/>
+  <text x="1173.0" y="350.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#64615d">복층 보이드 (OPEN)</text>
+  <text x="1366.8" y="316.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#231f20">강 조망 열람실</text>
+  <rect x="1066.0" y="418.0" width="232" height="20" fill="#efede8" fill-opacity="0.92"/>
+  <text x="1182.0" y="432.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#231f20">2층 조망 목재 데크 · 반외부 처마</text>
+  <rect x="1100.0" y="476.0" width="164" height="20" fill="#ffffff" fill-opacity="0.90"/>
+  <text x="1182.0" y="490.0" text-anchor="middle" font-size="11" fill="#64615d">1층 처마 지붕 (하부)</text>
+  <rect x="898.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="898.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="898.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="898.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1010.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1010.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1010.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1010.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1122.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1122.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1122.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1122.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1234.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1234.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1234.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1234.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1346.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1346.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1346.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1346.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1458.6" y="174.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1458.6" y="286.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1458.6" y="398.6" width="6.8" height="6.8" fill="#231f20"/>
+  <rect x="1458.6" y="510.6" width="6.8" height="6.8" fill="#231f20"/>
+  <line x1="1191.0" y1="150.0" x2="1191.0" y2="578.0" stroke="#3366CC" stroke-width="1.25" stroke-dasharray="14 5 2.5 5" opacity="0.72"/>
+  <line x1="1191.0" y1="128.0" x2="1191.0" y2="146.0" stroke="#3366CC" stroke-width="2.4"/>
+  <polygon points="1191.0,128.0 1179.0,134.0 1191.0,140.0" fill="#3366CC"/>
+  <text x="1175.0" y="138.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#3366CC">B&#x2032;</text>
+  <line x1="1191.0" y1="564.0" x2="1191.0" y2="582.0" stroke="#3366CC" stroke-width="2.4"/>
+  <polygon points="1191.0,582.0 1179.0,576.0 1191.0,570.0" fill="#3366CC"/>
+  <text x="1175.0" y="581.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#3366CC">B</text>
+  <rect x="1066.0" y="539.0" width="232" height="18" fill="#ffffff" fill-opacity="0.95"/>
+  <text x="1182.0" y="552.0" text-anchor="middle" font-size="11" font-weight="400" fill="#3366CC">금강 수변 · Low Spine 방면 (남측)</text>
+  <rect x="1151.0" y="220.0" width="80" height="22" fill="#ffffff"/>
+  <text x="1191.0" y="235.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#3366CC">R1 진입 홀</text>
+  <rect x="1114.0" y="334.0" width="118" height="24" fill="#ffffff"/>
+  <text x="1173.0" y="350.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#64615d">복층 보이드 (OPEN)</text>
+  <rect x="1066.0" y="418.0" width="232" height="20" fill="#efede8"/>
+  <text x="1182.0" y="432.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#231f20">2층 조망 목재 데크 · 반외부 처마</text>
+  <rect x="1100.0" y="476.0" width="164" height="20" fill="#ffffff"/>
+  <text x="1182.0" y="490.0" text-anchor="middle" font-size="11" fill="#64615d">1층 처마 지붕 (하부)</text>
+    
+  <g transform="translate(832, 650)">
+    <circle cx="18" cy="0" r="18" fill="#ffffff" stroke="#231f20" stroke-width="1.2"/>
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#231f20" stroke-width="0.9"/>
+    <text x="18" y="-4" text-anchor="middle" font-size="11" font-weight="400" fill="#231f20">2</text>
+    <text x="18" y="12" text-anchor="middle" font-size="10" font-weight="300" fill="#64615d">A</text>
+    <line x1="36" y1="0" x2="360" y2="0" stroke="#231f20" stroke-width="1.1"/>
+    <text x="46" y="-6" font-size="15" font-weight="400" fill="#231f20">도서관 2층 평면도</text>
+    <text x="46" y="14" font-size="10.5" font-weight="300" fill="#64615d">SCALE = 1 : 400 · EL +4.50 · 정숙 열람실 · 복층 보이드 · R1 연결</text>
   </g>
-  <rect x="979.0" y="157.7" width="73.9" height="22.9" fill="#ffffff"/>
-  <!-- Interior partitions (open R1 entry hall at x=856..928) -->
-  <line x1="796.0" y1="126.0" x2="796.0" y2="201.7" stroke="#231f20" stroke-width="1.5"/>
-  <line x1="856.0" y1="126.0" x2="856.0" y2="201.7" stroke="#231f20" stroke-width="1.2"/>
-  <line x1="928.0" y1="126.0" x2="928.0" y2="201.7" stroke="#231f20" stroke-width="1.5"/>
-  <line x1="796.0" y1="201.7" x2="856.0" y2="201.7" stroke="#231f20" stroke-width="1.2"/>
-  <line x1="725.6" y1="126.0" x2="725.6" y2="214.0" stroke="#231f20" stroke-width="1.5"/>
-  <line x1="664.0" y1="214.0" x2="796.0" y2="214.0" stroke="#231f20" stroke-width="1.5"/>
-  <!-- 2F terrace & lower roof -->
-  <rect x="664.0" y="346.0" width="440.0" height="44.0" fill="#ffffff" fill-opacity="0.55"/>
-  <line x1="664.0" y1="346.0" x2="1104.0" y2="346.0" stroke="#231f20" stroke-width="1.4"/>
-  <!-- Exterior walls (solid West wall, open glass entry at North R1 connection x=868..916) -->
-  <line x1="664.0" y1="126.0" x2="664.0" y2="302.0" stroke="#231f20" stroke-width="3.2"/>
-  <line x1="664.0" y1="126.0" x2="868.0" y2="126.0" stroke="#231f20" stroke-width="3.2"/>
-  <line x1="868.0" y1="126.0" x2="916.0" y2="126.0" stroke="#231f20" stroke-width="1.2" stroke-dasharray="5 3"/>
-  <line x1="916.0" y1="126.0" x2="1104.0" y2="126.0" stroke="#231f20" stroke-width="3.2"/>
-  <line x1="1104.0" y1="126.0" x2="1104.0" y2="302.0" stroke="#231f20" stroke-width="1.4"/>
-  <line x1="664.0" y1="302.0" x2="1104.0" y2="302.0" stroke="#231f20" stroke-width="1.6"/>
-  <rect x="664.0" y="302.0" width="440.0" height="88.0" fill="none" stroke="#64615d" stroke-width="1" stroke-dasharray="5 3"/>
-  <!-- Section line B-B' at x=892.0 (matching 1F x=296.0, cutting R1 bridge + void + deck) -->
-  <line x1="892.0" y1="88.0" x2="892.0" y2="444.0" stroke="#3366CC" stroke-width="1.3" stroke-dasharray="8 4 2 4"/>
-  <text x="886.0" y="94.0" font-size="11.5" font-weight="400" fill="#3366CC" text-anchor="end">B′</text>
-  <text x="886.0" y="446.0" font-size="11.5" font-weight="400" fill="#3366CC" text-anchor="end">B</text>
-  <!-- Labels (placed over section line with crisp white/deck backing) -->
-  <text x="694.8" y="173.5" font-size="10" fill="#64615d" text-anchor="middle">화장실·창고</text>
-  <text x="774.9" y="192.9" font-size="10.5" fill="#231f20" text-anchor="middle">코어</text>
-  <text x="826.0" y="169.1" font-size="10.5" fill="#231f20" text-anchor="middle">세미나실</text>
-  <rect x="862.0" y="156.0" width="60.0" height="19.0" fill="#ffffff"/>
-  <text x="892.0" y="169.1" font-size="10.5" fill="#3366CC" text-anchor="middle">R1 진입 홀</text>
-  <text x="1016.0" y="173.5" font-size="11.5" fill="#231f20" text-anchor="middle">개방 서가</text>
-  <text x="738.8" y="229.0" font-size="11.5" fill="#231f20" text-anchor="middle">정숙 열람실</text>
-  <rect x="830.0" y="247.4" width="95.0" height="21.1" fill="#ffffff"/>
-  <text x="877.4" y="262.4" font-size="10.5" fill="#64615d" text-anchor="middle">복층 보이드 (OPEN)</text>
-  <text x="1020.4" y="229.0" font-size="11.5" fill="#231f20" text-anchor="middle">강 조망 열람실</text>
-  <rect x="786.0" y="315.0" width="196.0" height="18.0" fill="#efede8"/>
-  <text x="884.0" y="328.4" font-size="11" fill="#231f20" text-anchor="middle">2층 조망 목재 데크 · 반외부 처마</text>
-  <rect x="814.0" y="360.0" width="140.0" height="17.0" fill="#ffffff" fill-opacity="0.85"/>
-  <text x="884.0" y="372.4" font-size="10.5" fill="#64615d" text-anchor="middle">1층 처마 지붕 (하부)</text>
-  <rect x="661.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="661.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="661.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="661.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <rect x="749.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="749.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="749.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="749.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <rect x="837.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="837.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="837.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="837.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <rect x="925.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="925.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="925.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="925.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <rect x="1013.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="1013.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="1013.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="1013.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <rect x="1101.5" y="123.5" width="5" height="5" fill="#231f20"/>
-  <rect x="1101.5" y="211.5" width="5" height="5" fill="#231f20"/>
-  <rect x="1101.5" y="299.5" width="5" height="5" fill="#231f20"/>
-  <rect x="1101.5" y="387.5" width="5" height="5" fill="#231f20"/>
-  <line x1="664.0" y1="72.0" x2="1104.0" y2="72.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="664.0" y1="68.0" x2="664.0" y2="76.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="1104.0" y1="68.0" x2="1104.0" y2="76.0" stroke="#64615d" stroke-width="0.9"/>
-  <rect x="836.0" y="63.0" width="96" height="16" fill="#ffffff"/>
-  <text x="884.0" y="75.0" font-size="11" fill="#64615d" text-anchor="middle">약 50 m (5 m×10)</text>
-  <line x1="1122.0" y1="126.0" x2="1122.0" y2="390.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="1118.5" y1="126.0" x2="1125.5" y2="126.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="1118.5" y1="214.0" x2="1125.5" y2="214.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="1118.5" y1="302.0" x2="1125.5" y2="302.0" stroke="#64615d" stroke-width="0.9"/>
-  <line x1="1118.5" y1="390.0" x2="1125.5" y2="390.0" stroke="#64615d" stroke-width="0.9"/>
-  <text x="1130.0" y="173.5" font-size="10" fill="#64615d">10 m</text>
-  <text x="1130.0" y="261.5" font-size="10" fill="#64615d">10 m</text>
-  <text x="1130.0" y="349.5" font-size="10" fill="#64615d">10 m</text>
   </g>
-  <line x1="68" y1="470" x2="1148" y2="470" stroke="#e4e2dd" stroke-width="1"/>
-  <g transform="translate(68, 490)">
-    <rect x="0" y="0" width="44.0" height="5" fill="#231f20"/>
-    <rect x="44.0" y="0" width="44.0" height="5" fill="#ffffff" stroke="#231f20" stroke-width="0.9"/>
-    <rect x="88.0" y="0" width="88.0" height="5" fill="#231f20"/>
-    <text x="0" y="20" font-size="10.5" fill="#64615d">0</text>
-    <text x="44.0" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">5</text>
-    <text x="88.0" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">10</text>
-    <text x="176.0" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">20 m</text>
+
+  <!-- Graphic Scale Bar (1 m = 11.2 px -> 5m=56, 10m=112, 20m=224 px) & Formal North Arrow -->
+  <g transform="translate(1224, 636)">
+    <text x="224" y="-4" text-anchor="end" font-size="9.5" font-weight="300" fill="#767470">GRAPHIC SCALE 1:400</text>
+    <rect x="0" y="2" width="56" height="6" fill="#231f20" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="56" y="2" width="56" height="6" fill="#ffffff" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="112" y="2" width="112" height="6" fill="#231f20" stroke="#231f20" stroke-width="0.9"/>
+    <text x="0" y="21" text-anchor="middle" font-size="10" fill="#64615d">0</text>
+    <text x="56" y="21" text-anchor="middle" font-size="10" fill="#64615d">5</text>
+    <text x="112" y="21" text-anchor="middle" font-size="10" fill="#64615d">10</text>
+    <text x="224" y="21" text-anchor="middle" font-size="10" fill="#64615d">20 m</text>
   </g>
-  <g transform="translate(320, 492)">
-    <rect x="0" y="-6" width="12" height="12" fill="#efede8" stroke="#64615d" stroke-width="0.8"/>
-    <text x="18" y="4" font-size="11" fill="#64615d">목재 데크 · 코어 영역</text>
-    <rect x="158" y="-6" width="12" height="12" fill="#3366CC" fill-opacity="0.16" stroke="#3366CC" stroke-width="1"/>
-    <text x="176" y="4" font-size="11" fill="#64615d">R1 Ring 연결 · 수변 동선</text>
-    <line x1="342" y1="0" x2="368" y2="0" stroke="#3366CC" stroke-width="1.3" stroke-dasharray="6 3 2 3"/>
-    <text x="376" y="4" font-size="11" fill="#64615d">단면선 B–B′ (Fig. 18)</text>
+
+  <!-- Formal Architectural North Symbol -->
+  <g transform="translate(1514, 648)">
+    <circle cx="0" cy="0" r="18" fill="#ffffff" stroke="#231f20" stroke-width="1.0"/>
+    <polygon points="0,-17 -6,4 0,0 6,4" fill="#231f20"/>
+    <text x="0" y="13" text-anchor="middle" font-size="9.5" font-weight="400" fill="#231f20">N</text>
   </g>
-  <g transform="translate(1124, 500)">
-    <line x1="0" y1="14" x2="0" y2="-14" stroke="#231f20" stroke-width="1.3"/>
-    <polygon points="0,-16 -4,-7 4,-7" fill="#231f20"/>
-    <text x="10" y="-6" font-size="11" font-weight="400" fill="#231f20">N</text>
+
+  
+  <!-- Outer double architectural sheet frame -->
+  <rect x="14" y="14" width="1572" height="752" fill="none" stroke="#231f20" stroke-width="1.6"/>
+  <rect x="22" y="22" width="1556" height="736" fill="none" stroke="#231f20" stroke-width="0.9"/>
+
+  <!-- Bottom Title Block -->
+  <line x1="22" y1="704" x2="1578" y2="704" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1060" y1="704" x2="1060" y2="758" stroke="#231f20" stroke-width="0.9"/>
+  <line x1="1290" y1="704" x2="1290" y2="758" stroke="#231f20" stroke-width="0.9"/>
+  <line x1="1470" y1="704" x2="1470" y2="758" stroke="#231f20" stroke-width="0.9"/>
+
+  <text x="38" y="724" font-size="10.5" font-weight="400" fill="#231f20">* NOTES</text>
+  <text x="98" y="724" font-size="10.5" font-weight="300" fill="#64615d">1. 치수 단위: mm (표고 EL: m, 도서관 1F FL = EL ±0.00 기준)  2. 5,000 × 5,000 mm 구조 모듈 기준 계획 평면</text>
+  <g transform="translate(98, 741)">
+    <rect x="0" y="0" width="12" height="10" fill="#231f20"/><text x="18" y="9" font-size="10" fill="#64615d">구조 벽체 · 기둥 (Cut)</text><rect x="132" y="0" width="12" height="10" fill="#efede8" stroke="#64615d" stroke-width="0.7"/><text x="150" y="9" font-size="10" fill="#64615d">목재 데크 · 코어 영역</text><rect x="272" y="0" width="12" height="10" fill="#3366CC" fill-opacity="0.18" stroke="#3366CC" stroke-width="0.9"/><text x="290" y="9" font-size="10" fill="#64615d">R1 Ring 연결 · 수변 동선</text><line x1="426" y1="5" x2="452" y2="5" stroke="#3366CC" stroke-width="1.3" stroke-dasharray="8 3 2 3"/><text x="458" y="9" font-size="10" fill="#64615d">단면 절단선 B–B′ (A-302)</text>
   </g>
+
+  <text x="1074" y="723" font-size="9.5" font-weight="300" fill="#767470">PROJECT</text>
+  <text x="1074" y="745" font-size="13.5" font-weight="400" fill="#231f20">01 A PLACE FOR WATER</text>
+
+  <text x="1304" y="723" font-size="9.5" font-weight="300" fill="#767470">DRAWING TITLE</text>
+  <text x="1304" y="745" font-size="13.5" font-weight="400" fill="#231f20">도서관 평면도 (1F · 2F)</text>
+
+  <text x="1484" y="723" font-size="9.5" font-weight="300" fill="#767470">DWG NO.</text>
+  <text x="1484" y="745" font-size="14.5" font-weight="400" fill="#231f20">A-101</text>
+
 </svg>

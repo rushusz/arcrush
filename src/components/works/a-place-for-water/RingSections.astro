@@ -1,36 +1,144 @@
 ---
-// Ring 단면 개념. 폭과 두께 D = 0.8 + (W−3) × 0.17은 설계 문서값이다. 단면의 세부 형상은 개념.
-const S = 36;
+// Ring 표준 횡단면 상세. 폭과 춤 D = 0.8 + (W−3) × 0.17은 설계 문서값이다.
+const S = 38; // 1 m = 38 px (Scale 1:100 기준)
 const items = [
-  { W: 3, label: "기본 구간 3 m" },
-  { W: 6, label: "머무는 마디 6 m" },
-  { W: 10, label: "물 위 마루광장 10 m" },
+  { no: "1", W: 3, label: "기본 구간", sub: "W = 3,000 · D = 800" },
+  { no: "2", W: 6, label: "머무는 마디", sub: "W = 6,000 · D = 1,310" },
+  { no: "3", W: 10, label: "물 위 마루광장", sub: "W = 10,000 · D = 1,990" },
 ].map((it) => ({ ...it, D: 0.8 + (it.W - 3) * 0.17 }));
-const gap = 46;
-let cx = 80;
-const placed = items.map((it) => { const x = cx + (it.W * S) / 2; cx += it.W * S + gap; return { ...it, x }; });
-const width = cx - gap + 20;
-const top = 40;
-const hull = (x: number, W: number, D: number) => {
-  const h = W * S / 2, d = D * S;
-  return `M${x - h} ${top}L${x + h} ${top}L${x + h * 0.82} ${top + d * 0.45}L${x + h * 0.32} ${top + d}L${x - h * 0.32} ${top + d}L${x - h * 0.82} ${top + d * 0.45}Z`;
+
+const W = 1200;
+const H = 416;
+const topY = 148; // 데크 상면 EL (난간 1.2m = 45.6px 위, 사람 1.7m = 64.6px 위)
+const groundY = 304; // 하부 지반/기초 참조선
+const xs = [190, 500, 916]; // 3개 단면 중심 X (충분한 치수선 여백 확보)
+const placed = items.map((it, i) => ({ ...it, x: xs[i] }));
+
+const hullOuter = (x: number, wM: number, dM: number) => {
+  const hw = (wM * S) / 2;
+  const d = dM * S;
+  return `M${(x - hw).toFixed(1)},${topY} L${(x + hw).toFixed(1)},${topY} L${(x + hw * 0.82).toFixed(1)},${(topY + d * 0.45).toFixed(1)} L${(x + hw * 0.32).toFixed(1)},${(topY + d).toFixed(1)} L${(x - hw * 0.32).toFixed(1)},${(topY + d).toFixed(1)} L${(x - hw * 0.82).toFixed(1)},${(topY + d * 0.45).toFixed(1)} Z`;
+};
+
+const hullInner = (x: number, wM: number, dM: number) => {
+  const hw = (wM * S) / 2 - 5;
+  const d = Math.max(12, dM * S - 7);
+  return `M${(x - hw).toFixed(1)},${topY + 6} L${(x + hw).toFixed(1)},${topY + 6} L${(x + hw * 0.78).toFixed(1)},${(topY + d * 0.45).toFixed(1)} L${(x + hw * 0.28).toFixed(1)},${(topY + d).toFixed(1)} L${(x - hw * 0.28).toFixed(1)},${(topY + d).toFixed(1)} L${(x - hw * 0.78).toFixed(1)},${(topY + d * 0.45).toFixed(1)} Z`;
 };
 ---
-<svg viewBox={`0 0 ${width} 168`} role="img" aria-label="폭 3, 6, 10미터 Ring 단면. 폭이 넓어질수록 단면이 깊어진다.">
-  {placed.map((p) => (
-    <g>
-      <path d={hull(p.x, p.W, p.D)} fill="var(--track)" stroke="var(--ink)" stroke-width="1.2" />
-      <line x1={p.x - p.W * S / 2} x2={p.x + p.W * S / 2} y1={top} y2={top} stroke="var(--accent)" stroke-width="3" />
-      <line x1={p.x} y1={top + p.D * S} x2={p.x + 18} y2="162" stroke="var(--ink)" stroke-width="2.4" />
-      <text x={p.x} y="24" text-anchor="middle">{p.label}</text>
-      <text x={p.x - 10} y={Math.min(top + p.D * S + 24, 160)} text-anchor="end">D {p.D.toFixed(2)} m</text>
-    </g>
-  ))}
-  <path d={`M${width - 20 - 2 * S} 158h${2 * S}`} stroke="var(--ink)" stroke-width="1.2" />
-  <text x={width - 20} y="150" text-anchor="end">2 m</text>
+<svg class="rs-svg" viewBox={`0 0 ${W} ${H}`} role="img" aria-label="폭 3, 6, 10미터 Skywalk Ring 표준 횡단면 상세. 폭이 넓어질수록 구조 춤이 800, 1,310, 1,990밀리미터로 깊어진다.">
+  <defs>
+    <pattern id="rs-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#c8c4bc" stroke-width="0.9" />
+    </pattern>
+  </defs>
+
+  <rect width={W} height={H} fill="#ffffff" />
+
+  <!-- Outer double architectural sheet frame -->
+  <rect x="10" y="10" width={W - 20} height={H - 20} fill="none" stroke="#231f20" stroke-width="1.4" />
+  <rect x="16" y="16" width={W - 32} height={H - 32} fill="none" stroke="#231f20" stroke-width="0.8" />
+
+  <!-- Common Deck Level Datum Line -->
+  <line x1="36" y1={topY} x2={W - 36} y2={topY} stroke="#e4e2dd" stroke-width="0.8" stroke-dasharray="6 4" />
+  <text x="42" y={topY - 6} font-size="9.5" fill="#767470">DECK FL (EL ±0.00)</text>
+
+  {placed.map((p) => {
+    const hw = (p.W * S) / 2;
+    const d = p.D * S;
+    const dimY = topY - 76;
+    const railH = 44; // 1.15 m railing
+    const dimX = p.x + hw + 22;
+    const px = p.x - hw * 0.42;
+    return (
+      <g>
+        <!-- Centerline (CL) — cleanly above width dimension text -->
+        <line x1={p.x} y1={dimY - 24} x2={p.x} y2={groundY + 12} stroke="#d5d2cc" stroke-width="0.8" stroke-dasharray="10 4 2 4" />
+        <text x={p.x + 4} y={dimY - 19} font-size="8.5" fill="#767470">CL</text>
+
+        <!-- Width Dimension Line (top) -->
+        <line x1={p.x - hw} y1={dimY - 6} x2={p.x - hw} y2={topY - railH - 4} stroke="#d5d2cc" stroke-width="0.7" />
+        <line x1={p.x + hw} y1={dimY - 6} x2={p.x + hw} y2={topY - railH - 4} stroke="#d5d2cc" stroke-width="0.7" />
+        <line x1={p.x - hw} y1={dimY} x2={p.x + hw} y2={dimY} stroke="#64615d" stroke-width="0.9" />
+        <line x1={p.x - hw - 4} y1={dimY + 4} x2={p.x - hw + 4} y2={dimY - 4} stroke="#231f20" stroke-width="1.2" />
+        <line x1={p.x + hw - 4} y1={dimY + 4} x2={p.x + hw + 4} y2={dimY - 4} stroke="#231f20" stroke-width="1.2" />
+        <text x={p.x} y={dimY - 6} text-anchor="middle" font-size="11" font-weight="400" fill="#231f20">{(p.W * 1000).toLocaleString()}</text>
+
+        <!-- Depth Dimension Line (right) -->
+        <line x1={p.x + hw + 4} y1={topY} x2={dimX + 6} y2={topY} stroke="#d5d2cc" stroke-width="0.7" />
+        <line x1={p.x + hw * 0.34} y1={topY + d} x2={dimX + 6} y2={topY + d} stroke="#d5d2cc" stroke-width="0.7" />
+        <line x1={dimX} y1={topY} x2={dimX} y2={topY + d} stroke="#64615d" stroke-width="0.9" />
+        <line x1={dimX - 4} y1={topY + 4} x2={dimX + 4} y2={topY - 4} stroke="#231f20" stroke-width="1.2" />
+        <line x1={dimX - 4} y1={topY + d + 4} x2={dimX + 4} y2={topY + d - 4} stroke="#231f20" stroke-width="1.2" />
+        <text x={dimX + 8} y={topY + d / 2 + 4} font-size="10.5" fill="#64615d">{Math.round(p.D * 1000).toLocaleString()}</text>
+
+        <!-- Guardrails (both edges, H=1,200 mm) -->
+        <line x1={p.x - hw + 2} y1={topY} x2={p.x - hw + 2} y2={topY - railH} stroke="#231f20" stroke-width="1.2" />
+        <line x1={p.x + hw - 2} y1={topY} x2={p.x + hw - 2} y2={topY - railH} stroke="#231f20" stroke-width="1.2" />
+        <line x1={p.x - hw + 2} y1={topY - railH} x2={p.x + hw - 2} y2={topY - railH} stroke="#767470" stroke-width="0.8" />
+        <line x1={p.x - hw + 2} y1={topY - railH * 0.5} x2={p.x + hw - 2} y2={topY - railH * 0.5} stroke="#d5d2cc" stroke-width="0.7" />
+
+        <!-- Human Scale Figure (1.7 m = 64 px) -->
+        <g fill="#64615d">
+          <circle cx={px} cy={topY - 58} r="3.6" />
+          <path d={`M${px - 4.5},${topY - 53} L${px + 4.5},${topY - 53} L${px + 5},${topY - 24} L${px + 2.8},${topY} L${px + 0.6},${topY} L${px},${topY - 21} L${px - 0.6},${topY} L${px - 2.8},${topY} L${px - 5},${topY - 24} Z`} />
+        </g>
+
+        <!-- Sloped Steel Tubular Pier + Pier Cap + Cut Break -->
+        <line x1={p.x - 5} y1={topY + d} x2={p.x + 15} y2={groundY} stroke="#231f20" stroke-width="2.2" />
+        <line x1={p.x + 5} y1={topY + d} x2={p.x + 25} y2={groundY} stroke="#231f20" stroke-width="2.2" />
+        <line x1={p.x} y1={topY + d} x2={p.x + 20} y2={groundY} stroke="#767470" stroke-width="0.7" stroke-dasharray="4 3" />
+        <path d={`M${p.x + 6},${groundY} L${p.x + 16},${groundY} L${p.x + 19},${groundY - 4} L${p.x + 23},${groundY + 4} L${p.x + 26},${groundY} L${p.x + 36},${groundY}`} fill="none" stroke="#64615d" stroke-width="1.0" />
+
+        <!-- Box Girder Cut Section (outer steel shell + hatched rib + hollow core) -->
+        <path d={hullOuter(p.x, p.W, p.D)} fill="url(#rs-hatch)" stroke="#231f20" stroke-width="2.0" stroke-linejoin="miter" />
+        <path d={hullInner(p.x, p.W, p.D)} fill="#ffffff" stroke="#64615d" stroke-width="0.9" />
+        <!-- Internal vertical stiffener webs -->
+        {p.W >= 6 && (
+          <g stroke="#64615d" stroke-width="0.9">
+            <line x1={p.x - hw * 0.28} y1={topY + 6} x2={p.x - hw * 0.28} y2={topY + d - 7} />
+            <line x1={p.x + hw * 0.28} y1={topY + 6} x2={p.x + hw * 0.28} y2={topY + d - 7} />
+          </g>
+        )}
+        <!-- Top Timber Deck Finish Strip (accent #3366CC) -->
+        <rect x={p.x - hw} y={topY - 3} width={p.W * S} height="5" fill="#3366CC" />
+
+        <!-- Section Label Badge (cleanly left-shifted on wide section 3 so zero clash with right Graphic Scale!) -->
+        <g transform={`translate(${p.x - (p.W >= 10 ? 114 : 76)}, ${groundY + 26})`}>
+          <circle cx="11" cy="0" r="11" fill="#ffffff" stroke="#231f20" stroke-width="1.0" />
+          <text x="11" y="3.8" text-anchor="middle" font-size="10" font-weight="400" fill="#231f20">{p.no}</text>
+          <text x="28" y="-1" font-size="12" font-weight="400" fill="#231f20">{p.label}</text>
+          <text x="28" y="13" font-size="9.5" fill="#64615d">{p.sub}</text>
+        </g>
+      </g>
+    );
+  })}
+
+  <!-- Graphic Scale 1:100 neatly placed at bottom-right of drawing area (above title block) -->
+  <g transform={`translate(${W - 226}, ${groundY + 14})`}>
+    <text x="190" y="-3" text-anchor="end" font-size="8.5" fill="#767470">GRAPHIC SCALE 1:100</text>
+    <rect x="0" y="2" width="38" height="5" fill="#231f20" stroke="#231f20" stroke-width="0.8" />
+    <rect x="38" y="2" width="38" height="5" fill="#ffffff" stroke="#231f20" stroke-width="0.8" />
+    <rect x="76" y="2" width="114" height="5" fill="#231f20" stroke="#231f20" stroke-width="0.8" />
+    <text x="0" y="18" text-anchor="middle" font-size="9" fill="#64615d">0</text>
+    <text x="38" y="18" text-anchor="middle" font-size="9" fill="#64615d">1</text>
+    <text x="76" y="18" text-anchor="middle" font-size="9" fill="#64615d">2</text>
+    <text x="190" y="18" text-anchor="middle" font-size="9" fill="#64615d">5 m</text>
+  </g>
+
+  <!-- Bottom Title Block -->
+  <line x1="16" y1={H - 54} x2={W - 16} y2={H - 54} stroke="#231f20" stroke-width="1.1" />
+  <line x1={W - 430} y1={H - 54} x2={W - 430} y2={H - 16} stroke="#231f20" stroke-width="0.8" />
+  <line x1={W - 120} y1={H - 54} x2={W - 120} y2={H - 16} stroke="#231f20" stroke-width="0.8" />
+
+  <text x="30" y={H - 31} font-size="10" font-weight="400" fill="#231f20">* NOTES</text>
+  <text x="84" y={H - 31} font-size="10" fill="#64615d">치수 단위: mm · 단면 춤 공식 D = 0.8 + (W − 3) × 0.17 (m) · 상부 목재 데크 마감 + 강재 박스 거더 + 경사 강관 교각</text>
+
+  <text x={W - 418} y={H - 38} font-size="9" fill="#767470">DRAWING TITLE</text>
+  <text x={W - 418} y={H - 22} font-size="12" font-weight="400" fill="#231f20">Skywalk Ring 표준 횡단면 상세</text>
+  <text x={W - 108} y={H - 38} font-size="9" fill="#767470">DWG NO.</text>
+  <text x={W - 108} y={H - 22} font-size="12.5" font-weight="400" fill="#231f20">A-401</text>
 </svg>
 <style>
-  svg { max-width: 860px; }
-  text { font-size: 11px; fill: var(--ink); }
-  @media (max-width: 760px) { text { font-size: 16px; } }
+  .rs-svg { display: block; width: 100%; height: auto; font-family: var(--font); }
 </style>
