@@ -11,6 +11,8 @@ import { sentencePerLine } from "../lib/sentences";
 interface Props { slug: string; specs?: Record<string, string> }
 const { slug, specs = {} } = Astro.props;
 const { work, prev, next } = workBySlug(slug);
+const prevExt = prev.href?.startsWith("http");
+const nextExt = next.href?.startsWith("http");
 
 const allSpecs: Record<string, string> = { term: work.term, site: work.site, status: work.status, keyword: work.keyword, ...specs };
 
@@ -32,7 +34,7 @@ const blocks = await Promise.all(
 const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...blocks];
 ---
 <Base title={`${work.no} ${work.title} — arcrush`} description={work.question} image={`/og/${work.slug}.jpg`}>
-  <div class="f" style={`--accent:${work.accent}`}>
+  <div class="f" id="top" style={`--accent:${work.accent}`}>
     <div id="level" aria-hidden="true"></div>
     <aside class="r">
       <div>
@@ -70,6 +72,18 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
           <Fragment set:html={b.html} />
         </section>
       ))}
+
+      <nav class="pager" aria-label="작품 하단 이동">
+        <a class="pg-prev" href={prev.href} target={prevExt ? "_blank" : undefined} rel={prevExt ? "noopener noreferrer" : undefined} aria-label={`이전 작품 ${prev.no} ${prev.title}${prevExt ? " (새 창에서 열림)" : ""}`}>
+          <span class="pg-k">← {prev.no}</span>
+          <span class="pg-t">{prev.title}</span>
+        </a>
+        <a class="pg-top" href="#top" aria-label="페이지 맨 위로 이동">↑ Top</a>
+        <a class="pg-next" href={next.href} target={nextExt ? "_blank" : undefined} rel={nextExt ? "noopener noreferrer" : undefined} aria-label={`다음 작품 ${next.no} ${next.title}${nextExt ? " (새 창에서 열림)" : ""}`}>
+          <span class="pg-k">{next.no} →</span>
+          <span class="pg-t">{next.title}</span>
+        </a>
+      </nav>
 
       <footer class="foot"><span>Minseok Ryu</span><a href="mailto:lunununu99@gmail.com">lunununu99@gmail.com</a></footer>
     </main>
@@ -129,7 +143,14 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
   .hd { display: flex; align-items: baseline; gap: 14px; border-top: 1px solid var(--ink); padding-top: 10px; margin: var(--block-gap) 0 32px; }
   .hd b { font-size: var(--t-section-no); font-weight: var(--w-xlight); line-height: 1; letter-spacing: -0.03em; color: var(--accent); }
   .hd h2 { font-size: var(--t-rail); font-weight: var(--w-regular); }
-  .foot { display: flex; justify-content: space-between; margin-top: var(--block-gap); padding-top: 14px; border-top: 1px solid var(--line); font-size: var(--t-caption); color: var(--soft); }
+  .pager { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: end; gap: 16px 24px; margin-top: var(--block-gap); padding-top: 20px; border-top: 1px solid var(--ink); }
+  .pager a { display: grid; gap: 4px; }
+  .pg-next { text-align: right; justify-items: end; }
+  .pg-k { font-size: var(--t-caption); line-height: 1.5; color: var(--soft); font-variant-numeric: tabular-nums; }
+  .pg-t { font-size: var(--t-body); font-weight: var(--w-regular); line-height: 1.3; color: var(--ink); }
+  .pg-top { font-size: var(--t-caption); line-height: 1.5; color: var(--soft); align-self: center; white-space: nowrap; }
+  .pager a:hover .pg-t, .pager a:hover .pg-k, .pg-top:hover { color: var(--accent); }
+  .foot { display: flex; justify-content: space-between; margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--line); font-size: var(--t-caption); color: var(--soft); }
 
   @media (max-width: 760px) {
     .f { display: block; }
@@ -138,10 +159,12 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
     .c { padding: 16px var(--gutter) 40px; }
     .ti { grid-template-columns: 1fr; row-gap: 16px; }
     .t { grid-template-columns: 1fr 1fr; }
+    .pager { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+    .pg-top { grid-column: 1 / -1; order: -1; justify-self: start; }
   }
   @media print {
     .f { display: block; }
-    #level, .site, .idx, .pn, .c::before { display: none !important; }
+    #level, .site, .idx, .pn, .pager, .c::before { display: none !important; }
     .r { position: static; height: auto; padding: 0 0 12px; }
     .c { padding: 0; }
     .ti { margin-top: 28px; }
