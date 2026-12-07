@@ -5,6 +5,7 @@ import Base from "./Base.astro";
 import Wordmark from "../components/common/Wordmark.astro";
 import SiteNav from "../components/common/SiteNav.astro";
 import Lightbox from "../components/common/Lightbox.astro";
+import EmailCopy from "../components/common/EmailCopy.astro";
 import { questionHtml, workBySlug } from "../data/works";
 import { sentencePerLine } from "../lib/sentences";
 
@@ -85,7 +86,7 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
         </a>
       </nav>
 
-      <footer class="foot"><span>Minseok Ryu</span><a href="mailto:lunununu99@gmail.com">lunununu99@gmail.com</a></footer>
+      <footer class="foot"><span>Minseok Ryu</span><EmailCopy email="lunununu99@gmail.com" /></footer>
     </main>
     <Lightbox />
   </div>

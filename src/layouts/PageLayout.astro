@@ -3,6 +3,7 @@
 import Base from "./Base.astro";
 import Wordmark from "../components/common/Wordmark.astro";
 import SiteNav from "../components/common/SiteNav.astro";
+import EmailCopy from "../components/common/EmailCopy.astro";
 import { works } from "../data/works";
 interface Props { title: string; description?: string; current: "about" | "news"; heading: string; noindex?: boolean }
 const { title, description, current, heading, noindex } = Astro.props;
@@ -14,7 +15,7 @@ const { title, description, current, heading, noindex } = Astro.props;
       <h1>{heading}</h1>
       <slot />
     </main>
-    <footer><span>Minseok Ryu</span><a href="mailto:lunununu99@gmail.com">lunununu99@gmail.com</a></footer>
+    <footer><span>Minseok Ryu</span><EmailCopy email="lunununu99@gmail.com" /></footer>
   </div>
 </Base>
 <style>

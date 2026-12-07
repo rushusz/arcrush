@@ -1,6 +1,7 @@
 ---
 // About: 사진과 이력(위), 설계 태도(아래). 이력은 src/data/profile.ts에서 고친다. Approach 본문은 초안이다.
 import PageLayout from "../layouts/PageLayout.astro";
+import EmailCopy from "../components/common/EmailCopy.astro";
 import { profile } from "../data/profile";
 const groups = profile.groups.filter((g) => g.rows.length);
 ---
@@ -18,7 +19,7 @@ const groups = profile.groups.filter((g) => g.rows.length);
           </dl>
         </div>
       ))}
-      <ul class="contact">{profile.contact.map((c) => <li>{c.includes("@") ? <a href={`mailto:${c}`}>{c}</a> : c}</li>)}</ul>
+      <ul class="contact">{profile.contact.map((c) => <li>{c.includes("@") ? <EmailCopy email={c} /> : c}</li>)}</ul>
     </div>
   </section>
 
