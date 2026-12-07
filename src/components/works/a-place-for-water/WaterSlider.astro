@@ -12,7 +12,7 @@ const stages = [
   <ol class="stills">
     {stages.map((s) => (
       <li>
-        <img src={`${base}/water-still-${s.no}.png`} alt={`모델 수면 ${s.no}, ${s.label}. Low Spine의 약 ${s.pct}%가 잠긴다.`} width="1480" height="1380" loading="lazy" />
+        <img src={`${base}/water-still-${s.no}.webp`} alt={`모델 수면 ${s.no}, ${s.label}. Low Spine의 약 ${s.pct}%가 잠긴다.`} width="1480" height="1380" loading="lazy" />
         <p class="caption">수면 {s.no} · {s.label} · Low Spine 약 {s.pct}% 잠김</p>
       </li>
     ))}
@@ -117,7 +117,7 @@ const stages = [
     add(over, "text", { x: Math.min(X(bm[0]) + 8, W - 44), y: Math.max(Y(bm[1]) + 14, 14), class: "t" }, "금강교");
     const LEGEND: [string, string][] = [["ring", "Ring"], ["dry", "Low Spine"], ["wet", "잠긴 Low Spine"], ["solid", "잠긴 땅"], ["tint", "겨울 수면"]];
     LEGEND.forEach(([kind, label], i) => {
-      const y = 30 + i * 30, lx = W - 190;
+      const y = 30 + i * 30, lx = W - 215;
       if (kind === "solid" || kind === "tint") add(over, "rect", { x: lx, y: y - 11, width: 28, height: 14, class: kind === "solid" ? "lgS" : "lgT" });
       else if (kind === "wet") { add(over, "path", { d: `M${lx} ${y - 4}h28`, class: "wetA" }); add(over, "path", { d: `M${lx} ${y - 4}h28`, class: "wetB" }); }
       else add(over, "path", { d: `M${lx} ${y - 4}h28`, class: kind });
@@ -224,7 +224,7 @@ const stages = [
   .ws .over .br { fill: none; stroke: var(--faint); stroke-width: 5; }
   .ws .over .dry { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-linecap: round; }
   .ws .over .wetA { fill: none; stroke: var(--accent); stroke-width: 3.6; stroke-linecap: round; }
-  .ws .over .wetB { fill: none; stroke: #fff; stroke-width: 1.4; stroke-linecap: round; }
+  .ws .over .wetB { fill: none; stroke: var(--paper); stroke-width: 1.4; stroke-linecap: round; }
   .ws .over .ring { fill: none; stroke: var(--ink); stroke-width: 3; }
   .ws .over .cut { fill: none; stroke: var(--soft); stroke-width: 1; stroke-dasharray: 8 5; }
   .ws .scale { fill: none; stroke: var(--ink); stroke-width: 2; }
@@ -233,7 +233,7 @@ const stages = [
   .ws svg .end { text-anchor: end; }
   .ws .over .lgS { fill: var(--accent); }
   .ws .over .lgT { fill: var(--accent); fill-opacity: 0.2; }
-  @media (max-width: 760px) { .ws .over .t { font-size: 22px; } }
+  @media (max-width: 760px) { .ws .over .t { font-size: 19px; } }
   .ws .sec .t { font-size: 8px; }
   .ws .sec .right { text-anchor: end; }
   .ws .sec .scale { stroke-width: 1; }
@@ -241,8 +241,8 @@ const stages = [
   .ws .sec .g { fill: var(--track); }
   .ws .sec .gl { fill: none; stroke: var(--ink); stroke-width: 1; }
   .ws .sec .rg { fill: var(--ink); }
-  .ws .sec .ld { fill: #fff; stroke: var(--ink); stroke-width: 1; }
-  .ws .sec .lw { fill: #fff; stroke: var(--accent); stroke-width: 1.6; }
+  .ws .sec .ld { fill: var(--paper); stroke: var(--ink); stroke-width: 1; }
+  .ws .sec .lw { fill: var(--paper); stroke: var(--accent); stroke-width: 1.6; }
 </style>
 
 <style>
@@ -277,5 +277,10 @@ const stages = [
   }
   @media (max-width: 760px) {
     .stills { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media print {
+    .live { display: none !important; }
+    .stills { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 12px; }
+    .stills li { break-inside: avoid; }
   }
 </style>

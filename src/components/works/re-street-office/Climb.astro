@@ -7,7 +7,7 @@ const base = "/works/re-street-office";
 const VIEW = "255 215 1585 850";
 const TAIL = "1240,565 1530,598 1650,620 1650,668 1440,650 1240,650";
 const BAND = "1245,565 1225,648 1035,808 1030,722";
-// B-B 단면(section-bb-key.jpg, 원본 y 200~1210)에서 읽은 층 바닥선
+// B-B 단면(section-bb-key.webp, 원본 y 200~1210)에서 읽은 층 바닥선
 const Y = [1180, 1090, 1017, 945, 850, 780, 708, 636, 565, 493];
 const band = (a: number, b: number) => `--t:${(((Y[b] - 200) / 1010) * 100).toFixed(2)}%;--h:${(((Y[a] - Y[b]) / 1010) * 100).toFixed(2)}%`;
 
@@ -34,7 +34,7 @@ const floors: Floor[] = [
       {floors.map((f, i) => (
         <li class={i === 0 ? "on" : ""} data-band={band(f.at[0], f.at[1])}>
           <div class="sheet">
-            <img src={`${base}/plan-${f.file}.jpg`} alt={`${f.file === "9-10f" ? "9층" : f.name} 평면. ${f.text}`} width="2000" height="1073" loading={i === 0 ? "eager" : "lazy"} />
+            <img src={`${base}/plan-${f.file}.webp`} alt={`${f.file === "9-10f" ? "9층" : f.name} 평면. ${f.text}`} width="2000" height="1073" loading={i === 0 ? "eager" : "lazy"} />
             {(f.street || f.square) && (
               <svg viewBox={VIEW} aria-hidden="true">
                 {f.square && <polygon class="sq" points={f.square} />}
@@ -49,7 +49,7 @@ const floors: Floor[] = [
     </ol>
     <div class="key">
       <div class="sec">
-        <img src={`${base}/section-bb-key.jpg`} alt="B-B 단면. 지면에서 시작한 계단이 5층 광장까지 올라가고, 지금 보는 층이 붉은 띠로 표시된다" width="1400" height="1537" loading="lazy" />
+        <img src={`${base}/section-bb-key.webp`} alt="B-B 단면. 지면에서 시작한 계단이 5층 광장까지 올라가고, 지금 보는 층이 붉은 띠로 표시된다" width="1400" height="1537" loading="lazy" />
         <i style={band(0, 1)}></i>
       </div>
       <p class="caption">B-B 단면에서 본 지금 층</p>
@@ -89,7 +89,7 @@ const floors: Floor[] = [
 
 <style>
   .fl { list-style: none; margin: 0; padding: 0; display: grid; gap: 56px; }
-  .sheet { position: relative; isolation: isolate; background: #fff; }
+  .sheet { position: relative; isolation: isolate; background: var(--paper); }
   .sheet img { display: block; width: 100%; height: auto; }
   .sheet svg { position: absolute; inset: 0; width: 100%; height: 100%; mix-blend-mode: multiply; }
   polygon { fill: var(--accent); opacity: 0.6; }
@@ -102,7 +102,7 @@ const floors: Floor[] = [
   .key { display: none; }
 
   /* 스크립트가 켜지면 화면에 고정하고 스크롤로 층을 올라간다 */
-  .cl.live { height: calc(var(--n, 9) * 55vh + 100vh); }
+  .cl.live { height: calc(var(--n, 7) * 55vh + 100vh); }
   .cl.live .pin { position: sticky; top: 0; height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr) clamp(170px, 20%, 260px); gap: 24px clamp(20px, 3vw, 48px); align-items: center; }
   .cl.live .fl { gap: 0; width: min(100%, calc((100vh - 230px) * 2000 / 1073)); }
   .cl.live .fl li { grid-area: 1 / 1; opacity: 0; visibility: hidden; transform: translateY(-7%); transition: opacity 0.5s, transform 0.6s, visibility 0s 0.6s; }
@@ -122,5 +122,13 @@ const floors: Floor[] = [
     .cl.live .fl { width: 100%; }
     .cl.live .key { width: min(38%, 150px); }
     .cl.live .info { min-height: 6.5em; align-content: start; }
+  }
+  @media print {
+    .cl.live { height: auto !important; }
+    .cl.live .pin { position: static !important; height: auto !important; display: block !important; }
+    .cl.live .fl { width: 100% !important; display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px !important; }
+    .cl.live .fl li { grid-area: auto !important; opacity: 1 !important; visibility: visible !important; transform: none !important; break-inside: avoid; }
+    .cl.live .info { min-height: 0 !important; }
+    .cl.live .key { display: none !important; }
   }
 </style>

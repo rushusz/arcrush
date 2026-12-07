@@ -1,14 +1,17 @@
 ---
 import Base from "../layouts/Base.astro";
 import Wordmark from "../components/common/Wordmark.astro";
+import { works } from "../data/works";
 ---
 <Base title="404 — arcrush" noindex>
-  <div class="p" style="--accent:#FF7A1A">
+  <div class="p" style={`--accent:${works[5].accent}`}>
     <header><a href="/"><Wordmark mode="ar" /></a></header>
-    <p class="n"><span>4</span><em>0</em><span>4</span></p>
-    <h1>이 길은 아직 없습니다.</h1>
-    <p class="s">주소가 바뀌었거나 아직 만들지 않은 페이지입니다.</p>
-    <a class="back" href="/#works">← Projects로 돌아가기</a>
+    <main>
+      <p class="n"><span>4</span><em>0</em><span>4</span></p>
+      <h1>이 길은 아직 없습니다.</h1>
+      <p class="s">주소가 바뀌었거나 아직 만들지 않은 페이지입니다.</p>
+      <a class="back" href="/#works">← Projects로 돌아가기</a>
+    </main>
   </div>
 </Base>
 

@@ -35,16 +35,16 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
     <div id="level" aria-hidden="true"></div>
     <aside class="r">
       <div>
-        <p class="brand"><a href="/"><Wordmark mode={work.status === "tool" ? "ar" : "arc"} /></a><br /><span>Minseok Ryu</span></p>
+        <p class="brand"><a href="/"><Wordmark mode="arc" /></a><br /><span>Minseok Ryu</span></p>
         <div class="site"><SiteNav current="projects" /></div>
       </div>
       <ul class="idx">
         {index.map((b, i) => <li data-target={`b-${b.name}`} class={i === 0 ? "on" : ""}><a href={`#b-${b.name}`}>{b.label}</a></li>)}
       </ul>
       <nav class="pn" aria-label="작품 이동">
-        <a href={prev.href} aria-label={`이전 작품 ${prev.title}`}>← {prev.no}</a>
+        <a href={prev.href} target={prev.href?.startsWith("http") ? "_blank" : undefined} rel={prev.href?.startsWith("http") ? "noopener noreferrer" : undefined} aria-label={`이전 작품 ${prev.title}${prev.href?.startsWith("http") ? " (새 창에서 열림)" : ""}`}>← {prev.no}</a>
         <a href="/#works">Projects</a>
-        <a href={next.href} aria-label={`다음 작품 ${next.title}`}>{next.no} →</a>
+        <a href={next.href} target={next.href?.startsWith("http") ? "_blank" : undefined} rel={next.href?.startsWith("http") ? "noopener noreferrer" : undefined} aria-label={`다음 작품 ${next.title}${next.href?.startsWith("http") ? " (새 창에서 열림)" : ""}`}>{next.no} →</a>
       </nav>
     </aside>
 
@@ -90,6 +90,9 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
   };
   addEventListener("scroll", update, { passive: true });
   addEventListener("resize", update);
+  addEventListener("beforeprint", () => {
+    document.querySelectorAll<HTMLImageElement>('img[loading="lazy"]').forEach((im) => { im.loading = "eager"; });
+  });
   update();
 </script>
 
@@ -133,5 +136,15 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
     .c { padding: 16px var(--gutter) 40px; }
     .ti { grid-template-columns: 1fr; row-gap: 16px; }
     .t { grid-template-columns: 1fr 1fr; }
+  }
+  @media print {
+    .f { display: block; }
+    #level, .site, .idx, .pn, .c::before { display: none !important; }
+    .r { position: static; height: auto; padding: 0 0 12px; }
+    .c { padding: 0; }
+    .ti { margin-top: 28px; }
+    .t { margin-top: 28px; grid-template-columns: repeat(3, 1fr); }
+    .hd { margin: 48px 0 20px; break-after: avoid; }
+    .foot { margin-top: 48px; }
   }
 </style>

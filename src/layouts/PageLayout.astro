@@ -3,14 +3,17 @@
 import Base from "./Base.astro";
 import Wordmark from "../components/common/Wordmark.astro";
 import SiteNav from "../components/common/SiteNav.astro";
+import { works } from "../data/works";
 interface Props { title: string; description?: string; current: "about" | "news"; heading: string; noindex?: boolean }
 const { title, description, current, heading, noindex } = Astro.props;
 ---
 <Base title={title} description={description} noindex={noindex}>
-  <div class="p" style="--accent:#3366CC">
+  <div class="p" style={`--accent:${works[0].accent}`}>
     <header><a class="wm" href="/"><Wordmark mode="arc" /></a><SiteNav current={current} /></header>
-    <h1>{heading}</h1>
-    <slot />
+    <main>
+      <h1>{heading}</h1>
+      <slot />
+    </main>
     <footer><span>Minseok Ryu</span><a href="mailto:lunununu99@gmail.com">lunununu99@gmail.com</a></footer>
   </div>
 </Base>
@@ -21,4 +24,9 @@ const { title, description, current, heading, noindex } = Astro.props;
   h1 { font-size: var(--t-title); font-weight: var(--w-xlight); line-height: 1; letter-spacing: -0.04em; color: var(--accent); margin: clamp(48px, 7vw, 96px) 0 clamp(28px, 4vw, 48px) -0.03em; }
   footer { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--ink); display: flex; justify-content: space-between; font-size: var(--t-caption); color: var(--soft); }
   footer a:hover { color: var(--accent); }
+  @media print {
+    .p { min-height: auto; padding: 0; }
+    header :global(.sn) { display: none; }
+    h1 { margin: 24px 0 20px; }
+  }
 </style>

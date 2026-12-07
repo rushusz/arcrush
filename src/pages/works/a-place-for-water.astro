@@ -38,7 +38,8 @@ const credits = [
 <ProjectLayout slug="a-place-for-water" specs={specs}>
   <Fragment slot="image">
     <Figure fig="1" title="시간에 따라 달라지는 미르섬" kind="Original render">
-      <video src={`${base}/hero-720.mp4`} poster={`${base}/poster.jpg`} controls preload="none" playsinline width="1280" height="720"></video>
+      <video class="vid" src={`${base}/hero-720.mp4`} poster={`${base}/poster.webp`} controls preload="none" playsinline width="1280" height="720"></video>
+      <img class="vid-print" src={`${base}/poster.webp`} alt="시간에 따라 달라지는 미르섬" width="1280" height="720" loading="lazy" aria-hidden="true" />
     </Figure>
   </Fragment>
 
@@ -52,26 +53,26 @@ const credits = [
         fig="2"
         kind="Diagram"
         steps={[
-          { src: `${base}/diagram-site.jpg`, alt: "금강과 미르섬, 금강교의 위치를 나타낸 다이어그램", title: "금강 한가운데 하중도" },
-          { src: `${base}/diagram-topo.jpg`, alt: "수위에 따라 드러나고 잠기는 섬의 등고", title: "물이 그린 지형" },
-          { src: `${base}/diagram-spine.jpg`, alt: "섬 내부를 굽이쳐 지나는 낮은 길 Low Spine", title: "사라지는 낮은 길" },
-          { src: `${base}/diagram-rings.jpg`, alt: "섬 위에 놓인 세 개의 고리 길 Ring", title: "물 위에 남는 세 Ring" },
+          { src: `${base}/diagram-site.webp`, alt: "금강과 미르섬, 금강교의 위치를 나타낸 다이어그램", title: "금강 한가운데 하중도" },
+          { src: `${base}/diagram-topo.webp`, alt: "수위에 따라 드러나고 잠기는 섬의 등고", title: "물이 그린 지형" },
+          { src: `${base}/diagram-spine.webp`, alt: "섬 내부를 굽이쳐 지나는 낮은 길 Low Spine", title: "사라지는 낮은 길" },
+          { src: `${base}/diagram-rings.webp`, alt: "섬 위에 놓인 세 개의 고리 길 Ring", title: "물 위에 남는 세 Ring" },
         ]}
       />
     </div>
     <div class="fig">
       <Figure fig="3" title="강으로 갈린 두 도심" kind="Diagram">
-        <img src={`${base}/diagram-banks.jpg`} alt="금강을 사이에 둔 원도심과 신관동의 건물 배치도" loading="lazy" />
+        <img src={`${base}/diagram-banks.webp`} alt="금강을 사이에 둔 원도심과 신관동의 건물 배치도" width="2000" height="1053" loading="lazy" />
       </Figure>
     </div>
     <div class="fig pair">
       <figure>
-        <img src={`${base}/flood-a.jpg`} alt="물에 잠긴 미르섬의 낮은 땅을 하늘에서 본 사진" width="1000" height="750" loading="lazy" />
-        <p class="caption photo">Fig. 4 물에 잠긴 미르섬</p>
+        <img src={`${base}/flood-a.webp`} alt="물에 잠긴 미르섬의 낮은 땅을 하늘에서 본 사진" width="1000" height="750" loading="lazy" />
+        <figcaption class="caption photo">Fig. 4 물에 잠긴 미르섬</figcaption>
       </figure>
       <figure>
-        <img src={`${base}/flood-b.jpg`} alt="황토색 강물에 둘러싸인 미르섬의 정원을 하늘에서 본 사진" width="1000" height="750" loading="lazy" />
-        <p class="caption photo">Fig. 5 강물에 둘러싸인 정원</p>
+        <img src={`${base}/flood-b.webp`} alt="황토색 강물에 둘러싸인 미르섬의 정원을 하늘에서 본 사진" width="1000" height="750" loading="lazy" />
+        <figcaption class="caption photo">Fig. 5 강물에 둘러싸인 정원</figcaption>
       </figure>
     </div>
   </Fragment>
@@ -83,9 +84,11 @@ const credits = [
     </div>
     <div class="fig">
       <figure>
-        <img src={`${base}/rejected-hub.jpg`} alt="다리 위아래에 돌봄 시설과 계단식 물가를 쌓아 올린 단면 시안" width="1400" height="785" loading="lazy" />
-        <p class="caption photo">Fig. 6 돌봄 허브 시안</p>
-        <p class="caption">컨셉 이미지다. 초기 구상이다.</p>
+        <img src={`${base}/rejected-hub.webp`} alt="다리 위아래에 돌봄 시설과 계단식 물가를 쌓아 올린 단면 시안" width="1400" height="785" loading="lazy" />
+        <figcaption>
+          <p class="caption photo">Fig. 6 돌봄 허브 시안</p>
+          <p class="caption">컨셉 이미지다. 초기 구상이다.</p>
+        </figcaption>
       </figure>
     </div>
     <div class="text gap-s">
@@ -93,7 +96,7 @@ const credits = [
     </div>
     <div class="fig">
       <Figure fig="7" title="금강교에 모듈을 붙인 스터디" kind="Diagram" note="중간마감 스터디다. 금강교 옆에서 물 위에 머무는 경험을 살폈다.">
-        <img src={`${base}/rejected-connections.jpg`} alt="금강교를 따라 원형과 다각형 모듈을 이어 붙인 축측도" loading="lazy" />
+        <img src={`${base}/rejected-connections.webp`} alt="금강교를 따라 원형과 다각형 모듈을 이어 붙인 축측도" width="1800" height="1010" loading="lazy" />
       </Figure>
     </div>
 
@@ -101,7 +104,7 @@ const credits = [
 
     <div class="fig">
       <Figure fig="8" title="잠기는 땅, 네 단계" kind="Diagram" scale="개념" note="왼쪽부터 겨울, 봄·가을, 여름, 집중호우.">
-        <img src={`${base}/diagram-levels.jpg`} alt="수면이 단계별로 높아지며 땅이 잠기는 네 개의 축측 다이어그램" loading="lazy" />
+        <img src={`${base}/diagram-levels.webp`} alt="수면이 단계별로 높아지며 땅이 잠기는 네 개의 축측 다이어그램" width="1800" height="1166" loading="lazy" />
       </Figure>
     </div>
     <div class="text gap-s">
@@ -132,15 +135,15 @@ const credits = [
     </div>
     <div class="fig">
       <Figure fig="12" title="전시 모형 전경" kind="Physical model" scale="1:400">
-        <img src={`${base}/model-3.jpg`} alt="금강 위의 미르섬과 세 개의 Ring을 만든 전시 모형" width="2000" height="873" loading="lazy" />
+        <img src={`${base}/model-3.webp`} alt="금강 위의 미르섬과 세 개의 Ring을 만든 전시 모형" width="2000" height="873" loading="lazy" />
       </Figure>
     </div>
     <div class="fig pair">
       <Figure fig="13" title="Ring과 빛의 신전" kind="Physical model" scale="1:400" note="빛의 신전은 목재 원통으로 된 명상 공간이다.">
-        <img src={`${base}/model-1.jpg`} alt="전시 모형에서 Ring과 빛의 신전을 가까이 본 사진" width="2000" height="1333" loading="lazy" />
+        <img src={`${base}/model-1.webp`} alt="전시 모형에서 Ring과 빛의 신전을 가까이 본 사진" width="2000" height="1333" loading="lazy" />
       </Figure>
       <Figure fig="14" title="낮은 지형과 Ring" kind="Physical model" scale="1:400">
-        <img src={`${base}/model-2.jpg`} alt="전시 모형에서 낮은 지형과 Ring을 가까이 본 사진" width="2000" height="1333" loading="lazy" />
+        <img src={`${base}/model-2.webp`} alt="전시 모형에서 낮은 지형과 Ring을 가까이 본 사진" width="2000" height="1333" loading="lazy" />
       </Figure>
     </div>
   </Fragment>
@@ -156,12 +159,12 @@ const credits = [
     </div>
     <div class="fig">
     <Figure fig="16" title="A–A′ 단면" kind="Model-based concept" scale="막대 축척" note="설계 모델을 절단해 작성한 도면이다. 도면에 적힌 비율은 인쇄 기준이므로, 화면에서는 막대 축척을 참고한다.">
-        <img src={`${base}/section-aa.svg`} alt="금강철교, 도서관, Ring, Low Spine과 세 수면을 지나는 단면도" loading="lazy" />
+        <img src={`${base}/section-aa.svg`} alt="금강철교, 도서관, Ring, Low Spine과 세 수면을 지나는 단면도" width="488" height="371" loading="lazy" />
     </Figure>
     </div>
     <div class="fig">
       <Figure fig="17" title="수직 조감" kind="Original render">
-        <img src={`${base}/aerial-top.jpg`} alt="강 위에서 수직으로 내려다본 미르섬과 세 개의 Ring, 금강교" width="1400" height="1400" loading="lazy" />
+        <img src={`${base}/aerial-top.webp`} alt="강 위에서 수직으로 내려다본 미르섬과 세 개의 Ring, 금강교" width="1400" height="1400" loading="lazy" />
       </Figure>
     </div>
   </Fragment>
@@ -189,40 +192,41 @@ const credits = [
     </div>
     <div class="fig pair">
       <Figure fig="18" title="1 도서관" kind="Original render" note="금강교에서 서쪽으로 이어지는 일상 동선의 중심이다. 약 30×50m, 2층이다. 긴 목재 데크와 반외부 공간에서 책을 읽고 강을 조망한다.">
-        <img src={`${base}/place-library.jpg`} alt="긴 목재 데크와 반외부 공간이 있는 도서관" width="1400" height="1400" loading="lazy" />
+        <img src={`${base}/place-library.webp`} alt="긴 목재 데크와 반외부 공간이 있는 도서관" width="1400" height="1400" loading="lazy" />
       </Figure>
       <Figure fig="19" title="2 계단 극장" kind="Original render" note="R1 서쪽 끝의 전망 공간이다. 수위가 오르면 계단 끝이 물가에 닿는다.">
-        <img src={`${base}/place-theatre.jpg`} alt="Ring 옆에서 강을 향해 내려가는 곡선형 계단 극장" width="1400" height="1400" loading="lazy" />
+        <img src={`${base}/place-theatre.webp`} alt="Ring 옆에서 강을 향해 내려가는 곡선형 계단 극장" width="1400" height="1400" loading="lazy" />
       </Figure>
       <Figure fig="20" title="3 빛의 신전" kind="Original render" note="R2와 R3 사이에 있다. 목재 원통 안으로 들어온 빛이 수면에 비쳐 흩어진다. 물을 바라보며 사색하는 공간이다.">
-        <img src={`${base}/place-cylinder.jpg`} alt="목재 루버로 둘러싼 원통형의 빛의 신전" width="1400" height="1400" loading="lazy" />
+        <img src={`${base}/place-cylinder.webp`} alt="목재 루버로 둘러싼 원통형의 빛의 신전" width="1400" height="1400" loading="lazy" />
       </Figure>
       <Figure fig="21" title="4 부표 데크" kind="Original render" note="수위를 따라 오르내리며 머무는 공간이다. 작동 방식은 Fig. 11과 같다.">
-        <img src={`${base}/place-deck.jpg`} alt="수면 위의 직사각형 데크와 가는 기둥들" width="1400" height="1400" loading="lazy" />
+        <img src={`${base}/place-deck.webp`} alt="수면 위의 직사각형 데크와 가는 기둥들" width="1400" height="1400" loading="lazy" />
       </Figure>
     </div>
     <div class="fig">
       <Figure fig="22" title="한자리에서 본 사계절" kind="Original render">
-        <video src={`${base}/timelapse-720.mp4`} poster={`${base}/timelapse-poster.jpg`} controls preload="none" playsinline muted width="1280" height="747"></video>
+        <video class="vid" src={`${base}/timelapse-720.mp4`} poster={`${base}/timelapse-poster.webp`} controls preload="none" playsinline muted width="1280" height="747"></video>
+        <img class="vid-print" src={`${base}/timelapse-poster.webp`} alt="한자리에서 본 사계절" width="1280" height="747" loading="lazy" aria-hidden="true" />
       </Figure>
     </div>
     <div class="fig pair">
       <Figure fig="23" title="봄" kind="Original render" note="벚꽃과 연둣빛 새잎이 Ring과 낮은 길을 따라 번진다.">
-        <img src={`${base}/season-spring.jpg`} alt="벚꽃과 연둣빛 새잎이 번진 봄의 미르섬" width="1400" height="708" loading="lazy" />
+        <img src={`${base}/season-spring.webp`} alt="벚꽃과 연둣빛 새잎이 번진 봄의 미르섬" width="1400" height="708" loading="lazy" />
       </Figure>
       <Figure fig="24" title="여름" kind="Original render" note="Ring에서 숲과 수면을 내려다본다.">
-        <img src={`${base}/season-summer.jpg`} alt="녹음이 짙은 여름의 미르섬" width="1400" height="708" loading="lazy" />
+        <img src={`${base}/season-summer.webp`} alt="녹음이 짙은 여름의 미르섬" width="1400" height="708" loading="lazy" />
       </Figure>
       <Figure fig="25" title="가을" kind="Original render" note="낮게 드는 햇빛과 단풍이 물에 비친다.">
-        <img src={`${base}/season-autumn.jpg`} alt="단풍이 든 가을의 미르섬" width="1400" height="708" loading="lazy" />
+        <img src={`${base}/season-autumn.webp`} alt="단풍이 든 가을의 미르섬" width="1400" height="708" loading="lazy" />
       </Figure>
       <Figure fig="26" title="겨울" kind="Original render" note="수위가 낮아져 지형과 낮은 길이 선명해진다.">
-        <img src={`${base}/season-winter.jpg`} alt="눈이 덮인 겨울의 미르섬" width="1400" height="708" loading="lazy" />
+        <img src={`${base}/season-winter.webp`} alt="눈이 덮인 겨울의 미르섬" width="1400" height="708" loading="lazy" />
       </Figure>
     </div>
     <div class="fig">
       <Figure fig="27" title="졸업전시 전경" kind="Physical model" scale="1:400">
-        <img src={`${base}/exhibition.jpg`} alt="모형과 판넬, 영상 화면으로 구성한 졸업전시 전경" loading="lazy" />
+        <img src={`${base}/exhibition.webp`} alt="모형과 판넬, 영상 화면으로 구성한 졸업전시 전경" width="1800" height="1026" loading="lazy" />
       </Figure>
     </div>
   </Fragment>
@@ -249,19 +253,11 @@ const credits = [
 </ProjectLayout>
 
 <style>
-  .text p + p { margin-top: 1em; }
-  .fig { margin-top: 40px; }
-  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
-  .four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
   .first { margin-top: 0; }
   .lead { min-width: 0; }
   .lead th, .lead td { text-align: left; }
   .lead td:first-child { width: 5em; }
-  .gap { margin-top: 72px; }
-  .gap-s { margin-top: 28px; }
   .gap-c { margin-top: 12px; }
-  .photo { margin-top: 10px; color: var(--ink); font-weight: var(--w-regular); }
-  .cr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; }
   .sub { margin-top: 56px; margin-bottom: 12px; font-size: var(--t-rail); font-weight: var(--w-regular); }
   .tw { margin-top: 20px; overflow-x: auto; }
   table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: var(--t-caption); line-height: 1.5; }
@@ -269,9 +265,10 @@ const credits = [
   td { text-align: right; border-bottom: 1px solid var(--line); padding: 6px 8px; }
   th:first-child, td:first-child { text-align: left; padding-left: 0; }
   .on td { font-weight: var(--w-regular); }
-  .on td:first-child { box-shadow: inset 3px 0 0 var(--accent); padding-left: 10px; }
-  @media (max-width: 760px) {
-    .pair { grid-template-columns: minmax(0, 1fr); }
-    .four, .cr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .on td:first-child { border-left: 3px solid var(--accent); padding-left: 10px; }
+  .vid-print { display: none; }
+  @media print {
+    .vid { display: none !important; }
+    .vid-print { display: block !important; }
   }
 </style>

@@ -9,12 +9,14 @@ const groups = profile.groups.filter((g) => g.rows.length);
     {profile.photo && <img src={profile.photo} alt={`${profile.nameKo} 사진`} width="900" height="1200" />}
     <div class="info">
       <p class="name"><strong>{profile.nameKo}</strong> {profile.nameEn}</p>
-      <ul class="lines">{profile.lines.map((l) => <li>{l}</li>)}</ul>
+      {profile.lines.length > 0 && <ul class="lines">{profile.lines.map((l) => <li>{l}</li>)}</ul>}
       {groups.map((g) => (
-        <dl>
-          <dt class="g">{g.title}</dt>
-          {g.rows.map((r) => <div><dt>{r.when}</dt><dd>{r.what}</dd></div>)}
-        </dl>
+        <div class="grp">
+          <h2 class="g">{g.title}</h2>
+          <dl>
+            {g.rows.map((r) => <div><dt>{r.when}</dt><dd>{r.what}</dd></div>)}
+          </dl>
+        </div>
       ))}
       <ul class="contact">{profile.contact.map((c) => <li>{c.includes("@") ? <a href={`mailto:${c}`}>{c}</a> : c}</li>)}</ul>
     </div>
@@ -38,11 +40,12 @@ const groups = profile.groups.filter((g) => g.rows.length);
   .name { font-size: 1.125rem; }
   .name strong { font-weight: var(--w-regular); margin-right: 0.6em; }
   .lines { margin-top: 1.4em; }
-  dl { margin: 1.6em 0 0; }
-  dl:first-of-type { margin-top: 1.2em; }
+  .grp { margin-top: 1.6em; }
+  .grp:first-of-type { margin-top: 1.2em; }
+  .g { font-size: var(--t-caption); color: var(--ink); font-weight: var(--w-regular); letter-spacing: 0.06em; line-height: 1.85; padding-bottom: 2px; }
+  dl { margin: 0; }
   dl div { display: grid; grid-template-columns: 10.5em minmax(0, 1fr); }
   dt { color: var(--soft); font-variant-numeric: tabular-nums; }
-  dt.g { font-size: var(--t-caption); color: var(--ink); font-weight: var(--w-regular); letter-spacing: 0.06em; padding-bottom: 2px; }
   dd { margin: 0; }
   .contact { margin-top: 2.2em; }
   .contact a:hover { color: var(--accent); }
