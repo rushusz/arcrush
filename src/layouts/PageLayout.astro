@@ -21,4 +21,9 @@ const { title, description, current, heading, noindex } = Astro.props;
   h1 { font-size: var(--t-title); font-weight: var(--w-xlight); line-height: 1; letter-spacing: -0.04em; color: var(--accent); margin: clamp(48px, 7vw, 96px) 0 clamp(28px, 4vw, 48px) -0.03em; }
   footer { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--ink); display: flex; justify-content: space-between; font-size: var(--t-caption); color: var(--soft); }
   footer a:hover { color: var(--accent); }
+  @media print {
+    .p { min-height: auto; padding: 0; }
+    header :global(.sn) { display: none; }
+    h1 { margin: 24px 0 20px; }
+  }
 </style>

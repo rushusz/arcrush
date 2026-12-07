@@ -58,3 +58,10 @@ em { font-style: normal; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+@media print {
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  figure, tr, thead { break-inside: avoid; }
+  figure:has(.plans), figure:has(.who), figure:has(.cl), figure:has(.seq) { break-inside: auto; }
+  h1, h2, h3 { break-after: avoid; }
+  figcaption { break-before: avoid; }
+}

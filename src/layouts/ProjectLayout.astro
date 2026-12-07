@@ -134,4 +134,14 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
     .ti { grid-template-columns: 1fr; row-gap: 16px; }
     .t { grid-template-columns: 1fr 1fr; }
   }
+  @media print {
+    .f { display: block; }
+    #level, .site, .idx, .pn, .c::before { display: none !important; }
+    .r { position: static; height: auto; padding: 0 0 12px; }
+    .c { padding: 0; }
+    .ti { margin-top: 28px; }
+    .t { margin-top: 28px; grid-template-columns: repeat(3, 1fr); }
+    .hd { margin: 48px 0 20px; break-after: avoid; }
+    .foot { margin-top: 48px; }
+  }
 </style>

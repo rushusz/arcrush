@@ -238,4 +238,8 @@ const legend2 = "1 Media Lounge · 2 Information · 3 Cooking Library · 4 Study
     .side :global(figure) { grid-template-columns: minmax(0, 1fr); }
     .plans { grid-template-columns: minmax(0, 1fr); }
   }
+  @media print {
+    .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+    .pl { break-inside: avoid; }
+  }
 </style>

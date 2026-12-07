@@ -127,6 +127,16 @@ const total = String(works.length).padStart(2, "0");
   }
   /* 낮은 화면(눕힌 휴대폰 등)에서는 장이 잘리지 않도록 포개기를 푼다 */
   @media (max-height: 620px) { .sheet { position: static; } .pic img { max-height: none; } .snap { display: none; } }
+  @media print {
+    .cover { min-height: auto; padding: 0; break-after: page; }
+    header :global(.sn), .snap { display: none; }
+    .sheet { position: static; min-height: auto; padding: 14px 0 24px; break-inside: avoid; break-after: page; }
+    .sheet:last-of-type { break-after: auto; }
+    .body { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); grid-template-rows: auto; align-items: end; }
+    .pic { order: 0; }
+    .pic img { max-height: 60vh; aspect-ratio: 16 / 10; height: auto; }
+    footer { padding: 14px 0 0; }
+  }
 </style>
 <style is:global>
   /* 홈에서만: 장 경계 가까이에서 멈추면 그 장에 맞춰 준다(느슨한 방식). 낮은 화면에서는 장이 화면보다 길어질 수 있어 끈다. */
