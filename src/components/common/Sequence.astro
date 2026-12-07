@@ -11,7 +11,7 @@ const pad = (n: number) => String(n).padStart(2, "0");
 ---
 <figure class="seq" data-interval={interval} aria-roledescription="carousel" aria-label={steps.map((s) => s.title).join(", ")}>
   <div class="frame">
-    <div class="stage" style={`aspect-ratio:${ratio}`} tabindex="0" aria-label="그림을 누르거나 좌우 화살표 키로 단계를 넘긴다">
+    <div class="stage" style={`aspect-ratio:${ratio}`} role="group" tabindex="0" aria-label="그림을 누르거나 좌우 화살표 키로 단계를 넘긴다">
       {steps.map((s, i) => (
         <img src={s.src} alt={s.alt} class={i === 0 ? "on" : ""} loading={i === 0 ? "eager" : "lazy"} draggable="false" />
       ))}

@@ -41,7 +41,7 @@ const total = String(works.length).padStart(2, "0");
       const img = images[w.slug];
       const ext = w.href?.startsWith("http");
       return (
-        <a class="sheet" href={w.href} target={ext ? "_blank" : undefined} rel={ext ? "noopener noreferrer" : undefined} style={`--accent:${w.accent}`} aria-label={`${w.no} ${w.title}`}>
+        <a class="sheet" href={w.href} target={ext ? "_blank" : undefined} rel={ext ? "noopener noreferrer" : undefined} style={`--accent:${w.accent}`}>
           <div class="bar"><span><strong>{w.no}</strong> / {total}</span><span class="soft">{w.term} · {w.site}</span></div>
           <div class="body">
             <div class="txt">
