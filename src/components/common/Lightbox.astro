@@ -37,7 +37,8 @@
 
     const getCap = (im: HTMLImageElement) => {
       const plCap = im.closest(".pl")?.querySelector(".caption")?.textContent?.trim();
-      const figCap = im.closest("figure")?.querySelector("figcaption")?.textContent?.replace(/\s+/g, " ").trim();
+      const fc = im.closest("figure")?.querySelector("figcaption");
+      const figCap = fc ? (fc.innerText || fc.textContent || "").replace(/\s+/g, " ").trim() : "";
       if (plCap && figCap) return `${plCap} — ${figCap}`;
       return plCap || figCap || im.alt;
     };
