@@ -6,8 +6,8 @@
 :root {
   --paper: #ffffff;
   --ink: #231f20;
-  --soft: #8c8a86;
-  --faint: #a8a6a1;
+  --soft: #64615d;
+  --faint: #767470;
   --line: #e4e2dd;
   --track: #efede8;
   --accent: #231f20; /* 작품별로 ProjectLayout이 덮어쓴다 */

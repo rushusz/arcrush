@@ -165,7 +165,7 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
   .js .tabs { display: flex; }
   button { all: unset; cursor: pointer; padding: 9px 22px; border: 1px solid var(--ink); font-size: var(--t-body); line-height: 1.4; transition: background 0.2s, color 0.2s, border-color 0.2s; }
   button:hover { border-color: var(--accent); color: var(--accent); }
-  button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--ink); }
   button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   .view { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(0, 4fr); gap: 24px 32px; }
@@ -178,9 +178,9 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
   .nm + .ld { margin-top: 14px; }
   ol { margin-top: 18px; font-size: var(--t-rail); line-height: 1.5; }
   li { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); }
-  li b, .dot { display: grid; place-items: center; flex: none; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 0.6875rem; font-weight: var(--w-regular); font-style: normal; line-height: 1; }
+  li b, .dot { display: grid; place-items: center; flex: none; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: var(--ink); font-size: 0.6875rem; font-weight: var(--w-regular); font-style: normal; line-height: 1; }
   li b { transform: translateY(3px); }
-  li b.eat, .dot.eat { background: var(--ink); }
+  li b.eat, .dot.eat { background: var(--ink); color: var(--paper); }
 
   .plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .sec { grid-column: 2; }
