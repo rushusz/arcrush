@@ -109,4 +109,10 @@ const paths = [
     .still { grid-template-columns: minmax(0, 1fr); }
     .ts.live { height: 280vh; }
   }
+  @media print {
+    .ts.live { height: auto !important; }
+    .ts.live .pin { display: none !important; }
+    .ts.live .still { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 12px; }
+    .still img, .still .stage { break-inside: avoid; }
+  }
 </style>

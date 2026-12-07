@@ -97,4 +97,11 @@ const steps = [
     .ax.live { height: 280vh; }
     .ax.live .stage { width: min(100%, calc((100vh - 250px) * 1200 / 1720)); align-self: center; }
   }
+  @media print {
+    .ax.live { height: auto !important; }
+    .ax.live .pin { position: static !important; height: auto !important; flex-direction: row !important; align-items: center !important; }
+    .ax.live .stage { width: 48% !important; }
+    .mid, .top { transform: none !important; opacity: 1 !important; }
+    .ax.live .st li { opacity: 1 !important; }
+  }
 </style>

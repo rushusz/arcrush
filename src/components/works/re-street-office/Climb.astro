@@ -123,4 +123,12 @@ const floors: Floor[] = [
     .cl.live .key { width: min(38%, 150px); }
     .cl.live .info { min-height: 6.5em; align-content: start; }
   }
+  @media print {
+    .cl.live { height: auto !important; }
+    .cl.live .pin { position: static !important; height: auto !important; display: block !important; }
+    .cl.live .fl { width: 100% !important; display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px !important; }
+    .cl.live .fl li { grid-area: auto !important; opacity: 1 !important; visibility: visible !important; transform: none !important; break-inside: avoid; }
+    .cl.live .info { min-height: 0 !important; }
+    .cl.live .key { display: none !important; }
+  }
 </style>
