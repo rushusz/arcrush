@@ -3,200 +3,202 @@
 
   <!-- Header -->
   <text x="64" y="38" font-size="16" font-weight="400" fill="#231f20">대지 맥락 및 보행 흐름 배치도</text>
-  <text x="278" y="38" font-size="11.5" font-weight="300" fill="#64615d">성수동 1가(뚝섬) · 3면 도로(25 m · 17 m · 4 m) · 북측 2호선 고가 선로 · 보행 유입</text>
+  <text x="278" y="38" font-size="11.5" font-weight="300" fill="#64615d">성수동 1가(뚝섬) · 3면 도로(25 m · 17 m · 4 m) · 북측 2호선 고가 선로 · 동측 외부 계단 시작</text>
 
-  <!-- Map frame -->
+  <!-- Map frame (scale: 10 m = 44 px, 40 m = 176 px) -->
   <g transform="translate(64, 58)">
     <rect x="0" y="0" width="1072" height="432" fill="#ffffff" stroke="#e4e2dd" stroke-width="1"/>
     <clipPath id="map-clip"><rect x="1" y="1" width="1070" height="430"/></clipPath>
 
     <g clip-path="url(#map-clip)">
-      <!-- Surrounding urban blocks (subtle architectural figure-ground matching siteplan.png) -->
-      <g fill="#efede8" stroke="#d5d2cc" stroke-width="0.8">
-        <!-- North-West blocks (across 25m road & Line 2) -->
-        <rect x="18" y="16" width="58" height="36"/>
-        <rect x="86" y="16" width="66" height="44"/>
-        <rect x="162" y="12" width="52" height="48"/>
-        <rect x="224" y="20" width="74" height="42"/>
-        <rect x="18" y="64" width="62" height="34"/>
-        <rect x="90" y="70" width="54" height="36"/>
-        <rect x="154" y="68" width="64" height="38"/>
-        <rect x="228" y="72" width="62" height="34"/>
-        <!-- North-Center & North-East blocks (Commercial / Office across Line 2) -->
-        <rect x="330" y="14" width="82" height="44"/>
-        <rect x="424" y="18" width="68" height="42"/>
-        <rect x="504" y="14" width="96" height="46"/>
-        <rect x="614" y="18" width="76" height="44"/>
-        <rect x="704" y="14" width="88" height="48"/>
-        <rect x="806" y="20" width="72" height="42"/>
-        <rect x="892" y="14" width="104" height="48"/>
-        <rect x="1008" y="18" width="54" height="44"/>
-        <rect x="486" y="70" width="108" height="36"/>
-        <rect x="608" y="72" width="82" height="34"/>
-        <rect x="704" y="74" width="94" height="32"/>
-        <rect x="812" y="72" width="78" height="34"/>
-        <rect x="904" y="72" width="112" height="36"/>
+      <!-- Surrounding urban blocks (only palette colors: #efede8 fill, #e4e2dd stroke) -->
+      <g fill="#efede8" stroke="#e4e2dd" stroke-width="0.9">
+        <!-- North blocks (across 25 m road & Line 2, y=10..66) -->
+        <rect x="18" y="12" width="64" height="52"/>
+        <rect x="94" y="14" width="72" height="50"/>
+        <rect x="178" y="12" width="58" height="52"/>
+        <rect x="248" y="16" width="84" height="48"/>
+        <rect x="348" y="12" width="82" height="52"/>
+        <rect x="444" y="14" width="76" height="50"/>
+        <rect x="534" y="12" width="96" height="52"/>
+        <rect x="644" y="14" width="84" height="50"/>
+        <rect x="742" y="12" width="92" height="52"/>
+        <rect x="848" y="16" width="86" height="48"/>
+        <rect x="948" y="12" width="108" height="52"/>
 
-        <!-- West blocks (across 17m road, sloped axis) -->
-        <polygon points="18,162 288,162 326,248 18,248"/>
-        <rect x="28" y="264" width="74" height="48"/>
-        <rect x="114" y="264" width="84" height="52"/>
-        <rect x="210" y="264" width="96" height="48"/>
-        <rect x="28" y="328" width="86" height="44"/>
-        <rect x="126" y="328" width="72" height="46"/>
-        <rect x="210" y="328" width="106" height="44"/>
-        <rect x="28" y="384" width="96" height="36"/>
-        <rect x="138" y="384" width="88" height="36"/>
-        <rect x="240" y="384" width="96" height="36"/>
+        <!-- West blocks (across 17 m angled road) -->
+        <polygon points="18,188 320,188 344,274 18,274"/>
+        <rect x="24" y="290" width="82" height="54"/>
+        <rect x="118" y="290" width="92" height="54"/>
+        <rect x="222" y="290" width="112" height="54"/>
+        <rect x="24" y="358" width="96" height="58"/>
+        <rect x="134" y="358" width="88" height="58"/>
+        <rect x="236" y="358" width="118" height="58"/>
 
-        <!-- East adjacent block (large building next to site) -->
-        <rect x="708" y="228" width="186" height="72"/>
-        <rect x="912" y="218" width="66" height="54"/>
-        <rect x="990" y="218" width="68" height="62"/>
-        <rect x="912" y="286" width="74" height="44"/>
-        <rect x="998" y="294" width="60" height="48"/>
+        <!-- East adjacent blocks (right of site x=680..) -->
+        <rect x="684" y="188" width="194" height="136"/>
+        <rect x="894" y="188" width="76" height="62"/>
+        <rect x="984" y="188" width="72" height="68"/>
+        <rect x="894" y="264" width="82" height="60"/>
+        <rect x="990" y="270" width="66" height="54"/>
 
-        <!-- South blocks (low-rise dense residential neighborhood across 4m alley) -->
-        <rect x="454" y="334" width="44" height="34"/>
-        <rect x="508" y="334" width="38" height="34"/>
-        <rect x="556" y="334" width="46" height="34"/>
-        <rect x="612" y="334" width="40" height="34"/>
-        <rect x="662" y="334" width="44" height="34"/>
-        <rect x="716" y="334" width="52" height="34"/>
-        <rect x="778" y="334" width="48" height="34"/>
-        <rect x="836" y="334" width="54" height="34"/>
-        <rect x="472" y="380" width="48" height="38"/>
-        <rect x="530" y="380" width="42" height="38"/>
-        <rect x="582" y="380" width="50" height="38"/>
-        <rect x="642" y="380" width="44" height="38"/>
-        <rect x="696" y="380" width="54" height="38"/>
-        <rect x="760" y="380" width="48" height="38"/>
-        <rect x="818" y="380" width="58" height="38"/>
-        <rect x="912" y="348" width="64" height="36"/>
-        <rect x="988" y="354" width="68" height="36"/>
+        <!-- South blocks (low-rise dense residential neighborhood across 4 m rear alley, y=354..426) -->
+        <rect x="478" y="354" width="46" height="32"/>
+        <rect x="534" y="354" width="42" height="32"/>
+        <rect x="586" y="354" width="50" height="32"/>
+        <rect x="646" y="354" width="44" height="32"/>
+        <rect x="700" y="354" width="54" height="32"/>
+        <rect x="764" y="354" width="48" height="32"/>
+        <rect x="822" y="354" width="56" height="32"/>
+        <rect x="894" y="354" width="72" height="32"/>
+        <rect x="980" y="354" width="76" height="32"/>
+        <rect x="488" y="394" width="52" height="32"/>
+        <rect x="550" y="394" width="46" height="32"/>
+        <rect x="606" y="394" width="54" height="32"/>
+        <rect x="670" y="394" width="48" height="32"/>
+        <rect x="728" y="394" width="58" height="32"/>
+        <rect x="796" y="394" width="52" height="32"/>
+        <rect x="858" y="394" width="64" height="32"/>
+        <rect x="936" y="394" width="120" height="32"/>
       </g>
 
-      <!-- Road network geometry -->
-      <!-- North 25m arterial road (y=118..198) -->
-      <line x1="0" y1="118" x2="1072" y2="118" stroke="#c8c5be" stroke-width="1"/>
-      <line x1="0" y1="198" x2="1072" y2="198" stroke="#c8c5be" stroke-width="1"/>
-      <!-- West 17m road (angled from intersection (390,198) down-right toward (468,432)) -->
-      <line x1="334" y1="198" x2="412" y2="432" stroke="#c8c5be" stroke-width="1"/>
-      <line x1="398" y1="198" x2="476" y2="432" stroke="#c8c5be" stroke-width="1"/>
-      <!-- South 4m rear alley (y=312..326) -->
-      <line x1="436" y1="312" x2="904" y2="312" stroke="#c8c5be" stroke-width="0.9"/>
-      <line x1="441" y1="326" x2="904" y2="326" stroke="#c8c5be" stroke-width="0.9"/>
+      <!-- Road network geometry (proportional: 25 m = 110 px, 17 m = 75 px, 4 m = 18 px) -->
+      <g stroke="#767470" stroke-opacity="0.45" stroke-width="1">
+        <!-- North 25 m arterial road (y=72..182) -->
+        <line x1="0" y1="72" x2="1072" y2="72"/>
+        <line x1="0" y1="182" x2="1072" y2="182"/>
+        <!-- West 17 m road (angled, width=75 px) -->
+        <line x1="332" y1="182" x2="398" y2="432"/>
+        <line x1="407" y1="182" x2="473" y2="432"/>
+        <!-- South 4 m rear alley (y=330..348) -->
+        <line x1="446" y1="330" x2="886" y2="330"/>
+        <line x1="451" y1="348" x2="886" y2="348"/>
+      </g>
 
-      <!-- Metro Line 2 elevated railway (running east-west along North 25m road) -->
+      <!-- Metro Line 2 elevated railway (running east-west along North 25 m road) -->
       <g stroke="#231f20">
-        <line x1="0" y1="142" x2="1072" y2="142" stroke-width="1.6"/>
-        <line x1="0" y1="150" x2="1072" y2="150" stroke-width="1.6"/>
-        <line x1="0" y1="146" x2="1072" y2="146" stroke-width="1.2" stroke-dasharray="4 6"/>
+        <line x1="0" y1="110" x2="1072" y2="110" stroke-width="1.6"/>
+        <line x1="0" y1="118" x2="1072" y2="118" stroke-width="1.6"/>
+        <line x1="0" y1="114" x2="1072" y2="114" stroke-width="1.2" stroke-dasharray="4 6"/>
       </g>
       <!-- Elevated piers -->
       <g fill="#231f20">
-        <rect x="90" y="139" width="6" height="14"/>
-        <rect x="230" y="139" width="6" height="14"/>
-        <rect x="370" y="139" width="6" height="14"/>
-        <rect x="510" y="139" width="6" height="14"/>
-        <rect x="650" y="139" width="6" height="14"/>
-        <rect x="790" y="139" width="6" height="14"/>
-        <rect x="930" y="139" width="6" height="14"/>
+        <rect x="90" y="107" width="6" height="14"/>
+        <rect x="230" y="107" width="6" height="14"/>
+        <rect x="370" y="107" width="6" height="14"/>
+        <rect x="510" y="107" width="6" height="14"/>
+        <rect x="650" y="107" width="6" height="14"/>
+        <rect x="790" y="107" width="6" height="14"/>
+        <rect x="930" y="107" width="6" height="14"/>
       </g>
 
-      <!-- Pedestrian crosswalks at intersection (matching siteplan.png) -->
+      <!-- Pedestrian crosswalks at intersection -->
       <g stroke="#767470" stroke-width="2" stroke-dasharray="2.5 2.5">
-        <line x1="414" y1="158" x2="414" y2="196"/>
-        <line x1="422" y1="158" x2="422" y2="196"/>
-        <line x1="344" y1="224" x2="404" y2="206"/>
-        <line x1="347" y1="232" x2="407" y2="214"/>
+        <line x1="414" y1="130" x2="414" y2="178"/>
+        <line x1="422" y1="130" x2="422" y2="178"/>
+        <line x1="342" y1="226" x2="410" y2="208"/>
+        <line x1="344" y1="234" x2="412" y2="216"/>
       </g>
 
-      <!-- === TARGET SITE: RE:STREET Office (2,462 m², 51 m x 31.75 m) === -->
-      <polygon points="410,204 694,209 694,224 676,224 680,304 446,304 404,220" fill="#D4322C" fill-opacity="0.14" stroke="#D4322C" stroke-width="2.4"/>
+      <!-- === TARGET SITE: RE:STREET Office (2,462 m², grid 51 m × 31.75 m = 224.4 × 139.7 px) === -->
+      <polygon points="414,186 668,186 668,326 450,326" fill="#D4322C" fill-opacity="0.14" stroke="#D4322C" stroke-width="2.4"/>
 
-      <!-- Building grid hint inside site (51m x 31.75m) -->
-      <g stroke="#D4322C" stroke-opacity="0.35" stroke-width="0.8" stroke-dasharray="3 3">
-        <line x1="454" y1="205" x2="454" y2="304"/>
-        <line x1="510" y1="206" x2="510" y2="304"/>
-        <line x1="566" y1="207" x2="566" y2="304"/>
-        <line x1="622" y1="208" x2="622" y2="304"/>
-        <line x1="426" y1="254" x2="678" y2="254"/>
+      <!-- Building structural grid hint inside site (exact bay ratio: X1-X6 = 6/7.5/13/12/12.5 m, Y = 6.8/8.1/16.85 m) -->
+      <g stroke="#D4322C" stroke-opacity="0.32" stroke-width="0.8" stroke-dasharray="3 3">
+        <line x1="446" y1="186" x2="446" y2="326"/>
+        <line x1="479" y1="186" x2="479" y2="326"/>
+        <line x1="536" y1="186" x2="536" y2="326"/>
+        <line x1="589" y1="186" x2="589" y2="326"/>
+        <line x1="644" y1="186" x2="644" y2="326"/>
+        <line x1="422" y1="216" x2="668" y2="216"/>
+        <line x1="431" y1="252" x2="668" y2="252"/>
       </g>
 
-      <!-- Main Street diagonal pedestrian flow entering site from NW intersection & climbing inside (routed cleanly below site title badge!) -->
-      <!-- Flow 1: From Ttukseom Station (West along 25m road) -->
-      <path d="M 110,180 L 392,180 Q 434,180 448,224 L 468,256 L 636,256" fill="none" stroke="#D4322C" stroke-width="2.4"/>
-      <polygon points="642,256 632,251 632,261" fill="#D4322C"/>
-      <!-- Flow 2: From SW 17m road crosswalk -->
-      <path d="M 326,282 Q 374,256 424,256 L 462,256" fill="none" stroke="#D4322C" stroke-width="2" stroke-dasharray="6 3"/>
-      <polygon points="468,256 459,252 459,260" fill="#D4322C"/>
-      <!-- Flow 3: From East along 25m road -->
-      <path d="M 850,180 L 664,180 Q 652,180 652,202" fill="none" stroke="#D4322C" stroke-width="1.8" stroke-dasharray="6 3"/>
-      <polygon points="652,208 656,199 648,199" fill="#D4322C"/>
+      <!-- === PEDESTRIAN FLOWS (matching plan-1f.webp & Climb.astro!) === -->
+      <!-- Primary Flow: Ttukseom Station (West) along 25 m sidewalk -> NE Exterior Stair (X5-X6 East end) -> climbs East to West (1F->5F Main Street) -->
+      <path d="M 106,166 L 642,166 Q 656,166 656,184 L 656,246 Q 656,258 644,258 L 490,258" fill="none" stroke="#D4322C" stroke-width="2.4"/>
+      <polygon points="484,258 494,253 494,263" fill="#D4322C"/>
 
-      <!-- Vehicle entry from South 4m rear alley -->
-      <line x1="566" y1="322" x2="566" y2="306" stroke="#231f20" stroke-width="1.5"/>
-      <polygon points="566,302 562,310 570,310" fill="#231f20"/>
+      <!-- Secondary Flow 1: From East along 25 m sidewalk into NE Exterior Stair -->
+      <path d="M 876,166 L 672,166 Q 656,166 656,184" fill="none" stroke="#D4322C" stroke-width="1.8" stroke-dasharray="6 3"/>
+
+      <!-- Secondary Flow 2: Central 1F Flea Market Main Ent. from North 25 m sidewalk -->
+      <line x1="536" y1="166" x2="536" y2="196" stroke="#D4322C" stroke-width="1.8" stroke-dasharray="5 3"/>
+      <polygon points="536,201 532,193 540,193" fill="#D4322C"/>
+
+      <!-- Secondary Flow 3: From SW 17 m crosswalk into West Pop-up / Core -->
+      <path d="M 328,266 Q 374,248 424,248" fill="none" stroke="#D4322C" stroke-width="1.8" stroke-dasharray="5 3"/>
+      <polygon points="430,248 421,244 421,252" fill="#D4322C"/>
+
+      <!-- Vehicle entry from South-East 4 m rear alley (X5-X6, matching plan-1f.webp) -->
+      <line x1="616" y1="344" x2="616" y2="331" stroke="#231f20" stroke-width="1.6"/>
+      <polygon points="616,326 612,334 620,334" fill="#231f20"/>
 
       <!-- Labels with clean white backing -->
-      <!-- Ttukseom Station & Metro Line 2 -->
-      <rect x="22" y="122" width="166" height="18" fill="#ffffff"/>
-      <text x="26" y="135" font-size="11" font-weight="400" fill="#231f20">← 뚝섬역 방면 (지하철 2호선)</text>
+      <!-- Metro Line 2 & Ttukseom Station -->
+      <rect x="22" y="84" width="166" height="18" fill="#ffffff"/>
+      <text x="26" y="97" font-size="11" font-weight="400" fill="#231f20">← 뚝섬역 방면 (지하철 2호선)</text>
 
-      <rect x="756" y="122" width="154" height="18" fill="#ffffff"/>
-      <text x="760" y="135" font-size="11" font-weight="400" fill="#231f20">지하철 2호선 고가 선로 →</text>
+      <rect x="760" y="84" width="154" height="18" fill="#ffffff"/>
+      <text x="764" y="97" font-size="11" font-weight="400" fill="#231f20">지하철 2호선 고가 선로 →</text>
 
-      <rect x="196" y="164" width="110" height="16" fill="#ffffff"/>
-      <text x="251" y="176" font-size="10.5" fill="#64615d" text-anchor="middle">전면 도로 (25 m)</text>
+      <!-- 25 m road labels -->
+      <rect x="196" y="130" width="110" height="16" fill="#ffffff"/>
+      <text x="251" y="142" font-size="10.5" fill="#64615d" text-anchor="middle">전면 도로 (25 m)</text>
 
-      <rect x="650" y="164" width="110" height="16" fill="#ffffff"/>
-      <text x="705" y="176" font-size="10.5" fill="#64615d" text-anchor="middle">전면 도로 (25 m)</text>
+      <rect x="732" y="130" width="110" height="16" fill="#ffffff"/>
+      <text x="787" y="142" font-size="10.5" fill="#64615d" text-anchor="middle">전면 도로 (25 m)</text>
 
-      <!-- West 17m road -->
-      <rect x="318" y="346" width="102" height="16" fill="#ffffff"/>
-      <text x="369" y="358" font-size="10.5" fill="#64615d" text-anchor="middle">측면 도로 (17 m)</text>
+      <!-- Central 1F entrance badge & NE stair start badge -->
+      <rect x="492" y="145" width="88" height="15" fill="#ffffff"/>
+      <text x="536" y="156" font-size="9.5" fill="#D4322C" text-anchor="middle">1F Main Ent.</text>
 
-      <!-- South 4m alley & neighborhood -->
-      <rect x="590" y="311" width="142" height="16" fill="#ffffff"/>
-      <text x="661" y="323" font-size="10.5" fill="#64615d" text-anchor="middle">후면 도로 (4 m) · 차량 진출입</text>
+      <rect x="668" y="145" width="96" height="15" fill="#ffffff"/>
+      <text x="716" y="156" font-size="9.5" font-weight="400" fill="#D4322C" text-anchor="middle">외부 계단 시작 (UP)</text>
 
-      <rect x="562" y="354" width="150" height="18" fill="#ffffff" fill-opacity="0.9"/>
-      <text x="637" y="367" font-size="10.5" fill="#64615d" text-anchor="middle">남측 저층 주거지 · 골목</text>
+      <!-- West 17 m road -->
+      <rect x="334" y="352" width="102" height="16" fill="#ffffff"/>
+      <text x="385" y="364" font-size="10.5" fill="#64615d" text-anchor="middle">측면 도로 (17 m)</text>
 
-      <!-- Site title badge -->
-      <rect x="466" y="216" width="186" height="22" fill="#ffffff" fill-opacity="0.92"/>
-      <text x="559" y="231" font-size="12" font-weight="400" fill="#D4322C" text-anchor="middle">대상지 · 2,462 m² (51×31.75 m)</text>
+      <!-- South 4 m alley & SE vehicle access -->
+      <rect x="634" y="331" width="148" height="16" fill="#ffffff"/>
+      <text x="708" y="343" font-size="10.5" fill="#64615d" text-anchor="middle">후면 도로 (4 m) · 차량 진출입</text>
 
-      <rect x="478" y="274" width="160" height="18" fill="#ffffff" fill-opacity="0.92"/>
-      <text x="558" y="287" font-size="10.5" font-weight="400" fill="#D4322C" text-anchor="middle">보행 유입 → 1~5F Main Street</text>
+      <rect x="556" y="376" width="150" height="18" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="631" y="389" font-size="10.5" fill="#64615d" text-anchor="middle">남측 저층 주거지 · 골목</text>
 
-      <!-- Surrounding context labels -->
-      <rect x="506" y="30" width="150" height="18" fill="#ffffff" fill-opacity="0.9"/>
-      <text x="581" y="43" font-size="10.5" fill="#64615d" text-anchor="middle">북측 업무 · 근린생활 블록</text>
+      <!-- Site title & Main Street flow badges (completely clear of red arrow at y=258!) -->
+      <rect x="452" y="212" width="190" height="22" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="547" y="227" font-size="11.5" font-weight="400" fill="#D4322C" text-anchor="middle">대상지 · 2,462 m² (51×31.75 m)</text>
+
+      <rect x="458" y="280" width="188" height="20" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="552" y="294" font-size="10.5" font-weight="400" fill="#D4322C" text-anchor="middle">← 1~5F Main Street (동→서 상승)</text>
+
+      <!-- Surrounding context label -->
+      <rect x="506" y="28" width="150" height="18" fill="#ffffff" fill-opacity="0.9"/>
+      <text x="581" y="41" font-size="10.5" fill="#64615d" text-anchor="middle">북측 업무 · 근린생활 블록</text>
     </g>
   </g>
 
-  <!-- Footer: Scale bar, Legend, North Arrow -->
+  <!-- Footer: Scale bar (10 m = 44 px, 40 m = 176 px — exact match to site geometry!), Legend, North Arrow -->
   <g transform="translate(64, 512)">
-    <!-- Scale bar: ~51m = 270px => 10m ≈ 53px, 40m = 212px -->
-    <rect x="0" y="0" width="53" height="5" fill="#231f20"/>
-    <rect x="53" y="0" width="53" height="5" fill="#ffffff" stroke="#231f20" stroke-width="0.9"/>
-    <rect x="106" y="0" width="106" height="5" fill="#231f20"/>
+    <rect x="0" y="0" width="44" height="5" fill="#231f20"/>
+    <rect x="44" y="0" width="44" height="5" fill="#ffffff" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="88" y="0" width="88" height="5" fill="#231f20"/>
     <text x="0" y="20" font-size="10.5" fill="#64615d">0</text>
-    <text x="53" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">10</text>
-    <text x="106" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">20</text>
-    <text x="212" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">40 m</text>
+    <text x="44" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">10</text>
+    <text x="88" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">20</text>
+    <text x="176" y="20" font-size="10.5" fill="#64615d" text-anchor="middle">40 m</text>
 
     <!-- Legend -->
-    <g transform="translate(274, 4)">
+    <g transform="translate(248, 4)">
       <rect x="0" y="-6" width="14" height="12" fill="#D4322C" fill-opacity="0.14" stroke="#D4322C" stroke-width="1.5"/>
       <text x="20" y="4" font-size="11" fill="#64615d">대상지 (3면 도로 접함)</text>
       <line x1="168" y1="0" x2="196" y2="0" stroke="#D4322C" stroke-width="2.2"/>
-      <text x="204" y="4" font-size="11" fill="#64615d">보행 유입 · 내부 길 연결</text>
-      <line x1="364" y1="-2" x2="392" y2="-2" stroke="#231f20" stroke-width="1.5"/>
-      <line x1="364" y1="3" x2="392" y2="3" stroke="#231f20" stroke-width="1.5"/>
-      <text x="400" y="4" font-size="11" fill="#64615d">지하철 2호선 고가 선로</text>
+      <text x="204" y="4" font-size="11" fill="#64615d">보행 유입 · Main Street 상승</text>
+      <line x1="382" y1="-2" x2="410" y2="-2" stroke="#231f20" stroke-width="1.5"/>
+      <line x1="382" y1="3" x2="410" y2="3" stroke="#231f20" stroke-width="1.5"/>
+      <text x="418" y="4" font-size="11" fill="#64615d">지하철 2호선 고가 선로</text>
     </g>
 
     <!-- North arrow -->
