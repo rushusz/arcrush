@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" font-family="Paperlogy, 'Apple SD Gothic Neo', sans-serif">
+  <rect width="1200" height="540" fill="#ffffff"/>
+
+  <!-- Header -->
+  <text x="72" y="38" font-size="16" font-weight="400" fill="#231f20">수직 구성 개념 단면</text>
+  <text x="218" y="38" font-size="11.5" font-weight="300" fill="#64615d">1~2층 아케이드 · 공방 위의 집 · 3~4층 열린 연결 데크 · 5~8층 기둥 위 곡선 주거동</text>
+
+  <!-- Subtle floor level guide lines -->
+  <g stroke="#e4e2dd" stroke-width="0.8" stroke-dasharray="3 3">
+    <line x1="72" y1="392" x2="1076" y2="392"/>
+    <line x1="72" y1="346" x2="1076" y2="346"/>
+    <line x1="72" y1="304" x2="1076" y2="304"/>
+    <line x1="72" y1="262" x2="1076" y2="262"/>
+    <line x1="72" y1="222" x2="1076" y2="222"/>
+    <line x1="72" y1="182" x2="1076" y2="182"/>
+    <line x1="72" y1="142" x2="1076" y2="142"/>
+    <line x1="72" y1="102" x2="1076" y2="102"/>
+  </g>
+
+  <!-- Highlight zones: Public street / Courtyard / Buffer deck in accent #5E7F5B -->
+  <!-- 1F Courtyard & 1-2F Vertical Arcade -->
+  <rect x="430" y="346" width="290" height="96" fill="#5E7F5B" fill-opacity="0.06"/>
+  <rect x="815" y="346" width="110" height="96" fill="#5E7F5B" fill-opacity="0.14"/>
+  <!-- 3-4F Open Piloti / Buffer Deck -->
+  <rect x="135" y="262" width="295" height="84" fill="#5E7F5B" fill-opacity="0.10"/>
+
+  <!-- Curved Residence facade elevation visible behind courtyard (5F..8F curving from x=430 to x=720) -->
+  <g opacity="0.55">
+    <rect x="430" y="102" width="290" height="160" fill="#efede8" fill-opacity="0.45"/>
+    <!-- Floor bands on curved back elevation -->
+    <line x1="430" y1="142" x2="720" y2="142" stroke="#767470" stroke-width="1"/>
+    <line x1="430" y1="182" x2="720" y2="182" stroke="#767470" stroke-width="1"/>
+    <line x1="430" y1="222" x2="720" y2="222" stroke="#767470" stroke-width="1"/>
+    <!-- Vertical mullions spacing tighter toward edges to suggest curve -->
+    <line x1="455" y1="102" x2="455" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
+    <line x1="488" y1="102" x2="488" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
+    <line x1="528" y1="102" x2="528" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
+    <line x1="575" y1="102" x2="575" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
+    <line x1="622" y1="102" x2="622" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
+    <line x1="662" y1="102" x2="662" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
+    <line x1="695" y1="102" x2="695" y2="262" stroke="#b8b5ae" stroke-width="0.9"/>
+  </g>
+  <text x="575" y="168" font-size="11" fill="#64615d" text-anchor="middle">곡선 주거동 입면 (원형 중정 배면)</text>
+  <text x="575" y="185" font-size="10" fill="#767470" text-anchor="middle">남동쪽 용산공원 조망</text>
+
+  <!-- Ground mass -->
+  <rect x="72" y="442" width="1004" height="22" fill="#efede8"/>
+  <line x1="72" y1="442" x2="1076" y2="442" stroke="#231f20" stroke-width="2.2"/>
+
+  <!-- === WEST WING: 1F Workshop + 2F SOHO Duplex (x=135..430) === -->
+  <!-- Slabs & walls -->
+  <rect x="135" y="438" width="295" height="4" fill="#231f20"/>
+  <rect x="135" y="389" width="295" height="5" fill="#231f20"/>
+  <rect x="135" y="342" width="340" height="7" fill="#231f20"/> <!-- 3F open deck overhangs courtyard edge -->
+  <rect x="135" y="300" width="340" height="7" fill="#231f20"/> <!-- 4F open transfer deck -->
+  <!-- Outer West wall & structural columns through 3-4F piloti -->
+  <rect x="135" y="102" width="6" height="340" fill="#231f20"/>
+  <rect x="280" y="346" width="5" height="96" fill="#64615d"/>
+  <!-- Piloti structural columns supporting 5-8F curved residence -->
+  <rect x="210" y="262" width="6" height="180" fill="#231f20"/>
+  <rect x="330" y="262" width="6" height="180" fill="#231f20"/>
+  <rect x="424" y="262" width="6" height="180" fill="#231f20"/>
+
+  <!-- Internal duplex stair connecting 1F Workshop <-> 2F SOHO -->
+  <line x1="298" y1="438" x2="322" y2="394" stroke="#231f20" stroke-width="1.5"/>
+  <line x1="158" y1="438" x2="182" y2="394" stroke="#231f20" stroke-width="1.5"/>
+
+  <!-- === 5F-8F CURVED RESIDENCE SECTION CUT (x=135..430) === -->
+  <rect x="135" y="258" width="295" height="7" fill="#231f20"/>
+  <rect x="135" y="219" width="295" height="5" fill="#231f20"/>
+  <rect x="135" y="179" width="295" height="5" fill="#231f20"/>
+  <rect x="135" y="139" width="295" height="5" fill="#231f20"/>
+  <rect x="135" y="98" width="295" height="7" fill="#231f20"/>
+  <!-- Residence outer courtyard glass facade & corridor partition -->
+  <line x1="430" y1="102" x2="430" y2="262" stroke="#231f20" stroke-width="2"/>
+  <line x1="185" y1="102" x2="185" y2="262" stroke="#64615d" stroke-width="1.1"/>
+  <!-- Unit floor labels inside cut -->
+  <text x="306" y="166" font-size="11" fill="#231f20" text-anchor="middle">8F 주거 유닛 (1인 · 2인)</text>
+  <text x="306" y="206" font-size="11" fill="#231f20" text-anchor="middle">7F 주거 유닛 (1인 · 2인)</text>
+  <text x="306" y="246" font-size="11" fill="#231f20" text-anchor="middle">6F 주거 유닛 (1인 · 2인)</text>
+  <text x="306" y="286" font-size="11" fill="#231f20" text-anchor="middle">5F 주거 유닛 (1인 · 2인)</text>
+  <text x="160" y="206" font-size="9.5" fill="#64615d" text-anchor="middle">편복도</text>
+
+  <!-- 3-4F Buffer piloti labels -->
+  <text x="272" y="330" font-size="11" font-weight="400" fill="#5E7F5B" text-anchor="middle">4F 열린 연결 데크 · 필로티</text>
+  <text x="272" y="372" font-size="11" font-weight="400" fill="#5E7F5B" text-anchor="middle">3F 공유 테라스 · 완충 보이드</text>
+
+  <!-- 1F Workshop & 2F SOHO labels -->
+  <text x="272" y="418" font-size="11" fill="#231f20" text-anchor="middle">2F 소호 주거 (공방 위의 집)</text>
+  <text x="272" y="422" font-size="11" fill="#231f20" text-anchor="middle">1F 공방 (가로 통로 면함)</text>
+
+  <!-- === SPIRAL STAIR IN COURTYARD EDGE (x=475..515, 1F to 4F deck) === -->
+  <g stroke="#231f20" stroke-width="1.2" fill="none">
+    <line x1="495" y1="442" x2="495" y2="290"/>
+    <path d="M 476,436 C 476,420 514,420 514,404 C 514,378 476,378 476,342 C 476,328 514,328 514,308"/>
+    <path d="M 476,428 C 476,412 514,412 514,394 C 514,370 476,370 476,334 C 476,320 514,320 514,300"/>
+  </g>
+  <text x="495" y="282" font-size="10" fill="#64615d" text-anchor="middle">나선 계단</text>
+
+  <!-- Courtyard curved slab edge connecting West deck to East roof (elevation behind) -->
+  <line x1="475" y1="346" x2="720" y2="346" stroke="#64615d" stroke-width="1.6"/>
+  <line x1="475" y1="304" x2="720" y2="304" stroke="#64615d" stroke-width="1.4"/>
+  <!-- Courtyard pillars -->
+  <line x1="595" y1="346" x2="595" y2="442" stroke="#767470" stroke-width="2"/>
+  <line x1="680" y1="346" x2="680" y2="442" stroke="#767470" stroke-width="2"/>
+
+  <!-- Courtyard label -->
+  <text x="602" y="422" font-size="12" font-weight="400" fill="#5E7F5B" text-anchor="middle">원형 중정 (공유 마당)</text>
+
+  <!-- === EAST WING: 1-2F Shops + 2-story Vertical Arcade (x=720..1020) === -->
+  <!-- Left shop block (720..815) -->
+  <rect x="720" y="438" width="95" height="4" fill="#231f20"/>
+  <rect x="720" y="389" width="95" height="5" fill="#231f20"/>
+  <rect x="720" y="342" width="95" height="7" fill="#231f20"/>
+  <rect x="720" y="346" width="5" height="96" fill="#231f20"/>
+  <line x1="815" y1="346" x2="815" y2="442" stroke="#231f20" stroke-width="1.5"/>
+
+  <!-- Right shop block (925..1020) -->
+  <rect x="925" y="438" width="95" height="4" fill="#231f20"/>
+  <rect x="925" y="389" width="95" height="5" fill="#231f20"/>
+  <rect x="925" y="342" width="95" height="7" fill="#231f20"/>
+  <line x1="925" y1="346" x2="925" y2="442" stroke="#231f20" stroke-width="1.5"/>
+  <rect x="1015" y="346" width="5" height="96" fill="#231f20"/>
+
+  <!-- Translucent curved canopy / skylight baffles over 2-story Arcade (matching hero.webp & final PDF!) -->
+  <path d="M 815,344 Q 842,332 870,344 Q 898,332 925,344" fill="none" stroke="#5E7F5B" stroke-width="1.8"/>
+  <line x1="815" y1="332" x2="925" y2="332" stroke="#64615d" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- Arcade & Shop labels -->
+  <text x="767" y="418" font-size="10.5" fill="#231f20" text-anchor="middle">2F 상점</text>
+  <text x="767" y="422" font-size="10.5" fill="#231f20" text-anchor="middle">1F 상점</text>
+  <text x="972" y="418" font-size="10.5" fill="#231f20" text-anchor="middle">2F 상점</text>
+  <text x="972" y="422" font-size="10.5" fill="#231f20" text-anchor="middle">1F 상점</text>
+  <text x="870" y="386" font-size="11.5" font-weight="400" fill="#5E7F5B" text-anchor="middle">세로 아케이드</text>
+  <text x="870" y="404" font-size="10" fill="#5E7F5B" text-anchor="middle">(2개 층 오픈)</text>
+
+  <!-- Minimal human scale figures -->
+  <g fill="#231f20">
+    <circle cx="555" cy="422" r="2.3"/><rect x="553.5" y="425" width="3" height="17"/>
+    <circle cx="645" cy="422" r="2.3"/><rect x="643.5" y="425" width="3" height="17"/>
+    <circle cx="858" cy="422" r="2.3"/><rect x="856.5" y="425" width="3" height="17"/>
+    <circle cx="884" cy="422" r="2.3"/><rect x="882.5" y="425" width="3" height="17"/>
+    <circle cx="385" cy="326" r="2.3"/><rect x="383.5" y="329" width="3" height="17"/>
+  </g>
+
+  <!-- Floor labels on Right side -->
+  <g font-size="10.5" fill="#64615d">
+    <text x="1088" y="106">RF (옥상)</text>
+    <text x="1088" y="166">8F</text>
+    <text x="1088" y="206">7F</text>
+    <text x="1088" y="246">6F</text>
+    <text x="1088" y="286">5F · 곡선 주거동</text>
+    <text x="1088" y="328" fill="#5E7F5B">4F · 연결 데크</text>
+    <text x="1088" y="370" fill="#5E7F5B">3F · 필로티 완충</text>
+    <text x="1088" y="416">2F · 소호 · 상점</text>
+    <text x="1088" y="426">1F · 아케이드 · 공방</text>
+  </g>
+
+  <!-- Zone brackets at bottom -->
+  <g stroke="#64615d" stroke-width="0.9">
+    <line x1="135" y1="480" x2="430" y2="480"/>
+    <line x1="135" y1="475" x2="135" y2="485"/>
+    <line x1="430" y1="475" x2="430" y2="485"/>
+    <line x1="430" y1="480" x2="720" y2="480"/>
+    <line x1="720" y1="475" x2="720" y2="485"/>
+    <line x1="720" y1="480" x2="1020" y2="480"/>
+    <line x1="1020" y1="475" x2="1020" y2="485"/>
+  </g>
+  <text x="282" y="496" font-size="10.5" fill="#231f20" text-anchor="middle">공방·소호 복층 + 3~4층 데크 + 5~8층 주거동</text>
+  <text x="575" y="496" font-size="10.5" fill="#5E7F5B" text-anchor="middle">원형 중정 · 수직 연결(나선 계단)</text>
+  <text x="870" y="496" font-size="10.5" fill="#231f20" text-anchor="middle">상점 · 2개 층 세로 아케이드</text>
+  <text x="72" y="496" font-size="10" fill="#64615d">서측 업무지구</text>
+  <text x="1076" y="496" font-size="10" fill="#64615d" text-anchor="end">동측 용산공원</text>
+
+  <!-- Footer legend -->
+  <line x1="72" y1="510" x2="1156" y2="510" stroke="#e4e2dd" stroke-width="1"/>
+  <rect x="72" y="520" width="12" height="10" fill="#5E7F5B" fill-opacity="0.16" stroke="#5E7F5B" stroke-width="0.9"/>
+  <text x="90" y="529" font-size="10.5" fill="#64615d">공공 보행 · 공유 완충 영역 (아케이드 · 원형 중정 · 3~4층 필로티 데크)</text>
+  <text x="1156" y="529" font-size="10.5" fill="#64615d" text-anchor="end">도면·중정 렌더 기준 수직 관계 개념 단면 (축척 없음)</text>
+</svg>
