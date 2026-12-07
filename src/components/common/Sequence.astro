@@ -19,6 +19,17 @@ const pad = (n: number) => String(n).padStart(2, "0");
     <button type="button" class="pv" aria-label="이전 단계"><span aria-hidden="true">←</span></button>
     <button type="button" class="nx" aria-label="다음 단계"><span aria-hidden="true">→</span></button>
   </div>
+  <ol class="print-steps" aria-hidden="true">
+    {steps.map((s, i) => (
+      <li>
+        <img src={s.src} alt="" loading="lazy" />
+        <p>
+          <span class="t">{fig && i === 0 ? `Fig. ${fig} ` : ""}{pad(i + 1)} {s.title}</span>{i === 0 ? ` · ${kind}` : ""}
+          {s.text && <span class="d">{s.text}</span>}
+        </p>
+      </li>
+    ))}
+  </ol>
   <figcaption>
     <div class="bar">
       <span class="ct"><b>{pad(1)}</b> / {pad(steps.length)}</span>
@@ -87,6 +98,10 @@ const pad = (n: number) => String(n).padStart(2, "0");
       visible = en.isIntersecting;
       visible ? start() : stop();
     }, { threshold: 0.5 }).observe(el);
+
+    addEventListener("beforeprint", () => {
+      el.querySelectorAll<HTMLImageElement>(".print-steps img").forEach((im) => { im.loading = "eager"; });
+    });
   });
 </script>
 
@@ -124,4 +139,13 @@ const pad = (n: number) => String(n).padStart(2, "0");
   .t { font-weight: var(--w-regular); color: var(--ink); }
   .d { display: block; color: var(--ink); font-size: var(--t-body); line-height: 1.7; margin-top: 6px; }
   .n { margin-top: 6px; }
+  .print-steps { display: none; }
+  @media print {
+    .frame, .bar, .cap { display: none !important; }
+    .print-steps { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 16px; }
+    .print-steps li { break-inside: avoid; }
+    .print-steps img { display: block; width: 100%; height: auto; }
+    .print-steps p { margin-top: 6px; font-size: var(--t-caption); line-height: 1.5; color: var(--soft); }
+    .print-steps .d { font-size: var(--t-caption); line-height: 1.55; margin-top: 4px; }
+  }
 </style>

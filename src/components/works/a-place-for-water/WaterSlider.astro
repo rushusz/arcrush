@@ -278,4 +278,9 @@ const stages = [
   @media (max-width: 760px) {
     .stills { grid-template-columns: minmax(0, 1fr); }
   }
+  @media print {
+    .live { display: none !important; }
+    .stills { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 12px; }
+    .stills li { break-inside: avoid; }
+  }
 </style>

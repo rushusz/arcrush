@@ -201,4 +201,14 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
     button { padding: 9px 18px; }
     li b, .dot { width: 18px; height: 18px; font-size: 0.625rem; }
   }
+  @media print {
+    .tabs { display: none !important; }
+    .view[hidden] { display: grid !important; }
+    .js .view + .view { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .js .nm { display: block !important; }
+    .view { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .plans { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 14px; }
+    .sec { grid-column: 1; }
+    .info, .pn, .sec { break-inside: avoid; }
+  }
 </style>

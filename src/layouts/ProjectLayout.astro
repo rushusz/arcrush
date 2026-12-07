@@ -90,6 +90,9 @@ const index = [...(hasImage ? [{ name: "image", label: "Image" }] : []), ...bloc
   };
   addEventListener("scroll", update, { passive: true });
   addEventListener("resize", update);
+  addEventListener("beforeprint", () => {
+    document.querySelectorAll<HTMLImageElement>('img[loading="lazy"]').forEach((im) => { im.loading = "eager"; });
+  });
   update();
 </script>
 

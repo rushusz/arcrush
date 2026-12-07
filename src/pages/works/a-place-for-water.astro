@@ -38,7 +38,8 @@ const credits = [
 <ProjectLayout slug="a-place-for-water" specs={specs}>
   <Fragment slot="image">
     <Figure fig="1" title="시간에 따라 달라지는 미르섬" kind="Original render">
-      <video src={`${base}/hero-720.mp4`} poster={`${base}/poster.jpg`} controls preload="none" playsinline width="1280" height="720"></video>
+      <video class="vid" src={`${base}/hero-720.mp4`} poster={`${base}/poster.jpg`} controls preload="none" playsinline width="1280" height="720"></video>
+      <img class="vid-print" src={`${base}/poster.jpg`} alt="시간에 따라 달라지는 미르섬" width="1280" height="720" loading="lazy" aria-hidden="true" />
     </Figure>
   </Fragment>
 
@@ -203,7 +204,8 @@ const credits = [
     </div>
     <div class="fig">
       <Figure fig="22" title="한자리에서 본 사계절" kind="Original render">
-        <video src={`${base}/timelapse-720.mp4`} poster={`${base}/timelapse-poster.jpg`} controls preload="none" playsinline muted width="1280" height="747"></video>
+        <video class="vid" src={`${base}/timelapse-720.mp4`} poster={`${base}/timelapse-poster.jpg`} controls preload="none" playsinline muted width="1280" height="747"></video>
+        <img class="vid-print" src={`${base}/timelapse-poster.jpg`} alt="한자리에서 본 사계절" width="1280" height="747" loading="lazy" aria-hidden="true" />
       </Figure>
     </div>
     <div class="fig pair">
@@ -270,8 +272,13 @@ const credits = [
   th:first-child, td:first-child { text-align: left; padding-left: 0; }
   .on td { font-weight: var(--w-regular); }
   .on td:first-child { box-shadow: inset 3px 0 0 var(--accent); padding-left: 10px; }
+  .vid-print { display: none; }
   @media (max-width: 760px) {
     .pair { grid-template-columns: minmax(0, 1fr); }
     .four, .cr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media print {
+    .vid { display: none !important; }
+    .vid-print { display: block !important; }
   }
 </style>
