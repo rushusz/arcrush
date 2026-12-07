@@ -30,6 +30,7 @@ const paths = [
     </div>
   </div>
   <div class="still">
+    <img src={src(0)} alt="쓰레기 산 전체가 한 덩어리로 채워진 처음 상태의 평면" width="880" height="660" loading="lazy" />
     <img src={src(Math.floor(N / 2))} alt="계산이 절반 진행되어 덩어리가 나뉘기 시작한 평면" width="880" height="660" loading="lazy" />
     <div class="stage">
       <img src={src(N - 1)} alt="다섯 덩어리가 남고 그 사이가 비워진 마지막 평면. 상암동에서 한강까지 길이 이어진다" width="880" height="660" loading="lazy" />
@@ -41,6 +42,7 @@ const paths = [
         </g>
       </svg>
     </div>
+    <p class="lg still-lg"><span><i class="k"></i>남는 덩어리 · 강관 셀이 서는 자리</span><span><i class="l"></i>비워지는 곳 · 파내는 자리</span><span><i class="r"></i>통과하는 길</span></p>
   </div>
 </div>
 
@@ -87,7 +89,8 @@ const paths = [
   .route path { fill: none; stroke: var(--accent); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: calc(1 - var(--p)); }
   .route .lb { opacity: var(--p); font-size: 22px; font-weight: 600; fill: var(--accent); paint-order: stroke; stroke: #fff; stroke-width: 5px; }
   .route.done { --p: 1; }
-  .still { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .still { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .still-lg { grid-column: 1 / -1; margin-top: 4px; font-size: var(--t-caption); line-height: 1.5; color: var(--soft); }
 
   /* 스크립트가 켜지면 화면에 고정하고 스크롤로 넘긴다 */
   .ts.live { height: 340vh; }
