@@ -3,6 +3,7 @@
 import ProjectLayout from "../../layouts/ProjectLayout.astro";
 import Figure from "../../components/common/Figure.astro";
 import Sequence from "../../components/common/Sequence.astro";
+import Stats from "../../components/common/Stats.astro";
 import TopoScroll from "../../components/works/the-porous-campus/TopoScroll.astro";
 
 const base = "/works/the-porous-campus";
@@ -33,12 +34,11 @@ const renders = [
       <p>난지도는 1978년부터 1993년까지 서울의 쓰레기를 받은 매립지다. 안정화 공사를 거쳐 하늘공원과 노을공원이 됐지만, 높이 98m의 두 쓰레기 산은 상암동과 난지한강공원 사이를 막고 있다. 한강공원은 도시에서 멀고 입구가 적다. 쓰레기층은 흙으로 덮였을 뿐 그대로 남아 있다(Fig. 2). 대상지는 두 산 가운데 하늘공원이다. 그 속을 비워 극장, 퍼블릭 스페이스, 스포츠, 상업, 업사이클의 다섯 공간을 넣고, 도시에서 한강으로 가는 길을 낸다.</p>
     </div>
     <div class="fig">
-      <dl class="nums">
-        <div><dt class="caption">매립 기간</dt><dd>1978–1993</dd></div>
-        <div><dt class="caption">하늘공원 면적</dt><dd>655,244 m²</dd></div>
-        <div><dt class="caption">쓰레기 산의 높이</dt><dd>98 m</dd></div>
-      </dl>
-      <p class="caption gap-c">서울시 자료 기준.</p>
+      <Stats compact items={[
+        { label: "매립 기간", value: "1978–1993" },
+        { label: "하늘공원 면적", value: "655,244 m²" },
+        { label: "쓰레기 산의 높이", value: "98 m" },
+      ]} note="서울시 자료 기준." />
     </div>
     <div class="fig">
       <Figure fig="2" title="현재의 하늘공원" kind="Diagram" scale="개념">
@@ -175,23 +175,11 @@ const renders = [
 </ProjectLayout>
 
 <style>
-  .text p + p { margin-top: 1em; }
-  .fig { margin-top: 40px; }
-  .fig img { display: block; width: 100%; height: auto; }
-  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
   .pair .wide { grid-column: 1 / -1; }
   .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .three img { aspect-ratio: 4 / 3; object-fit: cover; }
   .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-  .nums { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; align-items: end; }
-  .nums dd { margin-top: 8px; font-size: var(--t-stat); font-weight: var(--w-light); line-height: 1; letter-spacing: -0.03em; color: var(--accent); white-space: nowrap; }
-  .gap-c { margin-top: 14px; }
-  .gap { margin-top: 72px; }
-  .gap-s { margin-top: 28px; }
-  .photo { margin-top: 10px; color: var(--ink); font-weight: var(--w-regular); }
-  .cr { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px 24px; }
   @media (max-width: 760px) {
-    .pair, .three, .two { grid-template-columns: minmax(0, 1fr); }
-    .nums { grid-template-columns: minmax(0, 1fr); row-gap: 20px; }
+    .three, .two { grid-template-columns: minmax(0, 1fr); }
   }
 </style>

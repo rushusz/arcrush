@@ -201,16 +201,12 @@ const legend2 = "1 Media Lounge · 2 Information · 3 Cooking Library · 4 Study
 </ProjectLayout>
 
 <style>
-  .text p + p { margin-top: 1em; }
-  .fig { margin-top: 40px; }
-  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; align-items: end; }
+  .pair { align-items: end; }
   .side :global(figure) { display: grid; grid-template-columns: minmax(0, 640px) minmax(0, 1fr); gap: 16px 32px; align-items: end; }
   .wings { margin-top: 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 32px; }
   .wings dt { font-size: var(--t-body); color: var(--ink); }
   .wings dt span { margin-left: 10px; font-size: var(--t-caption); color: var(--accent); }
   .wings dd { margin-top: 6px; line-height: 1.7; }
-  .gap { margin-top: 72px; }
-  .gap-s { margin-top: 28px; }
 
   .keep { position: relative; }
   .keep i, .key i { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--accent); background: var(--paper); }
@@ -228,12 +224,10 @@ const legend2 = "1 Media Lounge · 2 Information · 3 Cooking Library · 4 Study
   .caption b { font-weight: var(--w-regular); color: var(--ink); margin-right: 6px; }
   .lg { margin-top: 18px; }
   .lg + .lg { margin-top: 8px; }
-  .cr { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px 24px; }
   @media (max-width: 900px) {
     .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 760px) {
-    .pair { grid-template-columns: minmax(0, 1fr); }
     .wings { grid-template-columns: minmax(0, 1fr); }
     .side :global(figure) { grid-template-columns: minmax(0, 1fr); }
     .plans { grid-template-columns: minmax(0, 1fr); }

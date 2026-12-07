@@ -253,18 +253,11 @@ const credits = [
 </ProjectLayout>
 
 <style>
-  .text p + p { margin-top: 1em; }
-  .fig { margin-top: 40px; }
-  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
   .first { margin-top: 0; }
   .lead { min-width: 0; }
   .lead th, .lead td { text-align: left; }
   .lead td:first-child { width: 5em; }
-  .gap { margin-top: 72px; }
-  .gap-s { margin-top: 28px; }
   .gap-c { margin-top: 12px; }
-  .photo { margin-top: 10px; color: var(--ink); font-weight: var(--w-regular); }
-  .cr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; }
   .sub { margin-top: 56px; margin-bottom: 12px; font-size: var(--t-rail); font-weight: var(--w-regular); }
   .tw { margin-top: 20px; overflow-x: auto; }
   table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: var(--t-caption); line-height: 1.5; }
@@ -274,10 +267,6 @@ const credits = [
   .on td { font-weight: var(--w-regular); }
   .on td:first-child { border-left: 3px solid var(--accent); padding-left: 10px; }
   .vid-print { display: none; }
-  @media (max-width: 760px) {
-    .pair { grid-template-columns: minmax(0, 1fr); }
-    .cr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
   @media print {
     .vid { display: none !important; }
     .vid-print { display: block !important; }

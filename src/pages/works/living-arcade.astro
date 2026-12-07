@@ -139,20 +139,11 @@ const credits = [
 </ProjectLayout>
 
 <style>
-  .text p + p { margin-top: 1em; }
-  .fig { margin-top: 40px; }
-  .fig img, .plan img { display: block; width: 100%; height: auto; }
-  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
   .photos figure { margin: 0; }
   .plan { position: relative; }
   .plan svg { position: absolute; inset: 0; width: 100%; height: 100%; mix-blend-mode: multiply; }
   .plan rect { fill: var(--accent); opacity: 0.34; }
-  .gap { margin-top: 72px; }
-  .gap-s { margin-top: 28px; }
-  .photo { margin-top: 10px; color: var(--ink); font-weight: var(--w-regular); }
-  .cr { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px 24px; }
   @media (max-width: 760px) {
-    .pair { grid-template-columns: minmax(0, 1fr); }
     .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   }
 </style>
