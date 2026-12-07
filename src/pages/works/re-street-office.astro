@@ -29,7 +29,7 @@ const plans = [
 <ProjectLayout slug="re-street-office" specs={specs}>
   <Fragment slot="image">
     <Figure fig="1" title="조감" kind="Original render" note="보도에서 시작한 계단이 건물 안으로 올라간다. 주변 건물은 흰 덩어리로 두었다.">
-      <img src={`${base}/hero.jpg`} alt="흰 매스로 표현한 주변 건물 사이에 선 오피스. 보도에서 시작한 계단을 사람들이 올라가고, 유리 매스 위 옥상 정원에 붉은 트러스가 놓인다. 앞쪽으로 고가 선로가 지나간다" width="2400" height="1320" />
+      <img src={`${base}/hero.webp`} alt="흰 매스로 표현한 주변 건물 사이에 선 오피스. 보도에서 시작한 계단을 사람들이 올라가고, 유리 매스 위 옥상 정원에 붉은 트러스가 놓인다. 앞쪽으로 고가 선로가 지나간다" width="2400" height="1320" />
     </Figure>
   </Fragment>
 
@@ -44,7 +44,7 @@ const plans = [
     </div>
     <div class="fig">
       <Figure fig="3" title="가로에서 본 모습" kind="Original render" note="보도가 그대로 계단으로 이어진다.">
-        <img src={`${base}/street.jpg`} alt="도로 건너편에서 본 건물. 보도에서 시작한 계단을 사람들이 올라가고, 위쪽 유리 매스 안으로 불 켜진 사무실이 보인다. 지붕에 붉은 트러스가 있다" width="2400" height="1320" loading="lazy" />
+        <img src={`${base}/street.webp`} alt="도로 건너편에서 본 건물. 보도에서 시작한 계단을 사람들이 올라가고, 위쪽 유리 매스 안으로 불 켜진 사무실이 보인다. 지붕에 붉은 트러스가 있다" width="2400" height="1320" loading="lazy" />
       </Figure>
     </div>
   </Fragment>
@@ -61,11 +61,11 @@ const plans = [
         ratio="1 / 1"
         interval={4}
         steps={[
-          { src: `${base}/mass-1.jpg`, alt: "대지를 채운 박스 하나", title: "Basic mass", text: "대지를 채운 박스에서 시작한다." },
-          { src: `${base}/mass-2.jpg`, alt: "둘로 갈라진 박스 사이로 곡선 화살표가 지나간다", title: "Attract the flow", text: "박스를 갈라 거리의 흐름을 끌어들인다." },
-          { src: `${base}/mass-3.jpg`, alt: "갈라진 틈을 따라 계단으로 된 길이 지면에서 위로 올라간다", title: "Make the street", text: "흐름을 따라 계단으로 된 길을 낸다." },
-          { src: `${base}/mass-4.jpg`, alt: "길 위로 점선으로 그린 큰 박스가 얹힌다", title: "Join with Office", text: "길 위에 업무 공간을 얹는다." },
-          { src: `${base}/mass-5.jpg`, alt: "점선 박스 뒤쪽에 수직 코어가 선다", title: "Place the Core", text: "코어를 세운다." },
+          { src: `${base}/mass-1.webp`, alt: "대지를 채운 박스 하나", title: "Basic mass", text: "대지를 채운 박스에서 시작한다." },
+          { src: `${base}/mass-2.webp`, alt: "둘로 갈라진 박스 사이로 곡선 화살표가 지나간다", title: "Attract the flow", text: "박스를 갈라 거리의 흐름을 끌어들인다." },
+          { src: `${base}/mass-3.webp`, alt: "갈라진 틈을 따라 계단으로 된 길이 지면에서 위로 올라간다", title: "Make the street", text: "흐름을 따라 계단으로 된 길을 낸다." },
+          { src: `${base}/mass-4.webp`, alt: "길 위로 점선으로 그린 큰 박스가 얹힌다", title: "Join with Office", text: "길 위에 업무 공간을 얹는다." },
+          { src: `${base}/mass-5.webp`, alt: "점선 박스 뒤쪽에 수직 코어가 선다", title: "Place the Core", text: "코어를 세운다." },
         ]}
       />
     </div>
@@ -77,7 +77,7 @@ const plans = [
     </div>
     <div class="fig">
       <Figure fig="5" title="동선 축측" kind="Diagram" note="붉은 선이 길, 푸른 기둥이 코어다.">
-        <img src={`${base}/circulation.jpg`} alt="1층부터 5층까지 바닥판을 벌려 놓은 축측도. 붉은 길이 계단을 따라 층을 잇고 푸른 코어가 수직으로 지나간다" width="1600" height="1494" loading="lazy" />
+        <img src={`${base}/circulation.webp`} alt="1층부터 5층까지 바닥판을 벌려 놓은 축측도. 붉은 길이 계단을 따라 층을 잇고 푸른 코어가 수직으로 지나간다" width="1600" height="1494" loading="lazy" />
       </Figure>
     </div>
     </div>
@@ -102,14 +102,14 @@ const plans = [
     <div class="fig">
       <Figure fig="7" title="구조 평면" kind="Original drawing" scale="원본 1:300" note="왼쪽 끝에 코어 두 곳, 오른쪽에 보조 코어 한 곳이 있다.">
         <div class="sheet">
-          <img src={`${base}/structure.jpg`} alt="그리드 X1에서 X6, Y1에서 Y4′ 위에 코어 두 곳과 보조 코어, 삼각형으로 놓인 트러스를 그린 구조 평면" width="2000" height="1073" loading="lazy" />
+          <img src={`${base}/structure.webp`} alt="그리드 X1에서 X6, Y1에서 Y4′ 위에 코어 두 곳과 보조 코어, 삼각형으로 놓인 트러스를 그린 구조 평면" width="2000" height="1073" loading="lazy" />
           <span class="bar">20 m</span>
         </div>
       </Figure>
     </div>
     <div class="fig">
       <Figure fig="8" title="지붕 트러스" kind="Original render" note="위에서 본 지붕. 트러스가 삼각형 평면으로 놓인다.">
-        <img src={`${base}/truss.jpg`} alt="위에서 내려다본 지붕. 붉은 트러스가 삼각형으로 놓여 있다" width="1600" height="900" loading="lazy" />
+        <img src={`${base}/truss.webp`} alt="위에서 내려다본 지붕. 붉은 트러스가 삼각형으로 놓여 있다" width="1600" height="900" loading="lazy" />
       </Figure>
     </div>
   </Fragment>
@@ -124,7 +124,7 @@ const plans = [
         {plans.map(([file, floor, use]) => (
           <div class="pl">
             <div class="sheet">
-              <img src={`${base}/plan-${file}.jpg`} alt={`${floor} 평면. ${use}`} width="2000" height="1073" loading="lazy" />
+              <img src={`${base}/plan-${file}.webp`} alt={`${floor} 평면. ${use}`} width="2000" height="1073" loading="lazy" />
               <span class="bar">20 m</span>
             </div>
             <p class="caption"><b>{floor}</b> {use}</p>
@@ -135,20 +135,20 @@ const plans = [
     </div>
     <div class="fig">
       <Figure fig="10" title="A-A 단면" kind="Original drawing" scale="원본 1:300" note="지하 주차장 위로 상점, 거래 라운지, 광장, 업무 층이 쌓인다.">
-        <img src={`${base}/section-aa.jpg`} alt="지하 주차장 네 층 위로 플리마켓, 거래 라운지와 세미나실, 계단 광장, 광장, 업무 층 네 개, 옥상 정원과 지붕 트러스가 쌓인 단면" width="2400" height="1667" loading="lazy" />
+        <img src={`${base}/section-aa.webp`} alt="지하 주차장 네 층 위로 플리마켓, 거래 라운지와 세미나실, 계단 광장, 광장, 업무 층 네 개, 옥상 정원과 지붕 트러스가 쌓인 단면" width="2400" height="1667" loading="lazy" />
       </Figure>
     </div>
     <div class="fig">
       <Figure fig="11" title="B-B 단면" kind="Original drawing" scale="원본 1:300" note="계단이 지면에서 5층 광장까지 이어진다.">
-        <img src={`${base}/section-bb.jpg`} alt="지면에서 시작한 계단이 상점 위를 지나 계단 쉼터와 계단 광장, 광장으로 올라가고 그 위에 업무 층과 지붕 트러스가 놓인 단면" width="2400" height="1667" loading="lazy" />
+        <img src={`${base}/section-bb.webp`} alt="지면에서 시작한 계단이 상점 위를 지나 계단 쉼터와 계단 광장, 광장으로 올라가고 그 위에 업무 층과 지붕 트러스가 놓인 단면" width="2400" height="1667" loading="lazy" />
       </Figure>
     </div>
     <div class="fig pair elev">
       <Figure fig="12" title="입면, 짧은 변" kind="Original drawing" note="아래층은 열리고 위층은 유리로 감싼다.">
-        <img src={`${base}/elev-short.jpg`} alt="층 레벨이 적힌 좁은 쪽 입면. 아래층은 열려 있고 위는 유리 매스, 지붕에 붉은 트러스가 있다" width="1800" height="2206" loading="lazy" />
+        <img src={`${base}/elev-short.webp`} alt="층 레벨이 적힌 좁은 쪽 입면. 아래층은 열려 있고 위는 유리 매스, 지붕에 붉은 트러스가 있다" width="1800" height="2206" loading="lazy" />
       </Figure>
       <Figure fig="13" title="입면, 긴 변" kind="Original drawing" note="계단이 지면에서 건물 안으로 올라간다.">
-        <img src={`${base}/elev-long.jpg`} alt="층 레벨이 적힌 넓은 쪽 입면. 계단이 지면에서 건물 안으로 올라가는 모습이 보인다" width="1800" height="1841" loading="lazy" />
+        <img src={`${base}/elev-long.webp`} alt="층 레벨이 적힌 넓은 쪽 입면. 계단이 지면에서 건물 안으로 올라가는 모습이 보인다" width="1800" height="1841" loading="lazy" />
       </Figure>
     </div>
   </Fragment>
@@ -160,20 +160,20 @@ const plans = [
     </div>
     <div class="fig">
       <Figure fig="14" title="해 질 녘의 길" kind="Original render" note="유리 뒤로 길과 층이 비친다.">
-        <img src={`${base}/dusk.jpg`} alt="해 질 녘에 가까이에서 본 건물. 유리 뒤로 계단과 층이 비치고 지붕에 붉은 트러스가 보인다" width="2000" height="1100" loading="lazy" />
+        <img src={`${base}/dusk.webp`} alt="해 질 녘에 가까이에서 본 건물. 유리 뒤로 계단과 층이 비치고 지붕에 붉은 트러스가 보인다" width="2000" height="1100" loading="lazy" />
       </Figure>
     </div>
     <div class="fig">
       <Figure fig="15" title="교차로에서 본 전경" kind="Original render" note="아래층은 거리로 열리고 위층은 업무 공간이다.">
-        <img src={`${base}/corner.jpg`} alt="교차로 건너편에서 본 건물 전체. 아래층이 열려 있고 지붕에 붉은 트러스가 있다" width="2000" height="1100" loading="lazy" />
+        <img src={`${base}/corner.webp`} alt="교차로 건너편에서 본 건물 전체. 아래층이 열려 있고 지붕에 붉은 트러스가 있다" width="2000" height="1100" loading="lazy" />
       </Figure>
     </div>
     <div class="fig pair">
       <Figure fig="16" title="외벽을 걷어 낸 모습" kind="Original render" note="길가의 방과 위쪽 업무 층이 한눈에 보인다.">
-        <img src={`${base}/cutaway.jpg`} alt="외벽을 걷어 낸 모습. 아래층 공방과 위쪽 유리 사무실 사이로 넓은 계단이 오르고, 사람들이 계단에 앉거나 걸어 올라간다" width="2400" height="1320" loading="lazy" />
+        <img src={`${base}/cutaway.webp`} alt="외벽을 걷어 낸 모습. 아래층 공방과 위쪽 유리 사무실 사이로 넓은 계단이 오르고, 사람들이 계단에 앉거나 걸어 올라간다" width="2400" height="1320" loading="lazy" />
       </Figure>
       <Figure fig="17" title="계단 광장" kind="Original render" note="길 위에서 올려다본 모습.">
-        <img src={`${base}/stairs.jpg`} alt="건물 안에서 넓은 계단을 올려다본 모습. 콘크리트 벽 사이로 빛이 들고, 사람들이 계단에 앉거나 오르내린다. 왼쪽에 유리로 열린 방이 있다" width="2400" height="1320" loading="lazy" />
+        <img src={`${base}/stairs.webp`} alt="건물 안에서 넓은 계단을 올려다본 모습. 콘크리트 벽 사이로 빛이 들고, 사람들이 계단에 앉거나 오르내린다. 왼쪽에 유리로 열린 방이 있다" width="2400" height="1320" loading="lazy" />
       </Figure>
     </div>
   </Fragment>

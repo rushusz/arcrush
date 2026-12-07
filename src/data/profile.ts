@@ -5,7 +5,7 @@ export const profile = {
   nameKo: "류민석",
   nameEn: "Ryu, Minseok",
   /** public/about/ 아래 파일. 비우면 사진 자리를 만들지 않는다. */
-  photo: "/about/portrait.jpg" as string,
+  photo: "/about/portrait.webp" as string,
   lines: [] as string[],
   groups: [
     { title: "Education", rows: [
