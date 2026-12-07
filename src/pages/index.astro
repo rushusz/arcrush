@@ -6,13 +6,13 @@ import Wordmark from "../components/common/Wordmark.astro";
 import SiteNav from "../components/common/SiteNav.astro";
 import { works, homeQuestionHtml } from "../data/works";
 
-const images: Record<string, { src: string; alt: string }> = {
-  "a-place-for-water": { src: "/works/a-place-for-water/poster.jpg", alt: "A Place for Water 대표 이미지" },
-  "the-porous-campus": { src: "/works/the-porous-campus/hero.jpg", alt: "The Porous Campus 대표 이미지" },
-  "living-arcade": { src: "/works/living-arcade/hero.jpg", alt: "Living Arcade 대표 이미지" },
-  "epicerie-dobong": { src: "/works/epicerie-dobong/hero.jpg", alt: "Epicerie Dobong 대표 이미지" },
-  "re-street-office": { src: "/works/re-street-office/hero.jpg", alt: "RE:STREET Office 대표 이미지" },
-  "construction-sequence-simulator": { src: "/home/sim.jpg", alt: "아래층은 완성되고 위층은 윤곽선으로만 그려진 2층 건물 모형. 지금 시공 중인 부재 하나만 주황색이다" },
+const images: Record<string, { src: string; alt: string; w: number; h: number }> = {
+  "a-place-for-water": { src: "/works/a-place-for-water/poster.jpg", alt: "A Place for Water 대표 이미지", w: 2000, h: 1125 },
+  "the-porous-campus": { src: "/works/the-porous-campus/hero.jpg", alt: "The Porous Campus 대표 이미지", w: 1599, h: 984 },
+  "living-arcade": { src: "/works/living-arcade/hero.jpg", alt: "Living Arcade 대표 이미지", w: 2400, h: 1350 },
+  "epicerie-dobong": { src: "/works/epicerie-dobong/hero.jpg", alt: "Epicerie Dobong 대표 이미지", w: 2400, h: 1350 },
+  "re-street-office": { src: "/works/re-street-office/hero.jpg", alt: "RE:STREET Office 대표 이미지", w: 2400, h: 1320 },
+  "construction-sequence-simulator": { src: "/home/sim.jpg", alt: "아래층은 완성되고 위층은 윤곽선으로만 그려진 2층 건물 모형. 지금 시공 중인 부재 하나만 주황색이다", w: 2000, h: 1250 },
 };
 const total = String(works.length).padStart(2, "0");
 ---
@@ -52,7 +52,7 @@ const total = String(works.length).padStart(2, "0");
                 <p class="q" set:html={homeQuestionHtml(w)} />
               </div>
             </div>
-            <div class="pic"><img src={img.src} alt={img.alt} loading={i === 0 ? "eager" : "lazy"} decoding="async" /></div>
+            <div class="pic"><img src={img.src} alt={img.alt} width={img.w} height={img.h} loading={i === 0 ? "eager" : "lazy"} decoding="async" /></div>
           </div>
         </a>
       );

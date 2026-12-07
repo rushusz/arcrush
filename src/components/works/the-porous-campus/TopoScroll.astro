@@ -60,7 +60,16 @@ const paths = [
     const preload = () => {
       if (loaded) return;
       loaded = true;
-      srcs.forEach((s, i) => { const im = new Image(); im.src = s; cache[i] = im; });
+      let next = 0;
+      const loadNext = () => {
+        if (next >= n) return;
+        const i = next++;
+        const im = new Image();
+        im.onload = im.onerror = loadNext;
+        im.src = srcs[i];
+        cache[i] = im;
+      };
+      for (let c = 0; c < 4; c++) loadNext();
     };
     el.classList.add("live");
     let cur = -1;
