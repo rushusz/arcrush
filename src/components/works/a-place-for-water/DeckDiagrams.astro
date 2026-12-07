@@ -1,59 +1,132 @@
 ---
-// 부표 데크 개념도. 값은 웹아카이브/works/01_a-place-for-water/01_Ring_부표데크_연구노트.md와 scripts/deck_calc.py.
-// 모델 수면 외의 높이는 개념 값이다. 구조와 수리 성능은 검토하지 않았다.
-const S = 12; // px/m
-const zTop = 199, x0 = 6, y0 = 10;
+// 부표 데크 수위별 단면 상세 및 모듈 평면도.
+// 값은 웹아카이브/works/01_a-place-for-water/01_Ring_부표데크_연구노트.md와 scripts/deck_calc.py.
+const S = 13.5; // px/m
+const zTop = 199.4, x0 = 18, y0 = 26;
 const Y = (z: number) => +(y0 + (zTop - z) * S).toFixed(1);
 const X = (x: number) => +(x0 + x * S).toFixed(1);
 const BED = 191, TOP = 197.9, HINGE = 193.75, FLOAT = 0.61, DRAFT = 0.36, EMPTY = 0.1, L = 15, DECK = 7.2;
+
 const stairs: [number, number][] = [];
-for (let i = 0; i <= 8; i++) { const z = 198.3 - (6.3 * i) / 8; stairs.push([i, z]); if (i < 8) stairs.push([i + 1, z]); }
-const hx = 8 * (198.3 - HINGE) / 6.3;
-const ground = "M" + [[-0.5, 190.2], [-0.5, 198.3], ...stairs, [12, BED], [29, BED], [29, 190.2]].map(([x, z]) => `${X(x)} ${Y(z)}`).join("L") + "Z";
+for (let i = 0; i <= 8; i++) {
+  const z = 198.3 - (6.3 * i) / 8;
+  stairs.push([i, z]);
+  if (i < 8) stairs.push([i + 1, z]);
+}
+const hx = (8 * (198.3 - HINGE)) / 6.3;
+const ground =
+  "M" +
+  [[-0.5, 189.6], [-0.5, 198.3], ...stairs, [12, BED], [29.2, BED], [29.2, 189.6]]
+    .map(([x, z]) => `${X(x)},${Y(z)}`)
+    .join("L") +
+  "Z";
+const groundLine =
+  "M" +
+  [[-0.5, 198.3], ...stairs, [12, BED], [29.2, BED]]
+    .map(([x, z]) => `${X(x)},${Y(z)}`)
+    .join("L");
+
 const stages = [
-  { z: 192.152, label: "수면 1 · 겨울", say: "데크가 낮게 떠 있고 갱웨이로 출입한다.", open: true },
-  { z: 194.652, label: "수면 2 · 수위 상승", say: "데크가 기둥을 따라 상승한다. 수면 2까지만 출입한다.", open: true },
-  { z: 196.652, label: "수면 3 · 침수", say: "갱웨이를 분리하고 Ring에서 바라본다.", open: false },
+  { code: "WL-1", z: 192.152, label: "수면 1 · 겨울", say: "데크가 낮게 떠 있고 갱웨이로 출입한다.", open: true },
+  { code: "WL-2", z: 194.652, label: "수면 2 · 수위 상승", say: "데크가 기둥을 따라 상승한다. 수면 2까지만 출입한다.", open: true },
+  { code: "WL-3", z: 196.652, label: "수면 3 · 침수", say: "갱웨이를 분리하고 Ring에서 바라본다.", open: false },
 ].map((s) => {
   const top = s.z + FLOAT - (s.open ? DRAFT : EMPTY);
   const dx = Math.sqrt(L * L - (top - HINGE) ** 2);
   const left = hx + (s.open ? dx : 15);
   return { ...s, top, left };
 });
+
 const c = 7.2;
+const PS = 25; // plan scale: 1 m = 25 px -> 7.2 m = 180 px, 3.6 m = 90 px
+const PX0 = 62;
+const PY0 = 56;
 ---
 <div class="ds">
   {stages.map((s, i) => (
     <figure>
-      <svg viewBox="0 0 360 150" role="img" aria-label={`${s.label}. ${s.say}`}>
-        <rect x={X(-0.5)} y={Y(s.z)} width={X(29) - X(-0.5)} height={Y(190.2) - Y(s.z)} fill="var(--accent)" fill-opacity="0.22" />
-        <line x1={X(-0.5)} x2={X(29)} y1={Y(s.z)} y2={Y(s.z)} stroke="var(--accent)" stroke-width="1.5" />
-        <path d={ground} fill="var(--track)" stroke="var(--ink)" stroke-width="1" />
-        {[s.left, s.left + DECK].map((x) => (
+      <svg viewBox="0 0 432 206" role="img" aria-label={`${s.label}. ${s.say}`}>
+        <defs>
+          <pattern id={`dk-g-${i}`} width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <line x1="0" y1="0" x2="0" y2="8" stroke="#d5d2cc" stroke-width="0.9" />
+          </pattern>
+        </defs>
+
+        <!-- Clean architectural frame -->
+        <rect x="0" y="0" width="432" height="206" fill="#ffffff" />
+        <rect x="4" y="4" width="424" height="198" fill="none" stroke="#231f20" stroke-width="1.0" />
+
+        <!-- Water Body & Surface Datum -->
+        <rect x={X(-0.5)} y={Y(s.z)} width={X(29.2) - X(-0.5)} height={Y(189.6) - Y(s.z)} fill="#3366CC" fill-opacity="0.16" />
+        <line x1={X(-0.5)} x2={X(29.2)} y1={Y(s.z)} y2={Y(s.z)} stroke="#3366CC" stroke-width="1.4" />
+
+        <!-- Stepped Bank & River Bed (OPAQUE white backing + 45-deg hatch + heavy cut line — water never bleeds into ground!) -->
+        <path d={ground} fill="#ffffff" stroke="none" />
+        <path d={ground} fill={`url(#dk-g-${i})`} stroke="none" />
+        <path d={groundLine} fill="none" stroke="#231f20" stroke-width="1.6" />
+        <line x1={X(-0.5)} y1={Y(189.6)} x2={X(29.2)} y2={Y(189.6)} stroke="#767470" stroke-width="0.7" />
+
+        <!-- Water Level Triangle Symbol & Label cleanly over open water channel (ZERO overlap with gangway or deck!) -->
+        <polygon points={`${X(13.4)},${Y(s.z)} ${X(13.4) - 4},${Y(s.z) - 6.5} ${X(13.4) + 4},${Y(s.z) - 6.5}`} fill="#3366CC" />
+        <text class="wl" x={X(13.4)} y={Y(s.z) + (i === 0 ? 11 : 24)} text-anchor="middle">{s.code} (Z {s.z.toFixed(3)})</text>
+
+        <!-- Guide Piles + Subterranean Footings + Top Stoppers -->
+        {[s.left, s.left + DECK].map((gx) => (
           <g>
-            <line x1={X(x)} x2={X(x)} y1={Y(TOP)} y2={Y(BED)} stroke="var(--ink)" stroke-width="1.6" />
-            <rect x={X(x) - 4} y={Y(TOP) - 2} width="8" height="3" fill="var(--ink)" />
+            <line x1={X(gx)} x2={X(gx)} y1={Y(TOP)} y2={Y(BED) + 12} stroke="#231f20" stroke-width="2.0" />
+            <rect x={X(gx) - 5} y={Y(TOP) - 2.5} width="10" height="3.5" fill="#231f20" />
+            <rect x={X(gx) - 7} y={Y(BED) + 10} width="14" height="6" fill="#ffffff" stroke="#231f20" stroke-width="0.9" stroke-dasharray="2 1.5" />
           </g>
         ))}
-        <rect x={X(s.left)} y={Y(s.top)} width={DECK * S} height={FLOAT * S} fill="var(--track)" stroke="var(--ink)" stroke-width="1.2" />
-        <line x1={X(s.left)} x2={X(s.left + DECK)} y1={Y(s.top)} y2={Y(s.top)} stroke="var(--ink)" stroke-width="2.6" />
-        <line x1={X(s.left) + 4} x2={X(s.left + DECK) - 4} y1={Y(BED + 0.5)} y2={Y(BED + 0.5)} stroke="var(--ink)" stroke-width="1" stroke-dasharray="3 2" />
-        <circle cx={X(hx)} cy={Y(HINGE)} r="2.6" fill="var(--paper)" stroke="var(--ink)" />
-        {s.open
-          ? <line x1={X(hx)} y1={Y(HINGE)} x2={X(s.left)} y2={Y(s.top)} stroke="var(--ink)" stroke-width="1.6" />
-          : <line x1={X(hx)} y1={Y(HINGE)} x2={X(hx + 10)} y2={Y(HINGE + 3.2)} stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="5 3" />}
+
+        <!-- Floating Pontoon Deck Cut Section (Timber surface + internal pontoon cells) -->
+        <rect x={X(s.left)} y={Y(s.top)} width={DECK * S} height={FLOAT * S} fill="#efede8" stroke="#231f20" stroke-width="1.3" />
+        <line x1={X(s.left + DECK / 2)} y1={Y(s.top)} x2={X(s.left + DECK / 2)} y2={Y(s.top) + FLOAT * S} stroke="#64615d" stroke-width="0.8" />
+        <line x1={X(s.left)} x2={X(s.left + DECK)} y1={Y(s.top)} y2={Y(s.top)} stroke="#231f20" stroke-width="2.8" />
+        <!-- Deck Railing -->
+        <line x1={X(s.left) + 3} y1={Y(s.top)} x2={X(s.left) + 3} y2={Y(s.top) - 14} stroke="#64615d" stroke-width="0.8" />
+        <line x1={X(s.left + DECK) - 3} y1={Y(s.top)} x2={X(s.left + DECK) - 3} y2={Y(s.top) - 14} stroke="#64615d" stroke-width="0.8" />
+        <line x1={X(s.left) + 3} y1={Y(s.top) - 14} x2={X(s.left + DECK) - 3} y2={Y(s.top) - 14} stroke="#64615d" stroke-width="0.8" />
+
+        <!-- Seating Frame on River Bed (dashed) -->
+        <line x1={X(s.left) + 4} x2={X(s.left + DECK) - 4} y1={Y(BED + 0.5)} y2={Y(BED + 0.5)} stroke="#231f20" stroke-width="1.0" stroke-dasharray="3 2" />
+
+        <!-- Hinge Pin & Gangway Truss -->
+        <circle cx={X(hx)} cy={Y(HINGE)} r="3.2" fill="#ffffff" stroke="#231f20" stroke-width="1.2" />
+        {s.open ? (
+          <g>
+            <line x1={X(hx)} y1={Y(HINGE)} x2={X(s.left)} y2={Y(s.top)} stroke="#231f20" stroke-width="2.0" />
+            <line x1={X(hx)} y1={Y(HINGE) - 12} x2={X(s.left)} y2={Y(s.top) - 12} stroke="#64615d" stroke-width="0.85" />
+            <line x1={X(hx)} y1={Y(HINGE)} x2={X(hx)} y2={Y(HINGE) - 12} stroke="#64615d" stroke-width="0.85" />
+          </g>
+        ) : (
+          <line x1={X(hx)} y1={Y(HINGE)} x2={X(hx + 10)} y2={Y(HINGE + 3.2)} stroke="#231f20" stroke-width="1.6" stroke-dasharray="5 3" />
+        )}
+
+        <!-- Width Dimension 7,200 on Stage 1 (all labels cleanly inside frame!) -->
         {i === 0 && (
           <g class="t">
-            <text x={X(s.left + DECK) - 2} y={Y(TOP) - 5} text-anchor="end">상단 스톱</text>
-            <text x={X(s.left) - 4} y={Y(196.2)} text-anchor="end">가이드 기둥</text>
-            <text x={X(s.left + 3.6)} y={Y(s.top) - 5} text-anchor="middle">드러낸 부체</text>
-            <text x={X(hx + 3.2)} y={Y(HINGE + 0.75)}>갱웨이</text>
-            <text x={X(s.left + 3.6)} y={Y(190.2) + 11} text-anchor="middle">안착 프레임 (점선)</text>
+            <line x1={X(s.left)} y1={Y(TOP) - 14} x2={X(s.left + DECK)} y2={Y(TOP) - 14} stroke="#64615d" stroke-width="0.8" />
+            <line x1={X(s.left)} y1={Y(TOP) - 18} x2={X(s.left)} y2={Y(TOP) - 10} stroke="#231f20" stroke-width="1.0" />
+            <line x1={X(s.left + DECK)} y1={Y(TOP) - 18} x2={X(s.left + DECK)} y2={Y(TOP) - 10} stroke="#231f20" stroke-width="1.0" />
+            <text x={X(s.left + DECK / 2)} y={Y(TOP) - 17} text-anchor="middle">7,200</text>
+            <text x={X(s.left + DECK) - 6} y={Y(TOP) + 12} text-anchor="end">상단 스톱</text>
+            <text x={X(s.left) - 6} y={Y(196.1)} text-anchor="end">가이드 기둥</text>
+            <text x={X(s.left + 3.6)} y={Y(s.top) - 18} text-anchor="middle">부표 데크 (610)</text>
+            <text x={X(hx + 3.6)} y={Y(HINGE + 1.4)}>갱웨이 (L=15,000)</text>
+            <text x={X(s.left + 3.6)} y={Y(189.6) + 12} text-anchor="middle">안착 프레임 (점선)</text>
           </g>
         )}
-        {i === 2 && <text class="t" x={X(hx + 10.4)} y={Y(HINGE + 3.3)}>분리</text>}
-        <path d={`M${X(0)} 142h${5 * S}`} stroke="var(--ink)" stroke-width="1.2" />
-        <text class="t" x={X(5) + 4} y="145">5 m</text>
+        {i === 2 && <text class="t" x={X(hx + 10.4)} y={Y(HINGE + 3.3)}>갱웨이 분리</text>}
+
+        <!-- Stage Title Tag (top-left) & Graphic Scale Bar (bottom-left) -->
+        <text x="14" y="20" font-size="10.5" font-weight="400" fill="#231f20">{`0${i + 1} · ${s.label}`}</text>
+        <g transform="translate(14, 184)">
+          <rect x="0" y="0" width={2.5 * S} height="4" fill="#231f20" />
+          <rect x={2.5 * S} y="0" width={2.5 * S} height="4" fill="#ffffff" stroke="#231f20" stroke-width="0.7" />
+          <text class="t" x="0" y="13">0</text>
+          <text class="t" x={5 * S} y="13" text-anchor="middle">5 m</text>
+        </g>
       </svg>
       <figcaption class="caption"><b>{s.label}</b><br />{s.say}</figcaption>
     </figure>
@@ -61,26 +134,77 @@ const c = 7.2;
 </div>
 
 <div class="plan">
-  <svg viewBox="0 0 230 210" role="img" aria-label="데크 묶음 평면. 네 모서리 기둥 중 하나는 위치를 고정하고 하나는 회전을 잡으며 둘은 여유를 둔다.">
-    {[[0, 0], [c / 2, 0], [0, c / 2], [c / 2, c / 2]].map(([x, y]) => (
-      <rect x={40 + x * 22} y={20 + y * 22} width={(c / 2) * 22} height={(c / 2) * 22} fill="var(--paper)" stroke="var(--ink)" stroke-width="1" />
+  <svg viewBox="0 0 320 284" role="img" aria-label="데크 묶음 평면. 3,600밀리미터 모듈 네 장(7,200×7,200)과 네 모서리 가이드 기둥 A·B·C·D를 표시한다.">
+    <rect x="0" y="0" width="320" height="284" fill="#ffffff" />
+    <rect x="4" y="4" width="312" height="276" fill="none" stroke="#231f20" stroke-width="1.0" />
+
+    <!-- Grid Lines -->
+    {[0, 3.6, 7.2].map((g) => (
+      <g stroke="#e4e2dd" stroke-width="0.75" stroke-dasharray="5 3 1.5 3">
+        <line x1={PX0 + g * PS} y1="30" x2={PX0 + g * PS} y2={PY0 + c * PS + 24} />
+        <line x1="34" y1={PY0 + g * PS} x2={PX0 + c * PS + 30} y2={PY0 + g * PS} />
+      </g>
     ))}
-    <circle cx="40" cy="20" r="8" fill="var(--accent)" />
-    <rect x={40 + c * 22 - 13} y="14" width="26" height="12" rx="6" fill="var(--paper)" stroke="var(--accent)" stroke-width="2" />
-    <circle cx="40" cy={20 + c * 22} r="11" fill="var(--paper)" stroke="var(--ink)" stroke-dasharray="3 2" />
-    <circle cx={40 + c * 22} cy={20 + c * 22} r="11" fill="var(--paper)" stroke="var(--ink)" stroke-dasharray="3 2" />
-    <circle cx="40" cy="20" r="2.4" fill="var(--paper)" />
-    <circle cx={40 + c * 22} cy="20" r="2.4" fill="var(--ink)" />
-    <circle cx="40" cy={20 + c * 22} r="2.4" fill="var(--ink)" />
-    <circle cx={40 + c * 22} cy={20 + c * 22} r="2.4" fill="var(--ink)" />
-    <g class="t">
-      <text x="24" y="16" text-anchor="end">A</text>
-      <text x={40 + c * 22 + 20} y="16">B</text>
-      <text x="24" y={20 + c * 22 + 14} text-anchor="end">C</text>
-      <text x={40 + c * 22 + 16} y={20 + c * 22 + 14}>D</text>
-    </g>
-    <path d={`M40 ${20 + c * 22 + 22}h${3.6 * 22}`} stroke="var(--ink)" stroke-width="1.2" />
-    <text class="t" x={40 + 3.6 * 22 + 6} y={20 + c * 22 + 26}>3.6 m</text>
+
+    <!-- Top Dimension Lines: 7,200 / 3,600 | 3,600 -->
+    <line x1={PX0} y1="22" x2={PX0 + c * PS} y2="22" stroke="#64615d" stroke-width="0.85" />
+    <line x1={PX0 - 3} y1="25" x2={PX0 + 3} y2="19" stroke="#231f20" stroke-width="1.1" />
+    <line x1={PX0 + c * PS - 3} y1="25" x2={PX0 + c * PS + 3} y2="19" stroke="#231f20" stroke-width="1.1" />
+    <text class="t" x={PX0 + (c * PS) / 2} y="18" text-anchor="middle">7,200</text>
+
+    <line x1={PX0} y1="38" x2={PX0 + c * PS} y2="38" stroke="#64615d" stroke-width="0.85" />
+    {[0, 3.6, 7.2].map((g) => (
+      <line x1={PX0 + g * PS - 3} y1="41" x2={PX0 + g * PS + 3} y2="35" stroke="#231f20" stroke-width="1.1" />
+    ))}
+    <text class="t" x={PX0 + 1.8 * PS} y="34" text-anchor="middle">3,600</text>
+    <text class="t" x={PX0 + 5.4 * PS} y="34" text-anchor="middle">3,600</text>
+
+    <!-- Left Dimension 7,200 -->
+    <line x1="26" y1={PY0} x2="26" y2={PY0 + c * PS} stroke="#64615d" stroke-width="0.85" />
+    <line x1="23" y1={PY0 + 3} x2="29" y2={PY0 - 3} stroke="#231f20" stroke-width="1.1" />
+    <line x1="23" y1={PY0 + c * PS + 3} x2="29" y2={PY0 + c * PS - 3} stroke="#231f20" stroke-width="1.1" />
+    <text class="t" x="21" y={PY0 + (c * PS) / 2} text-anchor="middle" transform={`rotate(-90 21 ${PY0 + (c * PS) / 2})`}>7,200</text>
+
+    <!-- 4 Deck Modules (3.6m x 3.6m each) with fine timber decking hatch -->
+    {[[0, 0], [c / 2, 0], [0, c / 2], [c / 2, c / 2]].map(([mx, my]) => (
+      <g>
+        <rect x={PX0 + mx * PS} y={PY0 + my * PS} width={(c / 2) * PS} height={(c / 2) * PS} fill="#efede8" stroke="#231f20" stroke-width="1.3" />
+        {[1, 2, 3, 4, 5].map((k) => (
+          <line
+            x1={PX0 + mx * PS}
+            y1={PY0 + my * PS + k * ((c / 2) * PS / 6)}
+            x2={PX0 + (mx + c / 2) * PS}
+            y2={PY0 + my * PS + k * ((c / 2) * PS / 6)}
+            stroke="#dfddd7"
+            stroke-width="0.7"
+          />
+        ))}
+      </g>
+    ))}
+
+    <!-- 4 Corner Guide Piles: A (Fixed), B (Slot), C & D (Clearance) -->
+    <!-- A: Fixed Guide -->
+    <circle cx={PX0} cy={PY0} r="10" fill="#3366CC" />
+    <circle cx={PX0} cy={PY0} r="3.2" fill="#ffffff" />
+    <!-- B: Slotted Guide -->
+    <rect x={PX0 + c * PS - 15} y={PY0 - 7} width="30" height="14" rx="7" fill="#ffffff" stroke="#3366CC" stroke-width="2.0" />
+    <circle cx={PX0 + c * PS} cy={PY0} r="3.2" fill="#231f20" />
+    <!-- C & D: Clearance Guides -->
+    <circle cx={PX0} cy={PY0 + c * PS} r="12" fill="#ffffff" stroke="#231f20" stroke-width="1.1" stroke-dasharray="3 2" />
+    <circle cx={PX0} cy={PY0 + c * PS} r="3.2" fill="#231f20" />
+    <circle cx={PX0 + c * PS} cy={PY0 + c * PS} r="12" fill="#ffffff" stroke="#231f20" stroke-width="1.1" stroke-dasharray="3 2" />
+    <circle cx={PX0 + c * PS} cy={PY0 + c * PS} r="3.2" fill="#231f20" />
+
+    <!-- Guide Labels A, B, C, D -->
+    <text x={PX0 - 15} y={PY0 - 10} text-anchor="end" font-size="11.5" font-weight="400" fill="#3366CC">A</text>
+    <text x={PX0 + c * PS + 19} y={PY0 - 10} font-size="11.5" font-weight="400" fill="#3366CC">B</text>
+    <text x={PX0 - 16} y={PY0 + c * PS + 16} text-anchor="end" font-size="11.5" font-weight="400" fill="#231f20">C</text>
+    <text x={PX0 + c * PS + 16} y={PY0 + c * PS + 16} font-size="11.5" font-weight="400" fill="#231f20">D</text>
+
+    <!-- Bottom Footer inside Plan Sheet -->
+    <line x1="4" y1="256" x2="316" y2="256" stroke="#231f20" stroke-width="0.9" />
+    <text x="14" y="272" font-size="10" font-weight="400" fill="#231f20">데크 모듈 평면도 (7,200 × 7,200)</text>
+    <text x="306" y="272" text-anchor="end" font-size="9.5" fill="#64615d">A-402</text>
   </svg>
   <ul class="caption">
     <li><b>A</b> 고정 가이드. 앞뒤와 좌우 위치를 잡는다.</li>
@@ -92,11 +216,13 @@ const c = 7.2;
 </div>
 
 <style>
-  .ds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .ds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .ds svg, .plan svg { display: block; width: 100%; height: auto; font-family: var(--font); }
   .ds figcaption { margin-top: 8px; }
   .ds b { font-weight: var(--w-regular); color: var(--ink); }
-  .t, .t text, text.t { font-size: 10px; fill: var(--ink); }
-  .plan { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 28px; align-items: center; margin-top: 28px; }
+  .t, .t text, text.t { font-size: 9.5px; fill: var(--soft); }
+  .wl { font-size: 9px; font-weight: var(--w-regular); fill: var(--accent); }
+  .plan { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 28px; align-items: center; margin-top: 28px; }
   .plan li { padding: 3px 0; color: var(--ink); }
   .plan b { display: inline-block; min-width: 2.6em; font-weight: var(--w-regular); }
   @media (max-width: 760px) { .ds, .plan { grid-template-columns: minmax(0, 1fr); } }

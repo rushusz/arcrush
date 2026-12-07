@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 780" width="1600" height="780" font-family="Paperlogy, 'Apple SD Gothic Neo', sans-serif">
+  <defs>
+    <pattern id="earth03" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#d5d2cc" stroke-width="1.1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="780" fill="#ffffff"/>
+
+  <!-- Top Structural Grid Bubbles & Centerlines -->
+  <circle cx="180.0" cy="56.0" r="12" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="180.0" y="59.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">G1</text>
+  <circle cx="256.0" cy="56.0" r="12" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="256.0" y="59.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">G2</text>
+  <circle cx="568.0" cy="56.0" r="12" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="568.0" y="59.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">G3</text>
+  <circle cx="958.0" cy="56.0" r="12" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="958.0" y="59.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">G4</text>
+  <circle cx="1084.0" cy="56.0" r="12" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="1084.0" y="59.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">G5</text>
+  <circle cx="1230.0" cy="56.0" r="12" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="1230.0" y="59.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">G6</text>
+  <circle cx="1356.0" cy="56.0" r="12" fill="#ffffff" stroke="#64615d" stroke-width="1.0"/><text x="1356.0" y="59.8" text-anchor="middle" font-size="10.5" font-weight="300" fill="#231f20">G7</text>
+  <g stroke="#e4e2dd" stroke-width="0.8" stroke-dasharray="7 4 1.5 4">
+    <line x1="180" y1="68" x2="180" y2="594"/>
+    <line x1="256" y1="68" x2="256" y2="594"/>
+    <line x1="568" y1="68" x2="568" y2="594"/>
+    <line x1="958" y1="68" x2="958" y2="594"/>
+    <line x1="1084" y1="68" x2="1084" y2="594"/>
+    <line x1="1230" y1="68" x2="1230" y2="594"/>
+    <line x1="1356" y1="68" x2="1356" y2="594"/>
+  </g>
+
+  <!-- Subtle Horizontal Floor Datum Lines -->
+  <g stroke="#efede8" stroke-width="0.9">
+    <line x1="88" y1="114" x2="1378" y2="114"/>
+    <line x1="88" y1="164" x2="1378" y2="164"/>
+    <line x1="88" y1="214" x2="1378" y2="214"/>
+    <line x1="88" y1="264" x2="1378" y2="264"/>
+    <line x1="88" y1="314" x2="1378" y2="314"/>
+    <line x1="88" y1="366" x2="1378" y2="366"/>
+    <line x1="88" y1="418" x2="1378" y2="418"/>
+    <line x1="88" y1="476" x2="1378" y2="476"/>
+  </g>
+
+  <!-- Top Zone Dimension Brackets (NTS) -->
+  <line x1="180.0" y1="86.0" x2="568.0" y2="86.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="176.0" y1="90.0" x2="184.0" y2="82.0" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="564.0" y1="90.0" x2="572.0" y2="82.0" stroke="#231f20" stroke-width="1.2"/>
+  <text x="374.0" y="81.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">공방 · 소호 복층 + 3–4F 데크 + 5–8F 주거동</text>
+  <line x1="568.0" y1="86.0" x2="958.0" y2="86.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="564.0" y1="90.0" x2="572.0" y2="82.0" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="954.0" y1="90.0" x2="962.0" y2="82.0" stroke="#231f20" stroke-width="1.2"/>
+  <text x="763.0" y="81.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">원형 중정 · 수직 연결 (나선 계단)</text>
+  <line x1="958.0" y1="86.0" x2="1356.0" y2="86.0" stroke="#64615d" stroke-width="0.85"/>
+  <line x1="954.0" y1="90.0" x2="962.0" y2="82.0" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1352.0" y1="90.0" x2="1360.0" y2="82.0" stroke="#231f20" stroke-width="1.2"/>
+  <text x="1157.0" y="81.0" text-anchor="middle" font-size="10.5" font-weight="300" fill="#64615d">상점 · 2개 층 세로 아케이드</text>
+
+  <!-- Public / Buffer Highlight Zones (#5E7F5B) -->
+  <rect x="180" y="314" width="388" height="104" fill="#5E7F5B" fill-opacity="0.10"/>
+  <rect x="568" y="418" width="390" height="116" fill="#5E7F5B" fill-opacity="0.06"/>
+  <rect x="1084" y="418" width="146" height="116" fill="#5E7F5B" fill-opacity="0.14"/>
+
+  <!-- Background Curved Residence Facade behind Courtyard (5F–8F) -->
+  <rect x="568" y="114" width="390" height="200" fill="#efede8" fill-opacity="0.45"/>
+  <g stroke="#b8b4ac" stroke-width="0.9">
+    <line x1="568" y1="114" x2="958" y2="114"/>
+    <line x1="568" y1="164" x2="958" y2="164"/>
+    <line x1="568" y1="214" x2="958" y2="214"/>
+    <line x1="568" y1="264" x2="958" y2="264"/>
+    <line x1="568" y1="314" x2="958" y2="314"/>
+  </g>
+  <line x1="571.7" y1="114" x2="571.7" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="582.8" y1="114" x2="582.8" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="600.9" y1="114" x2="600.9" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="625.1" y1="114" x2="625.1" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="654.7" y1="114" x2="654.7" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="688.4" y1="114" x2="688.4" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="725.0" y1="114" x2="725.0" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="763.0" y1="114" x2="763.0" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="801.0" y1="114" x2="801.0" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="837.6" y1="114" x2="837.6" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="871.3" y1="114" x2="871.3" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="900.9" y1="114" x2="900.9" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="925.1" y1="114" x2="925.1" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="943.2" y1="114" x2="943.2" y2="314" stroke="#b8b4ac" stroke-width="0.8"/><line x1="954.3" y1="114" x2="954.3" y2="314" stroke="#b8b4ac" stroke-width="0.8"/>
+  <rect x="647.0" y="182" width="232" height="44" fill="#ffffff" fill-opacity="0.88"/>
+  <text x="763.0" y="200" text-anchor="middle" font-size="12" font-weight="400" fill="#64615d">곡선 주거동 입면 (원형 중정 배면)</text>
+  <text x="763.0" y="218" text-anchor="middle" font-size="10.5" fill="#767470">남동쪽 용산공원 조망</text>
+
+  <!-- Ground Earth Cut (45-deg hatch) + Mat Foundation Slab -->
+  <rect x="88" y="534" width="1290" height="48" fill="url(#earth03)"/>
+  <line x1="88" y1="534" x2="1378" y2="534" stroke="#231f20" stroke-width="2.2"/>
+  <line x1="88" y1="582" x2="1378" y2="582" stroke="#767470" stroke-width="0.9"/>
+  <!-- Structural Mat Foundation under West & East Wings -->
+  <rect x="174" y="534" width="400" height="14" fill="#231f20"/>
+  <rect x="952" y="534" width="410" height="14" fill="#231f20"/>
+
+  <!-- Courtyard Galleries (3F & 4F) + Full-Height Perimeter Columns + Spiral Stair + Tree -->
+  <line x1="630" y1="418" x2="958" y2="418" stroke="#64615d" stroke-width="2.2"/>
+  <line x1="630" y1="402" x2="958" y2="402" stroke="#64615d" stroke-width="1.0"/>
+  <line x1="630" y1="366" x2="958" y2="366" stroke="#64615d" stroke-width="2.2"/>
+  <line x1="630" y1="350" x2="958" y2="350" stroke="#64615d" stroke-width="1.0"/>
+  <!-- Courtyard columns extending continuously from GL to 4F slab -->
+  <rect x="720" y="366" width="5" height="168" fill="#767470"/>
+  <rect x="916" y="366" width="5" height="168" fill="#767470"/>
+  <rect x="958" y="366" width="8" height="52" fill="#231f20"/>
+  <line x1="190" y1="400" x2="190" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="202" y1="400" x2="202" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="214" y1="400" x2="214" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="226" y1="400" x2="226" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="238" y1="400" x2="238" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="250" y1="400" x2="250" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="262" y1="400" x2="262" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="274" y1="400" x2="274" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="286" y1="400" x2="286" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="298" y1="400" x2="298" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="310" y1="400" x2="310" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="322" y1="400" x2="322" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="334" y1="400" x2="334" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="346" y1="400" x2="346" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="358" y1="400" x2="358" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="370" y1="400" x2="370" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="382" y1="400" x2="382" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="394" y1="400" x2="394" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="406" y1="400" x2="406" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="418" y1="400" x2="418" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="430" y1="400" x2="430" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="442" y1="400" x2="442" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="454" y1="400" x2="454" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="466" y1="400" x2="466" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="478" y1="400" x2="478" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="490" y1="400" x2="490" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="502" y1="400" x2="502" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="514" y1="400" x2="514" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="526" y1="400" x2="526" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="538" y1="400" x2="538" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="550" y1="400" x2="550" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="562" y1="400" x2="562" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="574" y1="400" x2="574" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="586" y1="400" x2="586" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="598" y1="400" x2="598" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="610" y1="400" x2="610" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="622" y1="400" x2="622" y2="418" stroke="#b8b4ac" stroke-width="0.65"/><line x1="636" y1="402" x2="636" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="650" y1="402" x2="650" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="664" y1="402" x2="664" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="678" y1="402" x2="678" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="692" y1="402" x2="692" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="706" y1="402" x2="706" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="720" y1="402" x2="720" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="734" y1="402" x2="734" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="748" y1="402" x2="748" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="762" y1="402" x2="762" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="776" y1="402" x2="776" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="790" y1="402" x2="790" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="804" y1="402" x2="804" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="818" y1="402" x2="818" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="832" y1="402" x2="832" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="846" y1="402" x2="846" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="860" y1="402" x2="860" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="874" y1="402" x2="874" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="888" y1="402" x2="888" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="902" y1="402" x2="902" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="916" y1="402" x2="916" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="930" y1="402" x2="930" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="944" y1="402" x2="944" y2="418" stroke="#c8c4bc" stroke-width="0.65"/><line x1="190" y1="348" x2="190" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="202" y1="348" x2="202" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="214" y1="348" x2="214" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="226" y1="348" x2="226" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="238" y1="348" x2="238" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="250" y1="348" x2="250" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="262" y1="348" x2="262" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="274" y1="348" x2="274" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="286" y1="348" x2="286" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="298" y1="348" x2="298" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="310" y1="348" x2="310" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="322" y1="348" x2="322" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="334" y1="348" x2="334" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="346" y1="348" x2="346" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="358" y1="348" x2="358" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="370" y1="348" x2="370" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="382" y1="348" x2="382" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="394" y1="348" x2="394" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="406" y1="348" x2="406" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="418" y1="348" x2="418" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="430" y1="348" x2="430" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="442" y1="348" x2="442" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="454" y1="348" x2="454" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="466" y1="348" x2="466" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="478" y1="348" x2="478" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="490" y1="348" x2="490" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="502" y1="348" x2="502" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="514" y1="348" x2="514" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="526" y1="348" x2="526" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="538" y1="348" x2="538" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="550" y1="348" x2="550" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="562" y1="348" x2="562" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="574" y1="348" x2="574" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="586" y1="348" x2="586" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="598" y1="348" x2="598" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="610" y1="348" x2="610" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="622" y1="348" x2="622" y2="366" stroke="#b8b4ac" stroke-width="0.65"/><line x1="636" y1="350" x2="636" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="650" y1="350" x2="650" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="664" y1="350" x2="664" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="678" y1="350" x2="678" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="692" y1="350" x2="692" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="706" y1="350" x2="706" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="720" y1="350" x2="720" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="734" y1="350" x2="734" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="748" y1="350" x2="748" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="762" y1="350" x2="762" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="776" y1="350" x2="776" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="790" y1="350" x2="790" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="804" y1="350" x2="804" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="818" y1="350" x2="818" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="832" y1="350" x2="832" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="846" y1="350" x2="846" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="860" y1="350" x2="860" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="874" y1="350" x2="874" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="888" y1="350" x2="888" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="902" y1="350" x2="902" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="916" y1="350" x2="916" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="930" y1="350" x2="930" y2="366" stroke="#c8c4bc" stroke-width="0.65"/><line x1="944" y1="350" x2="944" y2="366" stroke="#c8c4bc" stroke-width="0.65"/>
+  
+    <g stroke="#231f20" stroke-width="1.2" fill="none">
+      <line x1="656" y1="534" x2="656" y2="348" stroke-width="2.2"/>
+      <path d="M 632,530 C 632,508 680,508 680,486 C 680,456 632,456 632,422 C 632,396 680,396 680,370"/>
+      <path d="M 632,519 C 632,497 680,497 680,475 C 680,445 632,445 632,411 C 632,385 680,385 680,359" stroke="#64615d" stroke-width="0.9"/>
+    </g>
+  
+    <g stroke="#5E7F5B" stroke-width="1.0" fill="none" opacity="0.7">
+      <line x1="856" y1="534" x2="856" y2="486"/>
+      <line x1="856" y1="506" x2="844" y2="494"/>
+      <line x1="856" y1="502" x2="868" y2="490"/>
+      <circle cx="856" cy="478" r="22" fill="#5E7F5B" fill-opacity="0.06"/>
+    </g>
+
+  <!-- === WEST WING: 1–2F Workshop/SOHO + 3–4F Piloti Deck + 5–8F Residence === -->
+  <!-- Solid Exterior Cut Walls (5F–8F and 1F–2F); Open Piloti Column at 3F–4F -->
+  <rect x="180" y="114" width="9" height="200" fill="#231f20"/>
+  <rect x="180" y="418" width="9" height="116" fill="#231f20"/>
+  <!-- 3F–4F slender piloti steel column + railings -->
+  <rect x="182" y="314" width="5" height="104" fill="#64615d"/>
+  <line x1="185" y1="348" x2="630" y2="348" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="185" y1="400" x2="630" y2="400" stroke="#231f20" stroke-width="1.2"/>
+  <!-- Structural Interior Columns (G2 & G3) -->
+  <rect x="252" y="314" width="8" height="220" fill="#231f20"/>
+  <rect x="564" y="314" width="8" height="220" fill="#231f20"/>
+  <!-- Corridor divider & courtyard glass wall on 5F–8F -->
+  <line x1="256" y1="114" x2="256" y2="314" stroke="#64615d" stroke-width="1.3"/>
+  <rect x="565" y="114" width="6" height="200" fill="#ffffff" stroke="#231f20" stroke-width="1.6"/>
+  <!-- Cut Floor Slabs & Parapet (West Wing) -->
+  <rect x="180" y="105" width="391" height="9" fill="#231f20"/>
+  <rect x="180" y="94" width="9" height="12" fill="#231f20"/>
+  <rect x="564" y="94" width="7" height="12" fill="#231f20"/>
+  <rect x="180" y="158" width="391" height="6" fill="#231f20"/>
+  <rect x="180" y="208" width="391" height="6" fill="#231f20"/>
+  <rect x="180" y="258" width="391" height="6" fill="#231f20"/>
+  <rect x="180" y="304" width="391" height="10" fill="#231f20"/>
+  <!-- 3F & 4F cantilevered deck slabs -->
+  <rect x="180" y="357" width="452" height="9" fill="#231f20"/>
+  <rect x="180" y="409" width="452" height="9" fill="#231f20"/>
+  <rect x="180" y="470" width="391" height="6" fill="#231f20"/>
+  <!-- Internal Duplex Stair (1F <-> 2F) -->
+  <polygon points="196,534 196.0,528.2 200.8,528.2 200.8,522.4 205.6,522.4 205.6,516.6 210.4,516.6 210.4,510.8 215.2,510.8 215.2,505.0 220.0,505.0 220.0,499.2 224.8,499.2 224.8,493.4 229.6,493.4 229.6,487.6 234.4,487.6 234.4,481.8 239.2,481.8 239.2,476.0 244.0,476.0 244,482 206,534" fill="#231f20"/>
+
+  <!-- === EAST WING: 1–2F Shops + 2-Story Vertical Arcade (G4..G7) === -->
+  <!-- Left shop block (G4..G5) -->
+  <rect x="958" y="409" width="126" height="9" fill="#231f20"/>
+  <rect x="958" y="470" width="126" height="6" fill="#231f20"/>
+  <rect x="958" y="418" width="8" height="116" fill="#231f20"/>
+  <rect x="1081" y="418" width="6" height="116" fill="#ffffff" stroke="#231f20" stroke-width="1.5"/>
+
+  <!-- Right shop block (G6..G7) -->
+  <rect x="1230" y="409" width="126" height="9" fill="#231f20"/>
+  <rect x="1230" y="470" width="126" height="6" fill="#231f20"/>
+  <rect x="1227" y="418" width="6" height="116" fill="#ffffff" stroke="#231f20" stroke-width="1.5"/>
+  <rect x="1348" y="418" width="8" height="116" fill="#231f20"/>
+
+  <!-- Curved Translucent Canopy Baffles + Roof Frame over 2-Story Vertical Arcade (G5..G6) -->
+  <rect x="1084" y="396" width="146" height="14" fill="#5E7F5B" fill-opacity="0.10" stroke="none"/>
+  <line x1="1084" y1="396" x2="1230" y2="396" stroke="#231f20" stroke-width="1.4"/>
+  <line x1="1084" y1="400" x2="1230" y2="400" stroke="#767470" stroke-width="0.8"/>
+  <path d="M 1084,410 Q 1120,396 1157.0,410 Q 1194,396 1230,410" fill="none" stroke="#5E7F5B" stroke-width="2.2"/>
+  <line x1="1084" y1="396" x2="1084" y2="410" stroke="#231f20" stroke-width="1.4"/>
+  <line x1="1230" y1="396" x2="1230" y2="410" stroke="#231f20" stroke-width="1.4"/>
+
+  <!-- Human Scale Figures (Zero overlap with labels!) -->
+  <g fill="#231f20"><circle cx="524.0" cy="394.5" r="2.3"/><path d="M 521.2,397.5 L 526.8,397.5 L 527.0,407.0 L 525.7,418.0 L 524.4,418.0 L 524.0,408.0 L 523.6,418.0 L 522.3,418.0 L 521.0,407.0 Z"/></g>
+  <g fill="#231f20"><circle cx="762.0" cy="510.5" r="2.3"/><path d="M 759.2,513.5 L 764.8,513.5 L 765.0,523.0 L 763.7,534.0 L 762.4,534.0 L 762.0,524.0 L 761.6,534.0 L 760.3,534.0 L 759.0,523.0 Z"/></g>
+  <g fill="#231f20"><circle cx="808.0" cy="510.5" r="2.3"/><path d="M 805.2,513.5 L 810.8,513.5 L 811.0,523.0 L 809.7,534.0 L 808.4,534.0 L 808.0,524.0 L 807.6,534.0 L 806.3,534.0 L 805.0,523.0 Z"/></g>
+  <g fill="#231f20"><circle cx="1142.0" cy="510.5" r="2.3"/><path d="M 1139.2,513.5 L 1144.8,513.5 L 1145.0,523.0 L 1143.7,534.0 L 1142.4,534.0 L 1142.0,524.0 L 1141.6,534.0 L 1140.3,534.0 L 1139.0,523.0 Z"/></g>
+  <g fill="#231f20"><circle cx="1176.0" cy="510.5" r="2.3"/><path d="M 1173.2,513.5 L 1178.8,513.5 L 1179.0,523.0 L 1177.7,534.0 L 1176.4,534.0 L 1176.0,524.0 L 1175.6,534.0 L 1174.3,534.0 L 1173.0,523.0 Z"/></g>
+  <g fill="#231f20"><circle cx="290.0" cy="342.5" r="2.3"/><path d="M 287.2,345.5 L 292.8,345.5 L 293.0,355.0 L 291.7,366.0 L 290.4,366.0 L 290.0,356.0 L 289.6,366.0 L 288.3,366.0 L 287.0,355.0 Z"/></g>
+
+  <!-- Space & Program Labels (Crisp, Zero Overlap) -->
+  <text x="412.0" y="144" text-anchor="middle" font-size="12" font-weight="400" fill="#231f20">8F 주거 유닛 (1인 · 2인)</text>
+  <text x="412.0" y="194" text-anchor="middle" font-size="12" font-weight="400" fill="#231f20">7F 주거 유닛 (1인 · 2인)</text>
+  <text x="412.0" y="244" text-anchor="middle" font-size="12" font-weight="400" fill="#231f20">6F 주거 유닛 (1인 · 2인)</text>
+  <text x="412.0" y="294" text-anchor="middle" font-size="12" font-weight="400" fill="#231f20">5F 주거 유닛 (1인 · 2인)</text>
+  <text x="221.0" y="194" text-anchor="middle" font-size="10.5" fill="#64615d">편복도</text>
+
+  <text x="412.0" y="344" text-anchor="middle" font-size="12" font-weight="400" fill="#5E7F5B">4F 열린 연결 데크 · 필로티</text>
+  <text x="412.0" y="396" text-anchor="middle" font-size="12" font-weight="400" fill="#5E7F5B">3F 공유 테라스 · 완충 보이드</text>
+
+  <text x="412.0" y="452" text-anchor="middle" font-size="12" font-weight="400" fill="#231f20">2F 소호 주거 (공방 위의 집)</text>
+  <text x="412.0" y="510" text-anchor="middle" font-size="12" font-weight="400" fill="#231f20">1F 공방 (가로 통로 면함)</text>
+  <rect x="192" y="482" width="44" height="14" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="214" y="493" text-anchor="middle" font-size="9.5" fill="#64615d">내부 계단</text>
+
+  <text x="656" y="338" text-anchor="middle" font-size="10.5" font-weight="400" fill="#231f20">나선 계단</text>
+  <text x="802" y="452" text-anchor="middle" font-size="14" font-weight="400" fill="#5E7F5B">원형 중정</text>
+  <text x="802" y="470" text-anchor="middle" font-size="10.5" fill="#64615d">보행자 · 주민 공유 마당</text>
+
+  <text x="1021.0" y="452" text-anchor="middle" font-size="11.5" font-weight="400" fill="#231f20">2F 상점</text>
+  <text x="1021.0" y="510" text-anchor="middle" font-size="11.5" font-weight="400" fill="#231f20">1F 상점</text>
+  <text x="1293.0" y="452" text-anchor="middle" font-size="11.5" font-weight="400" fill="#231f20">2F 상점</text>
+  <text x="1293.0" y="510" text-anchor="middle" font-size="11.5" font-weight="400" fill="#231f20">1F 상점</text>
+  <text x="1157.0" y="462" text-anchor="middle" font-size="12.5" font-weight="400" fill="#5E7F5B">세로 아케이드</text>
+  <text x="1157.0" y="480" text-anchor="middle" font-size="10.5" fill="#5E7F5B">(2개 층 오픈)</text>
+
+  <!-- Context Direction Markers (West / East — completely clear of building walls!) -->
+  <text x="92" y="524" font-size="11" font-weight="400" fill="#64615d">← 서측 업무지구</text>
+  <text x="1356" y="396" text-anchor="end" font-size="11" font-weight="400" fill="#5E7F5B">동측 용산공원 →</text>
+
+  <!-- Right-side Formal Floor Datum Markers -->
+  <line x1="1380" y1="114" x2="1556" y2="114" stroke="#c8c4bc" stroke-width="0.8"/><polygon points="1396,114 1390,106 1402,106" fill="#ffffff" stroke="#231f20" stroke-width="1.0"/><polygon points="1396,114 1390,106 1396,106" fill="#231f20"/><text x="1410" y="111" font-size="10.5" font-weight="400" fill="#231f20">RF</text><text x="1450" y="111" font-size="9.5" font-weight="300" fill="#767470">옥상</text>
+  <line x1="1380" y1="164" x2="1556" y2="164" stroke="#c8c4bc" stroke-width="0.8"/><polygon points="1396,164 1390,156 1402,156" fill="#ffffff" stroke="#231f20" stroke-width="1.0"/><polygon points="1396,164 1390,156 1396,156" fill="#231f20"/><text x="1410" y="161" font-size="10.5" font-weight="400" fill="#231f20">8F</text>
+  <line x1="1380" y1="214" x2="1556" y2="214" stroke="#c8c4bc" stroke-width="0.8"/><polygon points="1396,214 1390,206 1402,206" fill="#ffffff" stroke="#231f20" stroke-width="1.0"/><polygon points="1396,214 1390,206 1396,206" fill="#231f20"/><text x="1410" y="211" font-size="10.5" font-weight="400" fill="#231f20">7F</text>
+  <line x1="1380" y1="264" x2="1556" y2="264" stroke="#c8c4bc" stroke-width="0.8"/><polygon points="1396,264 1390,256 1402,256" fill="#ffffff" stroke="#231f20" stroke-width="1.0"/><polygon points="1396,264 1390,256 1396,256" fill="#231f20"/><text x="1410" y="261" font-size="10.5" font-weight="400" fill="#231f20">6F</text>
+  <line x1="1380" y1="314" x2="1556" y2="314" stroke="#c8c4bc" stroke-width="0.8"/><polygon points="1396,314 1390,306 1402,306" fill="#ffffff" stroke="#231f20" stroke-width="1.0"/><polygon points="1396,314 1390,306 1396,306" fill="#231f20"/><text x="1410" y="311" font-size="10.5" font-weight="400" fill="#231f20">5F</text><text x="1450" y="311" font-size="9.5" font-weight="300" fill="#767470">곡선 주거동</text>
+  <line x1="1380" y1="366" x2="1556" y2="366" stroke="#c8c4bc" stroke-width="0.8"/><polygon points="1396,366 1390,358 1402,358" fill="#ffffff" stroke="#5E7F5B" stroke-width="1.0"/><polygon points="1396,366 1390,358 1396,358" fill="#5E7F5B"/><text x="1410" y="363" font-size="10.5" font-weight="400" fill="#5E7F5B">4F</text><text x="1450" y="363" font-size="9.5" font-weight="300" fill="#5E7F5B">열린 연결 데크</text>
+  <line x1="1380" y1="418" x2="1556" y2="418" stroke="#c8c4bc" stroke-width="0.8"/><polygon points="1396,418 1390,410 1402,410" fill="#ffffff" stroke="#5E7F5B" stroke-width="1.0"/><polygon points="1396,418 1390,410 1396,410" fill="#5E7F5B"/><text x="1410" y="415" font-size="10.5" font-weight="400" fill="#5E7F5B">3F</text><text x="1450" y="415" font-size="9.5" font-weight="300" fill="#5E7F5B">필로티 완충</text>
+  <line x1="1380" y1="476" x2="1556" y2="476" stroke="#c8c4bc" stroke-width="0.8"/><polygon points="1396,476 1390,468 1402,468" fill="#ffffff" stroke="#231f20" stroke-width="1.0"/><polygon points="1396,476 1390,468 1396,468" fill="#231f20"/><text x="1410" y="473" font-size="10.5" font-weight="400" fill="#231f20">2F</text><text x="1450" y="473" font-size="9.5" font-weight="300" fill="#767470">소호 · 상점</text>
+  <line x1="1380" y1="534" x2="1556" y2="534" stroke="#c8c4bc" stroke-width="0.8"/><polygon points="1396,534 1390,526 1402,526" fill="#ffffff" stroke="#231f20" stroke-width="1.0"/><polygon points="1396,534 1390,526 1396,526" fill="#231f20"/><text x="1410" y="531" font-size="10.5" font-weight="400" fill="#231f20">1F · GL</text><text x="1450" y="531" font-size="9.5" font-weight="300" fill="#767470">아케이드 · 공방</text>
+
+  <!-- Drawing Title Badge -->
+  
+  <g transform="translate(56, 650)">
+    <circle cx="18" cy="0" r="18" fill="#ffffff" stroke="#231f20" stroke-width="1.2"/>
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#231f20" stroke-width="0.9"/>
+    <text x="18" y="-4" text-anchor="middle" font-size="11" font-weight="400" fill="#231f20">1</text>
+    <text x="18" y="12" text-anchor="middle" font-size="10" font-weight="300" fill="#64615d">A</text>
+    <line x1="36" y1="0" x2="430" y2="0" stroke="#231f20" stroke-width="1.1"/>
+    <text x="46" y="-6" font-size="15" font-weight="400" fill="#231f20">수직 구성 횡단면도 (개념)</text>
+    <text x="46" y="14" font-size="10.5" font-weight="300" fill="#64615d">SCALE = NTS · 1–2F 아케이드·공방 · 3–4F 필로티 데크 · 5–8F 곡선 주거동</text>
+  </g>
+
+  
+  <!-- Outer double architectural sheet frame -->
+  <rect x="14" y="14" width="1572" height="752" fill="none" stroke="#231f20" stroke-width="1.6"/>
+  <rect x="22" y="22" width="1556" height="736" fill="none" stroke="#231f20" stroke-width="0.9"/>
+
+  <!-- Bottom Title Block -->
+  <line x1="22" y1="704" x2="1578" y2="704" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="1060" y1="704" x2="1060" y2="758" stroke="#231f20" stroke-width="0.9"/>
+  <line x1="1290" y1="704" x2="1290" y2="758" stroke="#231f20" stroke-width="0.9"/>
+  <line x1="1470" y1="704" x2="1470" y2="758" stroke="#231f20" stroke-width="0.9"/>
+
+  <text x="38" y="724" font-size="10.5" font-weight="400" fill="#231f20">* NOTES</text>
+  <text x="98" y="724" font-size="10.5" font-weight="300" fill="#64615d">1. 원본 평면·중정 렌더 기준 수직 공간 관계 개념 단면 (축척 없음 / NTS)  2. 1–2F 가로 개방, 3–4F 완충 필로티, 5–8F 주거 분리</text>
+  <g transform="translate(98, 741)">
+    <rect x="0" y="0" width="12" height="10" fill="#231f20"/><text x="18" y="9" font-size="10" fill="#64615d">구조 절단면 (RC 슬래브 · 벽체 · 기둥)</text><rect x="190" y="0" width="12" height="10" fill="url(#earth03)" stroke="#64615d" stroke-width="0.7"/><text x="208" y="9" font-size="10" fill="#64615d">지반 절단면 (GL)</text><rect x="302" y="0" width="12" height="10" fill="#5E7F5B" fill-opacity="0.16" stroke="#5E7F5B" stroke-width="0.9"/><text x="320" y="9" font-size="10" fill="#64615d">공공 보행 · 공유 완충 영역 (아케이드 · 원형 중정 · 3–4F 필로티 데크)</text>
+  </g>
+
+  <text x="1074" y="723" font-size="9.5" font-weight="300" fill="#767470">PROJECT</text>
+  <text x="1074" y="745" font-size="13.5" font-weight="400" fill="#231f20">03 LIVING ARCADE</text>
+
+  <text x="1304" y="723" font-size="9.5" font-weight="300" fill="#767470">DRAWING TITLE</text>
+  <text x="1304" y="745" font-size="13.5" font-weight="400" fill="#231f20">수직 구성 횡단면도</text>
+
+  <text x="1484" y="723" font-size="9.5" font-weight="300" fill="#767470">DWG NO.</text>
+  <text x="1484" y="745" font-size="14.5" font-weight="400" fill="#231f20">A-301</text>
+
+</svg>

@@ -1,0 +1,45 @@
+---
+// 이메일 링크 + 원클릭 복사 버튼. 인쇄 시 복사 버튼은 숨긴다.
+interface Props { email: string }
+const { email } = Astro.props;
+---
+<span class="em"><a href={`mailto:${email}`}>{email}</a><button type="button" class="cp" data-copy={email} aria-label="이메일 주소 복사">Copy</button></span>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>("[data-copy]").forEach((btn) => {
+    let t: number | undefined;
+    btn.addEventListener("click", async () => {
+      const val = btn.dataset.copy ?? "";
+      try {
+        await navigator.clipboard.writeText(val);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = val;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+      btn.textContent = "Copied";
+      btn.classList.add("ok");
+      clearTimeout(t);
+      t = window.setTimeout(() => {
+        btn.textContent = "Copy";
+        btn.classList.remove("ok");
+      }, 1800);
+    });
+  });
+</script>
+
+<style>
+  .em { display: inline-flex; align-items: baseline; gap: 10px; }
+  a:hover { color: var(--accent); }
+  .cp { all: unset; cursor: pointer; font-size: var(--t-caption); line-height: 1.4; color: var(--soft); border-bottom: 1px solid var(--line); }
+  .cp:hover, .cp.ok { color: var(--accent); border-color: var(--accent); }
+  .cp:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @media print {
+    .cp { display: none !important; }
+  }
+</style>

@@ -7,7 +7,7 @@ const base = "/works/re-street-office";
 const VIEW = "255 215 1585 850";
 const TAIL = "1240,565 1530,598 1650,620 1650,668 1440,650 1240,650";
 const BAND = "1245,565 1225,648 1035,808 1030,722";
-// B-B 단면(section-bb-key.webp, 원본 y 200~1210)에서 읽은 층 바닥선
+// B–B′ 단면(section-bb-key.webp, 원본 y 200~1210)에서 읽은 층 바닥선
 const Y = [1180, 1090, 1017, 945, 850, 780, 708, 636, 565, 493];
 const band = (a: number, b: number) => `--t:${(((Y[b] - 200) / 1010) * 100).toFixed(2)}%;--h:${(((Y[a] - Y[b]) / 1010) * 100).toFixed(2)}%`;
 
@@ -49,10 +49,10 @@ const floors: Floor[] = [
     </ol>
     <div class="key">
       <div class="sec">
-        <img src={`${base}/section-bb-key.webp`} alt="B-B 단면. 지면에서 시작한 계단이 5층 광장까지 올라가고, 지금 보는 층이 붉은 띠로 표시된다" width="1400" height="1537" loading="lazy" />
+        <img src={`${base}/section-bb-key.webp`} alt="B–B′ 단면. 지면에서 시작한 계단이 5층 광장까지 올라가고, 지금 보는 층이 붉은 띠로 표시된다" width="1400" height="1537" loading="lazy" />
         <i style={band(0, 1)}></i>
       </div>
-      <p class="caption">B-B 단면에서 본 지금 층</p>
+      <p class="caption">B–B′ 단면에서 본 지금 층</p>
     </div>
   </div>
 </div>

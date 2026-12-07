@@ -7,19 +7,19 @@ import Stats from "../../components/common/Stats.astro";
 import TopoScroll from "../../components/works/the-porous-campus/TopoScroll.astro";
 
 const base = "/works/the-porous-campus";
-const specs = { advisor: "박주연, 홍성범", area: "655,244 ㎡" };
+const specs = { advisor: "박주연, 홍성범", area: "655,244 m²" };
 const credits = [
   ["Design", "류민석"],
   ["Studio", "2024-2 건축설계(8)"],
   ["Advisor", "박주연, 홍성범"],
   ["Site data", "서울시"],
 ];
-const renders: [string, string, string, number, number][] = [
-  ["theatre", "Theatre", "강관 벽을 두른 극장. 계단식 객석이 무대를 둥글게 감싸고, 객석 뒤 유리창으로 쓰레기 지층이 보인다", 1536, 1024],
-  ["public", "Public", "하늘이 보이는 구멍 아래 잔디 마당에 가판과 사람들이 모여 있다. 붉은 상자 모양의 방이 강관 기둥 위에 올라가 있다", 2000, 1333],
-  ["sports", "Sports", "강관 기둥이 받친 지붕 아래 테니스 코트와 농구 코트가 있고, 낮게 열린 틈으로 한강이 보인다", 1536, 1024],
-  ["commercial", "Commercial", "강관 기둥과 보가 늘어선 상점가. 오른쪽에 상점이, 왼쪽 벽에 쓰레기 지층을 보여 주는 긴 유리창과 벤치가 있다", 1536, 1024],
-  ["upcycle", "Upcycle", "파낸 재료를 종류별로 나눠 담은 선별대와 작업대. 뒤로 유리벽의 공방이 있고 천장에서 호이스트가 재료를 내린다", 1536, 1024],
+const renders: [string, string, string, string, number, number][] = [
+  ["theatre", "1 Theatre", "Fig. 20의 1번 덩어리(북측 중앙).", "강관 벽을 두른 극장. 계단식 객석이 무대를 둥글게 감싸고, 객석 뒤 유리창으로 쓰레기 지층이 보인다", 1536, 1024],
+  ["public", "2 Public", "Fig. 20의 2번 덩어리(북동측 · 상암동 방면).", "하늘이 보이는 구멍 아래 잔디 마당에 가판과 사람들이 모여 있다. 붉은 상자 모양의 방이 강관 기둥 위에 올라가 있다", 2000, 1333],
+  ["sports", "4 Sports", "Fig. 20의 4번 덩어리(남측 · 한강 방면).", "강관 기둥이 받친 지붕 아래 테니스 코트와 농구 코트가 있고, 낮게 열린 틈으로 한강이 보인다", 1536, 1024],
+  ["commercial", "3 Commercial", "Fig. 20의 3번 덩어리(남동측 · 월드컵공원 방면).", "강관 기둥과 보가 늘어선 상점가. 오른쪽에 상점이, 왼쪽 벽에 쓰레기 지층을 보여 주는 긴 유리창과 벤치가 있다", 1536, 1024],
+  ["upcycle", "5 Upcycle", "Fig. 20의 5번 덩어리(서측 · 자원회수시설 방면).", "파낸 재료를 종류별로 나눠 담은 선별대와 작업대. 뒤로 유리벽의 공방이 있고 천장에서 호이스트가 재료를 내린다", 1536, 1024],
 ];
 ---
 <ProjectLayout slug="the-porous-campus" specs={specs}>
@@ -31,7 +31,7 @@ const renders: [string, string, string, number, number][] = [
 
   <Fragment slot="context">
     <div class="text">
-      <p>난지도는 1978년부터 1993년까지 서울의 쓰레기를 받은 매립지다. 안정화 공사를 거쳐 하늘공원과 노을공원이 됐지만, 높이 98m의 두 쓰레기 산은 상암동과 난지한강공원 사이를 막고 있다. 한강공원은 도시에서 멀고 입구가 적다. 쓰레기층은 흙으로 덮였을 뿐 그대로 남아 있다(Fig. 2). 대상지는 두 산 가운데 하늘공원이다. 그 속을 비워 극장, 퍼블릭 스페이스, 스포츠, 상업, 업사이클의 다섯 공간을 넣고, 도시에서 한강으로 가는 길을 낸다.</p>
+      <p>난지도는 1978년부터 1993년까지 서울의 쓰레기를 받은 매립지다. 안정화 공사를 거쳐 하늘공원과 노을공원이 됐지만, 높이 98 m의 두 쓰레기 산은 상암동과 난지한강공원 사이를 막고 있다. 한강공원은 도시에서 멀고 입구가 적다. 쓰레기층은 흙으로 덮였을 뿐 그대로 남아 있다(Fig. 2). 대상지는 두 산 가운데 하늘공원이다. 그 속을 비워 극장, 퍼블릭 스페이스, 스포츠, 상업, 업사이클의 다섯 공간을 넣고, 도시에서 한강으로 가는 길을 낸다.</p>
     </div>
     <div class="fig">
       <Stats compact items={[
@@ -85,7 +85,7 @@ const renders: [string, string, string, number, number][] = [
       </Figure>
     </div>
     <div class="text gap">
-      <p>시공은 덩어리마다 같은 세 단계로 계획한다(Fig. 8). 강관을 고리 모양으로 박아 셀을 만들고, 셀 안쪽을 위에서부터 판다. 한 층을 파면 바닥판이 벽을 받치고, 그 아래를 다시 판다. 구조는 강관이 맡고, 통로와 지층 관찰창은 투명한 외피로 덮는다.</p>
+      <p>시공은 덩어리마다 같은 세 단계로 계획한다(Fig. 8). 강관을 고리 모양으로 박아 셀을 만들고, 셀 안쪽을 위에서부터 판다. 한 층을 파면 바닥판이 벽을 받치고, 그 아래를 다시 판다. 구조는 강관이 맡고, 통로와 지층 관찰창은 투명한 외피로 덮는다. 매립지 고유의 제약인 침출수·부등침하·메탄가스는 강관 셀의 차수 벽체, 쓰레기층을 관통해 원지반에 닿는 지지 말뚝, 그리고 하늘로 열린 중정과 환기 굴뚝의 자연 배기로 각각 대응한다.</p>
     </div>
     <div class="fig">
       <Sequence
@@ -117,27 +117,27 @@ const renders: [string, string, string, number, number][] = [
       <p>단면투시도(Fig. 10)에서는 쓰레기 지층 아래에 놓인 극장과 그 뒤의 상암동을 함께 본다. 마스터플랜(Fig. 11)은 덮개, 비운 구조, 다섯 덩어리를 층으로 나눠 그렸다. 붉은 화살표는 대지에서 도시와 한강으로 나가는 방향이다.</p>
     </div>
     <div class="fig">
-    <Figure fig="10" title="단면투시도" kind="Original drawing">
+    <Figure fig="10" title="단면투시도" kind="Original drawing" scale="개념">
       <img src={`${base}/section.webp`} alt="쓰레기 지층을 잘라 낸 단면투시도. 지층 아래 원형 극장이 보이고 뒤로 상암동의 건물이 이어진다" width="2400" height="482" loading="lazy" />
     </Figure>
     </div>
     <div class="fig">
-    <Figure fig="11" title="마스터플랜" kind="Original drawing">
+    <Figure fig="11" title="마스터플랜" kind="Original drawing" scale="개념">
       <img src={`${base}/masterplan.webp`} alt="덮개, 다공 구조, 다섯 테마의 덩어리를 층으로 나눠 그린 분해 축측도. 대지에서 도시와 한강으로 붉은 화살표가 뻗는다" width="2400" height="1694" loading="lazy" />
     </Figure>
     </div>
     <div class="fig">
-    <Figure fig="12" title="극장 지반층 평면" kind="Original drawing" note="강관을 둥글게 둘러 박은 칸이 그대로 극장의 벽이 된다. 객석은 무대를 감싸며 내려가고, 맨 뒤 벽의 창으로 쓰레기 지층이 보인다.">
+    <Figure fig="12" title="극장 지반층 평면" kind="Original drawing" scale="1:500" note="강관을 둥글게 둘러 박은 칸이 그대로 극장의 벽이 된다. 객석은 무대를 감싸며 내려가고, 맨 뒤 벽의 창으로 쓰레기 지층이 보인다.">
       <img src={`${base}/theatre-plan.webp`} alt="극장의 지반층 평면도. 강관을 둥글게 두른 칸 안에 둥근 무대와 무대를 감싸는 여덟 단의 객석이 있고, 아래쪽에 로비, 위쪽에 준비동, 맨 아래에 곧은 연결 통로가 붙는다" width="2400" height="2398" loading="lazy" />
     </Figure>
     </div>
     <div class="fig">
-    <Figure fig="13" title="극장 단면 A–A'" kind="Original drawing" note="극장은 칸의 맨 아래에 있다. 그 위는 하늘로 열린 중정이고, 벽을 따라 도는 회랑이 강관 벽을 받친다. 덮개 위는 복토층과 억새밭이다.">
+    <Figure fig="13" title="극장 단면 A–A′" kind="Original drawing" scale="1:500" note="극장은 칸의 맨 아래에 있다. 그 위는 하늘로 열린 중정이고, 벽을 따라 도는 회랑이 강관 벽을 받친다. 덮개 위는 복토층과 억새밭이다.">
       <img src={`${base}/theatre-section.webp`} alt="극장의 단면도. 쓰레기층 사이에 강관 벽이 지반 아래까지 내려가고, 맨 아래에 객석과 무대, 그 위에 회랑이 네 층 도는 중정, 맨 위에 억새밭이 있다" width="2400" height="2476" loading="lazy" />
     </Figure>
     </div>
     <div class="fig">
-    <Figure fig="14" title="강관 벽 상세" kind="Original drawing" note="위에서부터 덮개의 가장자리, 중정의 회랑과 지층 관찰창, 객석 뒤의 관찰창과 밑동이다. 오른쪽은 강관의 이음과 창 옆을 위에서 본 단면이다.">
+    <Figure fig="14" title="강관 벽 상세" kind="Original drawing" scale="1:50 (④ 1:25)" note="위에서부터 덮개의 가장자리, 중정의 회랑과 지층 관찰창, 객석 뒤의 관찰창과 밑동이다. 오른쪽은 강관의 이음과 창 옆을 위에서 본 단면이다.">
       <img src={`${base}/theatre-detail.webp`} alt="강관 벽의 부분 상세도. 복토층과 차수막이 놓인 덮개 가장자리, 회랑 바닥판과 유리로 막은 지층 관찰창, 객석 단과 기초 바닥판을 세 토막으로 그렸다" width="3200" height="2255" loading="lazy" />
     </Figure>
     </div>
@@ -149,16 +149,16 @@ const renders: [string, string, string, number, number][] = [
       <p>쓰레기로 만들어진 땅은 속을 비워 도시와 한강을 잇는 문화공간이 된다. 이곳은 실내와 실외의 중간인 반외부 공간이어서, 도시의 실내에서는 하기 어렵고 한강의 실외에서는 날씨에 막히는 활동을 넣었다. 개미굴처럼 파 들어간 극장(Fig. 15), 마켓과 행사가 열리는 퍼블릭 스페이스(Fig. 16), 실내 스포츠(Fig. 17), 상업 공간(Fig. 18), 파낸 쓰레기를 다시 쓰는 업사이클 연구소와 공방(Fig. 19)이다. 다섯 덩어리는 중심도 위계도 없이 뻗는 길(리좀)로 이어진다(Fig. 20). 속이 비어 구멍이 많아진(porous) 산이 다섯 공간의 캠퍼스가 된다.</p>
     </div>
     <div class="fig pair">
-      {renders.map(([file, title, alt, w, h], i) => (
+      {renders.map(([file, title, note, alt, w, h], i) => (
         <div class={i === 0 ? "wide" : ""}>
-          <Figure fig={String(15 + i)} title={title} kind="Original render">
+          <Figure fig={String(15 + i)} title={title} kind="Original render" note={note}>
             <img src={`${base}/render-${file}.webp`} alt={alt} width={w} height={h} loading="lazy" />
           </Figure>
         </div>
       ))}
     </div>
     <div class="fig">
-      <Figure fig="20" title="다섯 테마의 캠퍼스" kind="Diagram" note="왼쪽은 다섯 테마의 덩어리, 오른쪽은 덩어리 안의 방들을 잇는 연결선이다.">
+      <Figure fig="20" title="다섯 테마의 캠퍼스" kind="Diagram" note="왼쪽은 다섯 테마의 덩어리, 오른쪽은 덩어리 안의 방들을 잇는 연결선이다. 번호는 1 Theatre(Fig. 15), 2 Public(Fig. 16), 3 Commercial(Fig. 18), 4 Sports(Fig. 17), 5 Upcycle(Fig. 19)에 대응한다.">
         <div class="two">
           <img src={`${base}/campus-1.webp`} alt="다섯 테마의 덩어리를 위에서 비스듬히 본 축측도" width="1620" height="1011" loading="lazy" />
           <img src={`${base}/campus-2.webp`} alt="다섯 덩어리를 선으로만 그리고 그 안의 방들을 붉은 선으로 이은 축측도" width="1620" height="1011" loading="lazy" />
